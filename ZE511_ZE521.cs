@@ -10,7 +10,7 @@ using System.Xml.Linq;
 
 namespace ZE_Printer_Evaluation
 {
-    public partial class ZE511_ZE521 : Form
+    public partial class ZE511_ZE521 : UserControl
     {
         private void GenerateEvaluationPDF(string templatePath, string outputPath)
         {
@@ -29,59 +29,33 @@ namespace ZE_Printer_Evaluation
                     PdfAcroForm form = PdfAcroForm.GetAcroForm(pdf, true);
                     var fields = form.GetAllFormFields();
 
-                    // Map UI text elements to PDF fields (Example)
-                    // if (fields.ContainsKey("txtDate")) fields["txtDate"].SetValue(DateTime.Now.ToString("yyyy-MM-dd"));
-                    // if (fields.ContainsKey("txtModel")) fields["txtModel"].SetValue(cboModel.Text);
-
                     // Extract and format list box data for the PDF
-                    if (fields.ContainsKey("txtJobNumber"))
-                    {
-                        fields["txtJobNumber"].SetValue(txtJobNumber.Text);
-                    }
+                    if (fields.ContainsKey("txtJobNumber")) fields["txtJobNumber"].SetValue(txtJobNumber.Text);
 
-                    if (fields.ContainsKey("txtDate"))
-                    {
-                        fields["txtDate"].SetValue(dateTimePicker1.Text);
-                    }
+                    if (fields.ContainsKey("txtDate")) fields["txtDate"].SetValue(dateTimePicker1.Text);
 
-                    if (fields.ContainsKey("txtSerialNumber"))
-                    {
-                        fields["txtSerialNumber"].SetValue(txtSerialNumber.Text);
-                    }
+                    if (fields.ContainsKey("txtSerialNumber")) fields["txtSerialNumber"].SetValue(txtSerialNumber.Text);
 
-                    if (fields.ContainsKey("txtDistributor"))
-                    {
-                        fields["txtDistributor"].SetValue(cmbDistributor.Text);
-                    }
+                    if (fields.ContainsKey("txtDistributor")) fields["txtDistributor"].SetValue(cmbDistributor.Text);
 
-                    if (fields.ContainsKey("txtRMA"))
-                    {
-                        fields["txtRMA"].SetValue(txtRMA.Text);
-                    }
+                    if (fields.ContainsKey("txtRMA")) fields["txtRMA"].SetValue(txtRMA.Text);
 
-                    if (fields.ContainsKey("txtTech"))
-                    {
-                        fields["txtTech"].SetValue(txtTech.Text);
-                    }
+                    if (fields.ContainsKey("txtTech")) fields["txtTech"].SetValue(txtTech.Text);
 
-                    if (fields.ContainsKey("txtSuspectedIssue"))
-                    {
-                        fields["txtSuspectedIssue"].SetValue(txtStatedIssue.Text);
-                    }
+                    if (fields.ContainsKey("txtSuspectedIssue")) fields["txtSuspectedIssue"].SetValue(txtStatedIssue.Text);
 
-                    if (fields.ContainsKey("txtWorkDone"))
-                    {
-                        fields["txtWorkDone"].SetValue(txtWorkDone.Text);
-                    }
+                    if (fields.ContainsKey("txtWorkDone")) fields["txtWorkDone"].SetValue(txtWorkDone.Text);
+
+                    if (fields.ContainsKey("txtModel")) fields["txtModel"].SetValue(GenerateZebraSKU(cmbModel.Text, cmbHand.Text, cmbDPI.Text));
 
                     if (fields.ContainsKey("txtPartNumber"))
                     {
                         string partListString = "";
                         for (int i = 0; i < lstResults.Items.Count; i++)
                         {
-                            partListString += $"{lstResults.Items[i]}\n----------------------------------------";
+                            partListString += $"{lstResults.Items[i]}\n\n";
                         }
-                        //System.Diagnostics.Debug.WriteLine(partListString);
+                        
                         fields["txtPartNumber"].SetValue(partListString.TrimEnd());
                     }
 
@@ -90,14 +64,14 @@ namespace ZE_Printer_Evaluation
                         string descListString = "";
                         for (int i = 0; i < lstDescription.Items.Count; i++)
                         {
-                            descListString += $"{lstDescription.Items[i]}\n------------------------------------------------------------------------";
+                            descListString += $"{lstDescription.Items[i]}\n\n";
                         }
-                        //System.Diagnostics.Debug.WriteLine(partListString);
+                        
                         fields["txtDescription"].SetValue(descListString.TrimEnd());
                     }
 
                     // Lock the PDF so it cannot be edited further
-                    //form.FlattenFields();
+                    form.FlattenFields();
                 }
 
                 MessageBox.Show("PDF generated successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
@@ -114,9 +88,9 @@ namespace ZE_Printer_Evaluation
         {
             InitializeComponent();
 
-            this.FormBorderStyle = FormBorderStyle.Sizable;
-            this.MaximizeBox = true;
-            this.MinimizeBox = true;
+            //this.FormBorderStyle = FormBorderStyle.Sizable;
+            //this.MaximizeBox = true;
+            //this.MinimizeBox = true;
 
             this.Size = new System.Drawing.Size(950, 700);
 
@@ -1016,8 +990,10 @@ namespace ZE_Printer_Evaluation
 
         private void btnBack_Click(object sender, EventArgs e)
         {
-            this.DialogResult = DialogResult.OK;
-            this.Close();
+            MainForm main = (MainForm)this.ParentForm;
+            main.LoadScreen(new HomeForm());
+            //this.DialogResult = DialogResult.OK;
+            //this.Close();
         }
 
         private void btnSubmit_Click(object sender, EventArgs e)
@@ -1181,6 +1157,55 @@ namespace ZE_Printer_Evaluation
             }
         }
 
+        private string GenerateZebraSKU(string model, string hand, string dpi)
+        {
+            // 1. Map the DPI to the Zebra resolution digit
+            string dpiCode;
+            switch (dpi)
+            {
+                case "203": dpiCode = "2"; break;
+                case "300": dpiCode = "3"; break;
+                case "600": dpiCode = "6"; break;
+                default: dpiCode = "X"; break; // Fallback for unexpected data
+            }
+
+            // 2. Map the Hand to the Zebra orientation letter
+            string handCode;
+            if (hand.StartsWith("R", StringComparison.OrdinalIgnoreCase))
+            {
+                handCode = "R";
+            }
+            else if (hand.StartsWith("L", StringComparison.OrdinalIgnoreCase))
+            {
+                handCode = "L";
+            }
+            else
+            {
+                handCode = "X";
+            }
+
+            // 3. Define your standard configuration suffix (e.g., standard, non-RFID, US cord)
+            // Update this string to match the exact suffix you need.
+            string suffix = "010000Z";
+
+            // 4. Build and return the final SKU based on the model
+            if (model == "ZE511")
+            {
+                // ZE511 is a 4-inch printer, so Zebra adds a '4' before the DPI digit
+                return $"ZE5114{dpiCode}-{handCode}{suffix}";
+            }
+            else if (model == "ZE521")
+            {
+                // ZE521 is a 6-inch printer, so Zebra adds a '6' before the DPI digit
+                return $"ZE5216{dpiCode}-{handCode}{suffix}";
+            }
+            else
+            {
+                // Generic fallback for older models like ZE500
+                return $"{model}{dpiCode}-{handCode}{suffix}";
+            }
+        }
+
         private void btnCreate_Click(object sender, EventArgs e)
         {
             if (lstResults.Items.Count == 0)
@@ -1229,7 +1254,7 @@ namespace ZE_Printer_Evaluation
             }
 
             // Define the template path. Update this to where your template is actually saved.
-            string templateFile = @"C:\myStuff\apps\ZE Printer Evaluation\photos\template.pdf";
+            string templateFile = @"C:\myStuff\apps\ZE Printer Evaluation\photos\template_new.pdf";
 
             // Initialize the Save As dialog
             using (SaveFileDialog saveFileDialog = new SaveFileDialog())
@@ -1237,9 +1262,7 @@ namespace ZE_Printer_Evaluation
                 saveFileDialog.Filter = "PDF Documents (*.pdf)|*.pdf";
                 saveFileDialog.Title = "Save Evaluation PDF";
 
-                // Sets a default file name populated in the box
                 saveFileDialog.FileName = $"Evaluation Report - {txtJobNumber.Text} - {DateTime.Now:MM-dd-yyyy}.pdf";
-                //defaultName = "Evaluation Report - " & wsData.Range("B4") & " - " & Format(Now, "mm-dd-yyyy") & ".pdf"
 
                  //Show the dialog and check if the user clicked 'Save'
                 if (saveFileDialog.ShowDialog() == DialogResult.OK)

@@ -242,11 +242,8 @@
             Controls.Add(panelZE500);
             Controls.Add(panelZE511);
             Controls.Add(panelHeader);
-            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "HomeForm";
-            StartPosition = FormStartPosition.CenterScreen;
             Text = "Printer Evaluation";
-            WindowState = FormWindowState.Maximized;
             panelHeader.ResumeLayout(false);
             panelHeader.PerformLayout();
             panel1.ResumeLayout(false);

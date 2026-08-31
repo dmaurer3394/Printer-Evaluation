@@ -9,7 +9,7 @@ using System.Windows.Forms;
 
 namespace ZE_Printer_Evaluation
 {
-    public partial class HomeForm : Form
+    public partial class HomeForm : UserControl
     {
         public HomeForm()
         {
@@ -18,47 +18,13 @@ namespace ZE_Printer_Evaluation
 
         private void pictureBoxZE511_Click(object sender, EventArgs e)
         {
-            this.Hide();
-
-            using (ZE511_ZE521 zeForm = new ZE511_ZE521())
-            {
-                // Open the form and capture the result when it closes
-                DialogResult result = zeForm.ShowDialog();
-
-                if (result == DialogResult.OK)
-                {
-                    // The Back button was clicked
-                    this.Show();
-                }
-                else
-                {
-                    // The 'X' was clicked. Closing the startup form ends the entire application.
-                    this.Close();
-                }
-            }
+            MainForm main = (MainForm)this.ParentForm;
+            main.LoadScreen(new ZE511_ZE521());
         }
 
         private void pictureBoxZE500_Click(object sender, EventArgs e)
         {
             MessageBox.Show("Coming soon.");
-            //this.Hide();
-
-            //using (ZE500 zeForm = new ZE500())
-            //{
-            //    // Open the form and capture the result when it closes
-            //    DialogResult result = zeForm.ShowDialog();
-
-            //    if (result == DialogResult.OK)
-            //    {
-            //        // The Back button was clicked
-            //        this.Show();
-            //    }
-            //    else
-            //    {
-            //        // The 'X' was clicked. Closing the startup form ends the entire application.
-            //        this.Close();
-            //    }
-            //}
         }
 
         private void pictureBoxS84ex_Click(object sender, EventArgs e)

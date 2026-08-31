@@ -1816,12 +1816,9 @@
             BackColor = SystemColors.ButtonFace;
             ClientSize = new Size(1924, 1066);
             Controls.Add(panelBackground);
-            Icon = (Icon)resources.GetObject("$this.Icon");
             Margin = new Padding(3, 2, 3, 2);
             Name = "ZE511_ZE521";
-            StartPosition = FormStartPosition.CenterScreen;
             Text = "ZE511 / ZE521 Evaluation Form";
-            WindowState = FormWindowState.Maximized;
             panelInformation.ResumeLayout(false);
             panelInformation.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBoxOuterCasing).EndInit();
