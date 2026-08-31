@@ -30,6 +30,7 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ZE511_ZE521));
             panelInformation = new Panel();
+            infoGrid = new TableLayoutPanel();
             lblTech = new Label();
             txtTech = new TextBox();
             lblRMA = new Label();
@@ -155,6 +156,7 @@
             panelOuterCasingHeader = new Panel();
             lblOuterCasing = new Label();
             panelInformation.SuspendLayout();
+            infoGrid.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBoxOuterCasing).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBoxPrintMechanism).BeginInit();
             panelBackground.SuspendLayout();
@@ -178,14 +180,11 @@
             panelOuterCasing.SuspendLayout();
             panelOuterCasingHeader.SuspendLayout();
             SuspendLayout();
-            // 
+            //
             // panelInformation
-            // 
+            //
             panelInformation.BackColor = Color.FromArgb(0, 56, 149);
-            panelInformation.Controls.Add(lblTech);
-            panelInformation.Controls.Add(txtTech);
-            panelInformation.Controls.Add(lblRMA);
-            panelInformation.Controls.Add(txtRMA);
+            panelInformation.Controls.Add(infoGrid);
             panelInformation.Controls.Add(btnBack);
             panelInformation.Controls.Add(btnClearCheckboxes);
             panelInformation.Controls.Add(lblStatedIssue);
@@ -193,66 +192,92 @@
             panelInformation.Controls.Add(lblWorkDone);
             panelInformation.Controls.Add(txtWorkDone);
             panelInformation.Controls.Add(btnClearForm);
-            panelInformation.Controls.Add(cmbHand);
-            panelInformation.Controls.Add(cmbModel);
-            panelInformation.Controls.Add(cmbDPI);
-            panelInformation.Controls.Add(lalHand);
-            panelInformation.Controls.Add(lblDPI);
-            panelInformation.Controls.Add(lblModel);
-            panelInformation.Controls.Add(cmbDistributor);
-            panelInformation.Controls.Add(lblDistributor);
-            panelInformation.Controls.Add(txtSerialNumber);
-            panelInformation.Controls.Add(lblSerialNumber);
-            panelInformation.Controls.Add(lblJobNumber);
-            panelInformation.Controls.Add(dateTimePicker1);
-            panelInformation.Controls.Add(txtJobNumber);
-            panelInformation.Controls.Add(lblDate);
             panelInformation.Location = new Point(16, 8);
             panelInformation.Margin = new Padding(3, 2, 3, 2);
             panelInformation.Name = "panelInformation";
             panelInformation.Size = new Size(936, 344);
             panelInformation.TabIndex = 32;
-            // 
+            //
+            // infoGrid
+            //
+            infoGrid.BackColor = Color.FromArgb(0, 56, 149);
+            infoGrid.ColumnCount = 6;
+            infoGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 150F));
+            infoGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 140F));
+            infoGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 110F));
+            infoGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 115F));
+            infoGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 90F));
+            infoGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 95F));
+            infoGrid.Controls.Add(lblJobNumber, 0, 0);
+            infoGrid.Controls.Add(txtJobNumber, 1, 0);
+            infoGrid.Controls.Add(lblDate, 2, 0);
+            infoGrid.Controls.Add(dateTimePicker1, 3, 0);
+            infoGrid.Controls.Add(lalHand, 4, 0);
+            infoGrid.Controls.Add(cmbHand, 5, 0);
+            infoGrid.Controls.Add(lblSerialNumber, 0, 1);
+            infoGrid.Controls.Add(txtSerialNumber, 1, 1);
+            infoGrid.Controls.Add(lblDistributor, 2, 1);
+            infoGrid.Controls.Add(cmbDistributor, 3, 1);
+            infoGrid.Controls.Add(lblDPI, 4, 1);
+            infoGrid.Controls.Add(cmbDPI, 5, 1);
+            infoGrid.Controls.Add(lblRMA, 0, 2);
+            infoGrid.Controls.Add(txtRMA, 1, 2);
+            infoGrid.Controls.Add(lblTech, 2, 2);
+            infoGrid.Controls.Add(txtTech, 3, 2);
+            infoGrid.Controls.Add(lblModel, 4, 2);
+            infoGrid.Controls.Add(cmbModel, 5, 2);
+            infoGrid.Location = new Point(232, 4);
+            infoGrid.Margin = new Padding(0);
+            infoGrid.Name = "infoGrid";
+            infoGrid.RowCount = 3;
+            infoGrid.RowStyles.Add(new RowStyle(SizeType.Absolute, 32F));
+            infoGrid.RowStyles.Add(new RowStyle(SizeType.Absolute, 32F));
+            infoGrid.RowStyles.Add(new RowStyle(SizeType.Absolute, 32F));
+            infoGrid.Size = new Size(700, 96);
+            infoGrid.TabIndex = 40;
+            //
             // lblTech
-            // 
+            //
+            lblTech.Anchor = AnchorStyles.Left;
             lblTech.AutoSize = true;
             lblTech.BackColor = Color.FromArgb(0, 56, 149);
             lblTech.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblTech.ForeColor = Color.White;
-            lblTech.Location = new Point(537, 72);
+            lblTech.Margin = new Padding(6, 6, 3, 3);
             lblTech.Name = "lblTech";
             lblTech.Size = new Size(86, 19);
             lblTech.TabIndex = 31;
             lblTech.Text = "Technician";
-            // 
+            //
             // txtTech
-            // 
-            txtTech.Location = new Point(632, 70);
-            txtTech.Margin = new Padding(3, 2, 3, 2);
+            //
+            txtTech.Anchor = AnchorStyles.Left;
+            txtTech.Margin = new Padding(3, 4, 3, 2);
             txtTech.Name = "txtTech";
             txtTech.Size = new Size(80, 23);
             txtTech.TabIndex = 30;
-            // 
+            //
             // lblRMA
-            // 
+            //
+            lblRMA.Anchor = AnchorStyles.Left;
             lblRMA.AutoSize = true;
             lblRMA.BackColor = Color.FromArgb(0, 56, 149);
             lblRMA.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblRMA.ForeColor = Color.White;
-            lblRMA.Location = new Point(246, 72);
+            lblRMA.Margin = new Padding(6, 6, 3, 3);
             lblRMA.Name = "lblRMA";
             lblRMA.Size = new Size(109, 19);
             lblRMA.TabIndex = 29;
             lblRMA.Text = "RMA Number";
-            // 
+            //
             // txtRMA
-            // 
-            txtRMA.Location = new Point(360, 70);
-            txtRMA.Margin = new Padding(3, 2, 3, 2);
+            //
+            txtRMA.Anchor = AnchorStyles.Left;
+            txtRMA.Margin = new Padding(3, 4, 3, 2);
             txtRMA.Name = "txtRMA";
             txtRMA.Size = new Size(106, 23);
             txtRMA.TabIndex = 28;
-            // 
+            //
             // btnBack
             // 
             btnBack.BackColor = Color.FromArgb(108, 143, 1);
@@ -343,155 +368,162 @@
             // 
             // cmbHand
             // 
+            cmbHand.Anchor = AnchorStyles.Left;
             cmbHand.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbHand.FormattingEnabled = true;
-            cmbHand.Location = new Point(829, 10);
-            cmbHand.Margin = new Padding(3, 2, 3, 2);
+            cmbHand.Margin = new Padding(3, 4, 3, 2);
             cmbHand.Name = "cmbHand";
             cmbHand.Size = new Size(91, 23);
             cmbHand.TabIndex = 6;
-            // 
+            //
             // cmbModel
-            // 
+            //
+            cmbModel.Anchor = AnchorStyles.Left;
             cmbModel.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbModel.FormattingEnabled = true;
-            cmbModel.Location = new Point(829, 70);
-            cmbModel.Margin = new Padding(3, 2, 3, 2);
+            cmbModel.Margin = new Padding(3, 4, 3, 2);
             cmbModel.Name = "cmbModel";
             cmbModel.Size = new Size(91, 23);
             cmbModel.TabIndex = 8;
-            // 
+            //
             // cmbDPI
-            // 
+            //
+            cmbDPI.Anchor = AnchorStyles.Left;
             cmbDPI.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbDPI.FormattingEnabled = true;
-            cmbDPI.Location = new Point(829, 40);
-            cmbDPI.Margin = new Padding(3, 2, 3, 2);
+            cmbDPI.Margin = new Padding(3, 4, 3, 2);
             cmbDPI.Name = "cmbDPI";
             cmbDPI.Size = new Size(91, 23);
             cmbDPI.TabIndex = 7;
-            // 
+            //
             // lalHand
-            // 
+            //
+            lalHand.Anchor = AnchorStyles.Left;
             lalHand.AutoSize = true;
             lalHand.BackColor = Color.FromArgb(0, 56, 149);
             lalHand.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lalHand.ForeColor = Color.White;
-            lalHand.Location = new Point(770, 12);
+            lalHand.Margin = new Padding(6, 6, 3, 3);
             lalHand.Name = "lalHand";
             lalHand.Size = new Size(48, 19);
             lalHand.TabIndex = 8;
             lalHand.Text = "Hand";
-            // 
+            //
             // lblDPI
-            // 
+            //
+            lblDPI.Anchor = AnchorStyles.Left;
             lblDPI.AutoSize = true;
             lblDPI.BackColor = Color.FromArgb(0, 56, 149);
             lblDPI.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblDPI.ForeColor = Color.White;
-            lblDPI.Location = new Point(783, 42);
+            lblDPI.Margin = new Padding(6, 6, 3, 3);
             lblDPI.Name = "lblDPI";
             lblDPI.Size = new Size(35, 19);
             lblDPI.TabIndex = 9;
             lblDPI.Text = "DPI";
-            // 
+            //
             // lblModel
-            // 
+            //
+            lblModel.Anchor = AnchorStyles.Left;
             lblModel.AutoSize = true;
             lblModel.BackColor = Color.FromArgb(0, 56, 149);
             lblModel.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblModel.ForeColor = Color.White;
-            lblModel.Location = new Point(761, 72);
+            lblModel.Margin = new Padding(6, 6, 3, 3);
             lblModel.Name = "lblModel";
             lblModel.Size = new Size(57, 19);
             lblModel.TabIndex = 10;
             lblModel.Text = "Model";
-            // 
+            //
             // cmbDistributor
-            // 
+            //
+            cmbDistributor.Anchor = AnchorStyles.Left;
             cmbDistributor.FormattingEnabled = true;
-            cmbDistributor.Location = new Point(632, 40);
-            cmbDistributor.Margin = new Padding(3, 2, 3, 2);
+            cmbDistributor.Margin = new Padding(3, 4, 3, 2);
             cmbDistributor.Name = "cmbDistributor";
             cmbDistributor.Size = new Size(80, 23);
             cmbDistributor.TabIndex = 3;
-            // 
+            //
             // lblDistributor
-            // 
+            //
+            lblDistributor.Anchor = AnchorStyles.Left;
             lblDistributor.AutoSize = true;
             lblDistributor.BackColor = Color.FromArgb(0, 56, 149);
             lblDistributor.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblDistributor.ForeColor = Color.White;
-            lblDistributor.Location = new Point(536, 42);
+            lblDistributor.Margin = new Padding(6, 6, 3, 3);
             lblDistributor.Name = "lblDistributor";
             lblDistributor.Size = new Size(89, 19);
             lblDistributor.TabIndex = 18;
             lblDistributor.Text = "Distributor";
-            // 
+            //
             // txtSerialNumber
-            // 
-            txtSerialNumber.Location = new Point(360, 40);
-            txtSerialNumber.Margin = new Padding(3, 2, 3, 2);
+            //
+            txtSerialNumber.Anchor = AnchorStyles.Left;
+            txtSerialNumber.Margin = new Padding(3, 4, 3, 2);
             txtSerialNumber.Name = "txtSerialNumber";
             txtSerialNumber.Size = new Size(106, 23);
             txtSerialNumber.TabIndex = 2;
-            // 
+            //
             // lblSerialNumber
-            // 
+            //
+            lblSerialNumber.Anchor = AnchorStyles.Left;
             lblSerialNumber.AutoSize = true;
             lblSerialNumber.BackColor = Color.FromArgb(0, 56, 149);
             lblSerialNumber.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblSerialNumber.ForeColor = Color.White;
-            lblSerialNumber.Location = new Point(242, 42);
+            lblSerialNumber.Margin = new Padding(6, 6, 3, 3);
             lblSerialNumber.Name = "lblSerialNumber";
             lblSerialNumber.Size = new Size(113, 19);
             lblSerialNumber.TabIndex = 17;
             lblSerialNumber.Text = "Serial Number";
-            // 
+            //
             // lblJobNumber
-            // 
+            //
+            lblJobNumber.Anchor = AnchorStyles.Left;
             lblJobNumber.AutoSize = true;
             lblJobNumber.BackColor = Color.FromArgb(0, 56, 149);
             lblJobNumber.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblJobNumber.ForeColor = Color.White;
-            lblJobNumber.Location = new Point(256, 12);
+            lblJobNumber.Margin = new Padding(6, 6, 3, 3);
             lblJobNumber.Name = "lblJobNumber";
             lblJobNumber.Size = new Size(99, 19);
             lblJobNumber.TabIndex = 15;
             lblJobNumber.Text = "Job Number";
-            // 
+            //
             // dateTimePicker1
-            // 
+            //
+            dateTimePicker1.Anchor = AnchorStyles.Left;
             dateTimePicker1.Format = DateTimePickerFormat.Short;
-            dateTimePicker1.Location = new Point(581, 10);
-            dateTimePicker1.Margin = new Padding(3, 2, 3, 2);
+            dateTimePicker1.Margin = new Padding(3, 4, 3, 2);
             dateTimePicker1.MaxDate = new DateTime(2030, 1, 1, 0, 0, 0, 0);
             dateTimePicker1.MinDate = new DateTime(2026, 1, 1, 0, 0, 0, 0);
             dateTimePicker1.Name = "dateTimePicker1";
             dateTimePicker1.Size = new Size(131, 23);
             dateTimePicker1.TabIndex = 1;
             dateTimePicker1.Value = new DateTime(2026, 7, 31, 0, 0, 0, 0);
-            // 
+            //
             // txtJobNumber
-            // 
-            txtJobNumber.Location = new Point(360, 10);
-            txtJobNumber.Margin = new Padding(3, 2, 3, 2);
+            //
+            txtJobNumber.Anchor = AnchorStyles.Left;
+            txtJobNumber.Margin = new Padding(3, 4, 3, 2);
             txtJobNumber.Name = "txtJobNumber";
             txtJobNumber.Size = new Size(106, 23);
             txtJobNumber.TabIndex = 0;
-            // 
+            //
             // lblDate
-            // 
+            //
+            lblDate.Anchor = AnchorStyles.Left;
             lblDate.AutoSize = true;
             lblDate.BackColor = Color.FromArgb(0, 56, 149);
             lblDate.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblDate.ForeColor = Color.White;
-            lblDate.Location = new Point(532, 12);
+            lblDate.Margin = new Padding(6, 6, 3, 3);
             lblDate.Name = "lblDate";
             lblDate.Size = new Size(44, 19);
             lblDate.TabIndex = 16;
             lblDate.Text = "Date";
-            // 
+            //
             // btnSubmit
             // 
             btnSubmit.BackColor = Color.White;
@@ -1821,6 +1853,8 @@
             Text = "ZE511 / ZE521 Evaluation Form";
             panelInformation.ResumeLayout(false);
             panelInformation.PerformLayout();
+            infoGrid.ResumeLayout(false);
+            infoGrid.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBoxOuterCasing).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBoxPrintMechanism).EndInit();
             panelBackground.ResumeLayout(false);
@@ -1858,6 +1892,7 @@
         #endregion
         private TextBox txtPartNumber;
         private Panel panelInformation;
+        private TableLayoutPanel infoGrid;
         private Label lblWorkDone;
         private TextBox txtWorkDone;
         private ComboBox cmbHand;

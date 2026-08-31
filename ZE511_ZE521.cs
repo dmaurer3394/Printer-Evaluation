@@ -990,8 +990,8 @@ namespace ZE_Printer_Evaluation
 
         private void btnBack_Click(object sender, EventArgs e)
         {
-            MainForm main = (MainForm)this.ParentForm;
-            main.LoadScreen(new HomeForm());
+            MainForm? main = MainForm.FindMainForm(this);
+            main?.ShowHome();
             //this.DialogResult = DialogResult.OK;
             //this.Close();
         }
