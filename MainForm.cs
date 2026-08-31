@@ -10,12 +10,14 @@ namespace ZE_Printer_Evaluation
 {
     public partial class MainForm : UserControl
     {
+        private const string DefaultTitle = "Zebra and Sato Printer Evaluation";
+
         public MainForm()
         {
             InitializeComponent();
         }
 
-        public void LoadScreen(UserControl newScreen)
+        public void LoadScreen(UserControl newScreen, string title)
         {
             panelContainer.Controls.Clear();
             newScreen.Dock = DockStyle.Fill;
@@ -24,6 +26,7 @@ namespace ZE_Printer_Evaluation
             tileLayout.Visible = false;
             panelContainer.Visible = true;
             btnHome.Visible = true;
+            lblTitle.Text = title;
         }
 
         public void ShowHome()
@@ -32,6 +35,7 @@ namespace ZE_Printer_Evaluation
             panelContainer.Visible = false;
             tileLayout.Visible = true;
             btnHome.Visible = false;
+            lblTitle.Text = DefaultTitle;
         }
 
         private void btnHome_Click(object sender, EventArgs e)
@@ -39,15 +43,10 @@ namespace ZE_Printer_Evaluation
             ShowHome();
         }
 
-        private void panel1_Resize(object sender, EventArgs e)
-        {
-            pictureBox1.Left = (panel1.ClientSize.Width - pictureBox1.Width) / 2;
-            pictureBox1.Top = (panel1.ClientSize.Height - pictureBox1.Height) / 2;
-        }
 
         private void pictureBoxZE511_Click(object sender, EventArgs e)
         {
-            LoadScreen(new ZE511_ZE521());
+            LoadScreen(new ZE511_ZE521(), "ZE511 / ZE521 Evaluation");
         }
 
         private void pictureBoxZE500_Click(object sender, EventArgs e)

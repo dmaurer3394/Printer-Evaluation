@@ -9,6 +9,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <LangVersion>latest</LangVersion>
     <GenerateResourceUsePreserializedResources>true</GenerateResourceUsePreserializedResources>
+    <AssemblyName>(P-39) Printer Evaluation</AssemblyName>
   </PropertyGroup>
 
   <ItemGroup>
