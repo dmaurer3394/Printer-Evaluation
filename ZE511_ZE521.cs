@@ -984,16 +984,41 @@ namespace ZE_Printer_Evaluation
             lstDescription.Items.Clear();
         }
 
-        private void btnClearForm_Click(object sender, EventArgs e) => ClearAllControls(this);
+        private bool ConfirmAction(string message, string title)
+        {
+            DialogResult result = MessageBox.Show(
+                message,
+                title,
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.None,
+                MessageBoxDefaultButton.Button2);
 
-        private void btnClearCheckboxes_Click(object sender, EventArgs e) => ClearCheckboxes(this);
+            return result == DialogResult.Yes;
+        }
+
+        private void btnClearCheckboxes_Click(object sender, EventArgs e)
+        {
+            if (ConfirmAction("Are you sure you want to clear all selected part checkboxes?", "Confirm Clear Checkboxes"))
+            {
+                ClearCheckboxes(this);
+            }
+        }
+
+        private void btnClearForm_Click(object sender, EventArgs e)
+        {
+            if (ConfirmAction("Are you sure you want to clear the entire form? All entered data will be lost.", "Confirm Clear Form"))
+            {
+                ClearAllControls(this);
+            }
+        }
 
         private void btnBack_Click(object sender, EventArgs e)
         {
-            MainForm? main = MainForm.FindMainForm(this);
-            main?.ShowHome();
-            //this.DialogResult = DialogResult.OK;
-            //this.Close();
+            if (ConfirmAction("Return to the home page? All entered data will be lost.", "Confirm Navigation"))
+            {
+                MainForm? main = MainForm.FindMainForm(this);
+                main?.ShowHome();
+            }
         }
 
         private void btnSubmit_Click(object sender, EventArgs e)
@@ -1003,13 +1028,13 @@ namespace ZE_Printer_Evaluation
 
             if (cmbModel.SelectedItem == null || cmbHand.SelectedItem == null || cmbDPI.SelectedItem == null)
             {
-                MessageBox.Show("Printer information has not been completed.");
+                MessageBox.Show("Printer information has not been completed.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
                 return;
             }
 
             if (cmbDistributor.SelectedItem == null)
             {
-                MessageBox.Show("Select a distributor.");
+                MessageBox.Show("Select a distributor.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
                 return;
             }
 
@@ -1100,7 +1125,7 @@ namespace ZE_Printer_Evaluation
 
             if (lstResults.Items.Count == 0)
             {
-                MessageBox.Show("No parts selected.");
+                MessageBox.Show("No parts selected.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
                 return;
             }
 
@@ -1111,7 +1136,7 @@ namespace ZE_Printer_Evaluation
                 MessageBox.Show("The following selected parts do not have a CTM part number. Please submit a request to purchasing before continuing:\n\n- " + missingList,
                         "Missing CTM Part Numbers",
                         MessageBoxButtons.OK,
-                        MessageBoxIcon.Warning);
+                        MessageBoxIcon.None);
 
                 lstResults.Items.Clear();
                 lstDescription.Items.Clear();
@@ -1159,17 +1184,15 @@ namespace ZE_Printer_Evaluation
 
         private string GenerateZebraSKU(string model, string hand, string dpi)
         {
-            // 1. Map the DPI to the Zebra resolution digit
             string dpiCode;
             switch (dpi)
             {
                 case "203": dpiCode = "2"; break;
                 case "300": dpiCode = "3"; break;
                 case "600": dpiCode = "6"; break;
-                default: dpiCode = "X"; break; // Fallback for unexpected data
+                default: dpiCode = "X"; break;
             }
 
-            // 2. Map the Hand to the Zebra orientation letter
             string handCode;
             if (hand.StartsWith("R", StringComparison.OrdinalIgnoreCase))
             {
@@ -1184,24 +1207,18 @@ namespace ZE_Printer_Evaluation
                 handCode = "X";
             }
 
-            // 3. Define your standard configuration suffix (e.g., standard, non-RFID, US cord)
-            // Update this string to match the exact suffix you need.
             string suffix = "010000Z";
 
-            // 4. Build and return the final SKU based on the model
             if (model == "ZE511")
             {
-                // ZE511 is a 4-inch printer, so Zebra adds a '4' before the DPI digit
                 return $"ZE5114{dpiCode}-{handCode}{suffix}";
             }
             else if (model == "ZE521")
             {
-                // ZE521 is a 6-inch printer, so Zebra adds a '6' before the DPI digit
                 return $"ZE5216{dpiCode}-{handCode}{suffix}";
             }
             else
             {
-                // Generic fallback for older models like ZE500
                 return $"{model}{dpiCode}-{handCode}{suffix}";
             }
         }
@@ -1210,37 +1227,37 @@ namespace ZE_Printer_Evaluation
         {
             if (lstResults.Items.Count == 0)
             {
-                MessageBox.Show("The parts list is empty. 'Get Parts' before generating a PDF.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("The parts list is empty. 'Get Parts' before generating a PDF.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
                 return;
             }
 
             if (string.IsNullOrWhiteSpace(txtJobNumber.Text))
             {
-                MessageBox.Show("Enter a Job Number.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Enter a Job Number.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
                 return;
             }
 
             if (string.IsNullOrWhiteSpace(txtSerialNumber.Text))
             {
-                MessageBox.Show("Enter a Serial Number.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Enter a Serial Number.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
                 return;
             }
 
             if (string.IsNullOrWhiteSpace(txtTech.Text))
             {
-                MessageBox.Show("Enter Technitian initials.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Enter Technitian initials.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
                 return;
             }
 
             if (string.IsNullOrWhiteSpace(txtStatedIssue.Text))
             {
-                MessageBox.Show("Enter a suspected issue, even if unknown.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Enter a suspected issue, even if unknown.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
                 return;
             }
 
             if (string.IsNullOrWhiteSpace(txtWorkDone.Text))
             {
-                MessageBox.Show("Complete the 'Work Done' section.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Complete the 'Work Done' section.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
                 return;
             }
 
@@ -1248,15 +1265,14 @@ namespace ZE_Printer_Evaluation
             {
                 if (string.IsNullOrWhiteSpace(txtRMA.Text))
                 {
-                    MessageBox.Show("Enter an RMA number", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show("Enter an RMA number", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
                     return;
                 }
             }
 
-            // Define the template path. Update this to where your template is actually saved.
-            string templateFile = @"C:\myStuff\apps\ZE Printer Evaluation\photos\template_new.pdf";
+            //string templateFile = @"C:\myStuff\apps\ZE Printer Evaluation\photos\printerTemplate.pdf";
+            string templateFile = @"F:\EMPLOYEE FOLDERS\Tech Support\1 - Employee Folders\Dalton M\printerTemplate.pdf";
 
-            // Initialize the Save As dialog
             using (SaveFileDialog saveFileDialog = new SaveFileDialog())
             {
                 saveFileDialog.Filter = "PDF Documents (*.pdf)|*.pdf";
@@ -1264,10 +1280,8 @@ namespace ZE_Printer_Evaluation
 
                 saveFileDialog.FileName = $"Evaluation Report - {txtJobNumber.Text} - {DateTime.Now:MM-dd-yyyy}.pdf";
 
-                 //Show the dialog and check if the user clicked 'Save'
                 if (saveFileDialog.ShowDialog() == DialogResult.OK)
                 {
-                    // Pass the user's selected file path to your generation method
                     string outputFile = saveFileDialog.FileName;
                     GenerateEvaluationPDF(templateFile, outputFile);
                 }

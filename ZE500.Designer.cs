@@ -259,7 +259,6 @@
             btnBack.TabIndex = 27;
             btnBack.Text = "Back";
             btnBack.UseVisualStyleBackColor = false;
-            btnBack.Click += btnBack_Click;
             // 
             // btnClearCheckboxes
             // 
@@ -1763,12 +1762,9 @@
             BackColor = SystemColors.ButtonFace;
             ClientSize = new Size(1924, 1066);
             Controls.Add(panelBackground);
-            Icon = (Icon)resources.GetObject("$this.Icon");
             Margin = new Padding(3, 2, 3, 2);
             Name = "ZE500";
-            StartPosition = FormStartPosition.CenterScreen;
             Text = "ZE500 Evaluation Form";
-            WindowState = FormWindowState.Maximized;
             panelInformation.ResumeLayout(false);
             panelInformation.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBoxOuterCasing).EndInit();

@@ -40,9 +40,23 @@ namespace ZE_Printer_Evaluation
 
         private void btnHome_Click(object sender, EventArgs e)
         {
+            if (panelContainer.Controls.Count > 0)
+            {
+                DialogResult result = MessageBox.Show(
+                    "Return to the home screen? All entered data will be lost.",
+                    "Confirm Return Home",
+                    MessageBoxButtons.YesNo,
+                    MessageBoxIcon.None,
+                    MessageBoxDefaultButton.Button2);
+
+                if (result != DialogResult.Yes)
+                {
+                    return;
+                }
+            }
+
             ShowHome();
         }
-
 
         private void pictureBoxZE511_Click(object sender, EventArgs e)
         {
@@ -51,17 +65,18 @@ namespace ZE_Printer_Evaluation
 
         private void pictureBoxZE500_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Coming soon.");
+            MessageBox.Show("Coming soon.", "Zebra ZE500");
+            //LoadScreen(new ZE500(), "ZE500 Evaluation");
         }
 
         private void pictureBoxS84ex_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Coming soon.");
+            MessageBox.Show("Coming soon.", "Sato S84/84-ex");
         }
 
         private void pictureBoxSnx_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Coming soon.");
+            MessageBox.Show("Coming soon.", "Sato S84/86NX");
         }
 
         public static MainForm? FindMainForm(Control control)

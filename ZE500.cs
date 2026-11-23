@@ -5,7 +5,7 @@ using System.Windows.Forms;
 
 namespace ZE_Printer_Evaluation
 {
-    public partial class ZE500 : Form
+    public partial class ZE500 : UserControl
     {
         // Declare the database list
         private List<PrinterPart> partsDatabase;
@@ -15,9 +15,9 @@ namespace ZE_Printer_Evaluation
             InitializeComponent();
 
             // 1. Allow standard window borders, sizing, and maximize buttons
-            this.FormBorderStyle = FormBorderStyle.Sizable;
-            this.MaximizeBox = true;
-            this.MinimizeBox = true;
+            //this.FormBorderStyle = FormBorderStyle.Sizable;
+            //this.MaximizeBox = true;
+            //this.MinimizeBox = true;
 
             // 2. Set a sensible DEFAULT window launch size (fits laptop screens)
             this.Size = new System.Drawing.Size(950, 700);
@@ -924,12 +924,12 @@ namespace ZE_Printer_Evaluation
 
         private void btnClearCheckboxes_Click(object sender, EventArgs e) => ClearCheckboxes(this);
 
-        private void btnBack_Click(object sender, EventArgs e)
-        {
-            // Send the signal that routes back to the Home page
-            this.DialogResult = DialogResult.OK;
-            this.Close();
-        }
+        //private void btnBack_Click(object sender, EventArgs e)
+        //{
+        //    // Send the signal that routes back to the Home page
+        //    this.DialogResult = DialogResult.OK;
+        //    this.Close();
+        //}
 
         private void btnSubmit_Click(object sender, EventArgs e)
         {

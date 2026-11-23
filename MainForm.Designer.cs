@@ -30,9 +30,9 @@ namespace ZE_Printer_Evaluation
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
             this.panelHeader = new System.Windows.Forms.Panel();
-            this.btnHome = new System.Windows.Forms.Button();
             this.headerLayout = new System.Windows.Forms.TableLayoutPanel();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.btnHome = new System.Windows.Forms.Button();
             this.lblTitle = new System.Windows.Forms.Label();
             this.panelBody = new System.Windows.Forms.Panel();
             this.panelContainer = new System.Windows.Forms.Panel();
@@ -75,6 +75,35 @@ namespace ZE_Printer_Evaluation
             this.panelHeader.Size = new System.Drawing.Size(1649, 60);
             this.panelHeader.TabIndex = 1;
             // 
+            // headerLayout
+            // 
+            this.headerLayout.ColumnCount = 3;
+            this.headerLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 88F));
+            this.headerLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.headerLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 200F));
+            this.headerLayout.Controls.Add(this.pictureBox1, 2, 0);
+            this.headerLayout.Controls.Add(this.btnHome, 0, 0);
+            this.headerLayout.Controls.Add(this.lblTitle, 1, 0);
+            this.headerLayout.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.headerLayout.Location = new System.Drawing.Point(0, 0);
+            this.headerLayout.Name = "headerLayout";
+            this.headerLayout.RowCount = 1;
+            this.headerLayout.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.headerLayout.Size = new System.Drawing.Size(1649, 60);
+            this.headerLayout.TabIndex = 6;
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.BackColor = System.Drawing.Color.White;
+            this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
+            this.pictureBox1.Location = new System.Drawing.Point(1452, 3);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(194, 54);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox1.TabIndex = 3;
+            this.pictureBox1.TabStop = false;
+            // 
             // btnHome
             // 
             this.btnHome.BackColor = System.Drawing.Color.White;
@@ -90,53 +119,24 @@ namespace ZE_Printer_Evaluation
             this.btnHome.UseVisualStyleBackColor = false;
             this.btnHome.Visible = false;
             this.btnHome.Click += new System.EventHandler(this.btnHome_Click);
-            //
-            // headerLayout
-            //
-            this.headerLayout.ColumnCount = 3;
-            this.headerLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 88F));
-            this.headerLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.headerLayout.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 200F));
-            this.headerLayout.Controls.Add(this.pictureBox1, 2, 0);
-            this.headerLayout.Controls.Add(this.btnHome, 0, 0);
-            this.headerLayout.Controls.Add(this.lblTitle, 1, 0);
-            this.headerLayout.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.headerLayout.Location = new System.Drawing.Point(0, 0);
-            this.headerLayout.Name = "headerLayout";
-            this.headerLayout.RowCount = 1;
-            this.headerLayout.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.headerLayout.Size = new System.Drawing.Size(1649, 60);
-            this.headerLayout.TabIndex = 6;
-            //
-            // pictureBox1
-            //
-            this.pictureBox1.BackColor = System.Drawing.Color.White;
-            this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(1452, 3);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(194, 54);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox1.TabIndex = 3;
-            this.pictureBox1.TabStop = false;
-            //
+            // 
             // lblTitle
-            //
+            // 
             this.lblTitle.AutoSize = true;
             this.lblTitle.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lblTitle.Font = new System.Drawing.Font("Microsoft JhengHei", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTitle.ForeColor = System.Drawing.Color.White;
             this.lblTitle.Location = new System.Drawing.Point(91, 0);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(1361, 60);
+            this.lblTitle.Size = new System.Drawing.Size(1355, 60);
             this.lblTitle.TabIndex = 2;
             this.lblTitle.Text = "Zebra and Sato Printer Evaluation";
             this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // panelBody
             // 
-            this.panelBody.Controls.Add(this.panelContainer);
             this.panelBody.Controls.Add(this.tileLayout);
+            this.panelBody.Controls.Add(this.panelContainer);
             this.panelBody.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelBody.Location = new System.Drawing.Point(0, 60);
             this.panelBody.Name = "panelBody";
@@ -148,7 +148,7 @@ namespace ZE_Printer_Evaluation
             this.panelContainer.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelContainer.Location = new System.Drawing.Point(0, 0);
             this.panelContainer.Name = "panelContainer";
-            this.panelContainer.Size = new System.Drawing.Size(1649, 699);
+            this.panelContainer.Size = new System.Drawing.Size(1649, 864);
             this.panelContainer.TabIndex = 1;
             this.panelContainer.Visible = false;
             // 
@@ -168,7 +168,7 @@ namespace ZE_Printer_Evaluation
             this.tileLayout.Name = "tileLayout";
             this.tileLayout.RowCount = 1;
             this.tileLayout.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tileLayout.Size = new System.Drawing.Size(1649, 699);
+            this.tileLayout.Size = new System.Drawing.Size(1649, 864);
             this.tileLayout.TabIndex = 0;
             // 
             // panelZE511
@@ -178,7 +178,7 @@ namespace ZE_Printer_Evaluation
             this.panelZE511.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panelZE511.Controls.Add(this.lblZE511);
             this.panelZE511.Controls.Add(this.pictureBoxZE511);
-            this.panelZE511.Location = new System.Drawing.Point(63, 205);
+            this.panelZE511.Location = new System.Drawing.Point(63, 288);
             this.panelZE511.Name = "panelZE511";
             this.panelZE511.Size = new System.Drawing.Size(285, 288);
             this.panelZE511.TabIndex = 2;
@@ -204,7 +204,7 @@ namespace ZE_Printer_Evaluation
             this.pictureBoxZE511.TabIndex = 0;
             this.pictureBoxZE511.TabStop = false;
             this.pictureBoxZE511.Click += new System.EventHandler(this.pictureBoxZE511_Click);
-            //
+            // 
             // panelZE500
             // 
             this.panelZE500.Anchor = System.Windows.Forms.AnchorStyles.None;
@@ -212,7 +212,7 @@ namespace ZE_Printer_Evaluation
             this.panelZE500.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panelZE500.Controls.Add(this.lblZE500);
             this.panelZE500.Controls.Add(this.pictureBoxZE500);
-            this.panelZE500.Location = new System.Drawing.Point(475, 205);
+            this.panelZE500.Location = new System.Drawing.Point(475, 288);
             this.panelZE500.Name = "panelZE500";
             this.panelZE500.Size = new System.Drawing.Size(285, 288);
             this.panelZE500.TabIndex = 5;
@@ -238,7 +238,7 @@ namespace ZE_Printer_Evaluation
             this.pictureBoxZE500.TabIndex = 0;
             this.pictureBoxZE500.TabStop = false;
             this.pictureBoxZE500.Click += new System.EventHandler(this.pictureBoxZE500_Click);
-            //
+            // 
             // panelS84ex
             // 
             this.panelS84ex.Anchor = System.Windows.Forms.AnchorStyles.None;
@@ -246,7 +246,7 @@ namespace ZE_Printer_Evaluation
             this.panelS84ex.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panelS84ex.Controls.Add(this.lblS84ex);
             this.panelS84ex.Controls.Add(this.pictureBoxS84ex);
-            this.panelS84ex.Location = new System.Drawing.Point(887, 205);
+            this.panelS84ex.Location = new System.Drawing.Point(887, 288);
             this.panelS84ex.Name = "panelS84ex";
             this.panelS84ex.Size = new System.Drawing.Size(285, 288);
             this.panelS84ex.TabIndex = 5;
@@ -272,7 +272,7 @@ namespace ZE_Printer_Evaluation
             this.pictureBoxS84ex.TabIndex = 0;
             this.pictureBoxS84ex.TabStop = false;
             this.pictureBoxS84ex.Click += new System.EventHandler(this.pictureBoxS84ex_Click);
-            //
+            // 
             // panelSnx
             // 
             this.panelSnx.Anchor = System.Windows.Forms.AnchorStyles.None;
@@ -280,7 +280,7 @@ namespace ZE_Printer_Evaluation
             this.panelSnx.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panelSnx.Controls.Add(this.lblSnx);
             this.panelSnx.Controls.Add(this.pictureBoxSnx);
-            this.panelSnx.Location = new System.Drawing.Point(1300, 205);
+            this.panelSnx.Location = new System.Drawing.Point(1300, 288);
             this.panelSnx.Name = "panelSnx";
             this.panelSnx.Size = new System.Drawing.Size(285, 288);
             this.panelSnx.TabIndex = 5;
@@ -306,7 +306,7 @@ namespace ZE_Printer_Evaluation
             this.pictureBoxSnx.TabIndex = 0;
             this.pictureBoxSnx.TabStop = false;
             this.pictureBoxSnx.Click += new System.EventHandler(this.pictureBoxSnx_Click);
-            //
+            // 
             // MainForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
