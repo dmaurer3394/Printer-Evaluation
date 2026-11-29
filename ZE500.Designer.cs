@@ -1,4 +1,4 @@
-﻿namespace ZE_Printer_Evaluation
+namespace ZE_Printer_Evaluation
 {
     partial class ZE500
     {
@@ -28,1778 +28,2186 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ZE500));
-            panelInformation = new Panel();
-            label1 = new Label();
-            txtTech = new TextBox();
-            lblRMA = new Label();
-            txtRMA = new TextBox();
-            btnBack = new Button();
-            btnClearCheckboxes = new Button();
-            lblStatedIssue = new Label();
-            txtStatedIssue = new TextBox();
-            lblWorkDone = new Label();
-            txtWorkDone = new TextBox();
-            btnClearForm = new Button();
-            cmbHand = new ComboBox();
-            cmbModel = new ComboBox();
-            cmbDPI = new ComboBox();
-            lalHand = new Label();
-            lblDPI = new Label();
-            lblModel = new Label();
-            cmbDistributor = new ComboBox();
-            lblDistributor = new Label();
-            txtSerialNumber = new TextBox();
-            lblSerialNumber = new Label();
-            lblJobNumber = new Label();
-            dateTimePicker1 = new DateTimePicker();
-            txtJobNumber = new TextBox();
-            lblDate = new Label();
-            btnSubmit = new Button();
-            chkMediaCover = new CheckBox();
-            chkCoverWindow = new CheckBox();
-            chkCoverHinges = new CheckBox();
-            chkControlPanel = new CheckBox();
-            chkControlPanelCovers = new CheckBox();
-            chkElectronicsCover = new CheckBox();
-            chkCoverScrews = new CheckBox();
-            pictureBoxOuterCasing = new PictureBox();
-            lstResults = new ListBox();
-            pictureBoxPrintMechanism = new PictureBox();
-            panelBackground = new Panel();
-            panelRollers = new Panel();
-            chkAssortedHardware = new CheckBox();
-            chkRollers = new CheckBox();
-            lblRollers = new Label();
-            pictureBoxMisc = new PictureBox();
-            panelMediaPathComponents = new Panel();
-            chkPeelScrew = new CheckBox();
-            chkStandardPeelBar = new CheckBox();
-            chkExtendedPeelBar = new CheckBox();
-            chkLatchAndDeflector = new CheckBox();
-            chkRollerPlates = new CheckBox();
-            chkMediaGuides = new CheckBox();
-            chkPeelBracket = new CheckBox();
-            chkUpperPinchRoller = new CheckBox();
-            chkMediaGuidePosts = new CheckBox();
-            chkPlatenSupport = new CheckBox();
-            lblMediaPath = new Label();
-            pictureBoxMediaPathComponents = new PictureBox();
-            panelRibbon = new Panel();
-            chkRibbonCovers = new CheckBox();
-            chkRibbonHardware = new CheckBox();
-            chkRibbonRollers = new CheckBox();
-            chkRibbonSpindles = new CheckBox();
-            chkRibbonGears = new CheckBox();
-            chkRibbonDriveSystem = new CheckBox();
-            chkRibbonShield = new CheckBox();
-            lblRibbonDriveSystem = new Label();
-            pictureBoxRibbonDriveSystem = new PictureBox();
-            panelMediaDriveSystem = new Panel();
-            chkIdler = new CheckBox();
-            chkMediaHardware = new CheckBox();
-            chkRollerCouplers = new CheckBox();
-            chkMediaMotor = new CheckBox();
-            chkMediaBelts = new CheckBox();
-            chkMediaDrive = new CheckBox();
-            chkPulleys = new CheckBox();
-            lblMediaDriveSystem = new Label();
-            pictureBoxMediaDriveSystem = new PictureBox();
-            panelSensors = new Panel();
-            chkPrintheadOpen = new CheckBox();
-            chkRibbonEncoder = new CheckBox();
-            chkMediaDoorOpen = new CheckBox();
-            chkMediaSensor = new CheckBox();
-            chkRibbonSensor = new CheckBox();
-            lblSensors = new Label();
-            pictureBoxSensors = new PictureBox();
-            panelElectronics = new Panel();
-            chkPCBMountingPlates = new CheckBox();
-            chkSlotCovers = new CheckBox();
-            chkReplacementAntenna = new CheckBox();
-            chkElectronicsCables = new CheckBox();
-            chkReplacementRFIDCovers = new CheckBox();
-            chkParallelCard = new CheckBox();
-            chkZebraNetPrintServer = new CheckBox();
-            chkLatchElectronics = new CheckBox();
-            chkRFIDModule = new CheckBox();
-            chkPrintServer = new CheckBox();
-            chkApplicatorPCB = new CheckBox();
-            chkMainLogicBoard = new CheckBox();
-            chkPowerSupply = new CheckBox();
-            chkRibbonPCB = new CheckBox();
-            lblElectronics = new Label();
-            pictureBoxElectronics = new PictureBox();
-            panelOuterCasing = new Panel();
-            lblOuterCasing = new Label();
-            panelPrintMechanism = new Panel();
-            chkLatchPrint = new CheckBox();
-            chkPrintheadPCB = new CheckBox();
-            chkRuler = new CheckBox();
-            chkPrintheadGround = new CheckBox();
-            chkToggle = new CheckBox();
-            chkPrintheadCables = new CheckBox();
-            chkPivotBar = new CheckBox();
-            chkPrintMechanism = new CheckBox();
-            chkPrinthead = new CheckBox();
-            chkRibbonPlate = new CheckBox();
-            lblPrintMechanism = new Label();
-            panelResults = new Panel();
-            btnCreate = new Button();
-            lblDescription = new Label();
-            lblPartNumber = new Label();
-            lstDescription = new ListBox();
-            lblResults = new Label();
-            panelInformation.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxOuterCasing).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxPrintMechanism).BeginInit();
-            panelBackground.SuspendLayout();
-            panelRollers.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxMisc).BeginInit();
-            panelMediaPathComponents.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxMediaPathComponents).BeginInit();
-            panelRibbon.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxRibbonDriveSystem).BeginInit();
-            panelMediaDriveSystem.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxMediaDriveSystem).BeginInit();
-            panelSensors.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxSensors).BeginInit();
-            panelElectronics.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxElectronics).BeginInit();
-            panelOuterCasing.SuspendLayout();
-            panelPrintMechanism.SuspendLayout();
-            panelResults.SuspendLayout();
-            SuspendLayout();
+            this.panelInformation = new System.Windows.Forms.Panel();
+            this.infoGrid = new System.Windows.Forms.TableLayoutPanel();
+            this.txtJobNumber = new System.Windows.Forms.TextBox();
+            this.lblDate = new System.Windows.Forms.Label();
+            this.dateTimePicker1 = new System.Windows.Forms.DateTimePicker();
+            this.cmbHand = new System.Windows.Forms.ComboBox();
+            this.lblSerialNumber = new System.Windows.Forms.Label();
+            this.lblDistributor = new System.Windows.Forms.Label();
+            this.cmbDistributor = new System.Windows.Forms.ComboBox();
+            this.lblDPI = new System.Windows.Forms.Label();
+            this.cmbDPI = new System.Windows.Forms.ComboBox();
+            this.lblRMA = new System.Windows.Forms.Label();
+            this.txtRMA = new System.Windows.Forms.TextBox();
+            this.lblTech = new System.Windows.Forms.Label();
+            this.txtTech = new System.Windows.Forms.TextBox();
+            this.lblModel = new System.Windows.Forms.Label();
+            this.cmbModel = new System.Windows.Forms.ComboBox();
+            this.lblJobNumber = new System.Windows.Forms.Label();
+            this.txtSerialNumber = new System.Windows.Forms.TextBox();
+            this.lalHand = new System.Windows.Forms.Label();
+            this.btnClearCheckboxes = new System.Windows.Forms.Button();
+            this.lblStatedIssue = new System.Windows.Forms.Label();
+            this.txtStatedIssue = new System.Windows.Forms.TextBox();
+            this.lblWorkDone = new System.Windows.Forms.Label();
+            this.txtWorkDone = new System.Windows.Forms.TextBox();
+            this.btnClearForm = new System.Windows.Forms.Button();
+            this.btnSubmit = new System.Windows.Forms.Button();
+            this.chkMediaCover = new System.Windows.Forms.CheckBox();
+            this.chkCoverWindow = new System.Windows.Forms.CheckBox();
+            this.chkCoverHinges = new System.Windows.Forms.CheckBox();
+            this.chkControlPanel = new System.Windows.Forms.CheckBox();
+            this.chkControlPanelCovers = new System.Windows.Forms.CheckBox();
+            this.chkElectronicsCover = new System.Windows.Forms.CheckBox();
+            this.chkCoverScrews = new System.Windows.Forms.CheckBox();
+            this.pictureBoxOuterCasing = new System.Windows.Forms.PictureBox();
+            this.lstResults = new System.Windows.Forms.ListBox();
+            this.pictureBoxPrintMechanism = new System.Windows.Forms.PictureBox();
+            this.panelBackground = new System.Windows.Forms.Panel();
+            this.panelRibbonDriveSystemHeader = new System.Windows.Forms.Panel();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label8 = new System.Windows.Forms.Label();
+            this.label9 = new System.Windows.Forms.Label();
+            this.panelMediaPathComponents = new System.Windows.Forms.Panel();
+            this.panelMediaPathComponentsHeader = new System.Windows.Forms.Panel();
+            this.lblMediaPathComponents = new System.Windows.Forms.Label();
+            this.label11 = new System.Windows.Forms.Label();
+            this.label12 = new System.Windows.Forms.Label();
+            this.chkPeelScrew = new System.Windows.Forms.CheckBox();
+            this.chkStandardPeelBar = new System.Windows.Forms.CheckBox();
+            this.chkExtendedPeelBar = new System.Windows.Forms.CheckBox();
+            this.chkLatchAndDeflector = new System.Windows.Forms.CheckBox();
+            this.chkRollerPlates = new System.Windows.Forms.CheckBox();
+            this.chkMediaGuides = new System.Windows.Forms.CheckBox();
+            this.chkPeelBracket = new System.Windows.Forms.CheckBox();
+            this.chkUpperPinchRoller = new System.Windows.Forms.CheckBox();
+            this.chkMediaGuidePosts = new System.Windows.Forms.CheckBox();
+            this.chkPlatenSupport = new System.Windows.Forms.CheckBox();
+            this.pictureBoxMediaPathComponents = new System.Windows.Forms.PictureBox();
+            this.panelRibbon = new System.Windows.Forms.Panel();
+            this.chkRibbonCovers = new System.Windows.Forms.CheckBox();
+            this.chkRibbonHardware = new System.Windows.Forms.CheckBox();
+            this.chkRibbonRollers = new System.Windows.Forms.CheckBox();
+            this.chkRibbonSpindles = new System.Windows.Forms.CheckBox();
+            this.chkRibbonGears = new System.Windows.Forms.CheckBox();
+            this.chkRibbonDriveSystem = new System.Windows.Forms.CheckBox();
+            this.chkRibbonShield = new System.Windows.Forms.CheckBox();
+            this.pictureBoxRibbonDriveSystem = new System.Windows.Forms.PictureBox();
+            this.panelMediaDriveSystem = new System.Windows.Forms.Panel();
+            this.panelMediaDriveSystemHeader = new System.Windows.Forms.Panel();
+            this.lblMediaDriveSystem = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
+            this.chkIdler = new System.Windows.Forms.CheckBox();
+            this.chkMediaHardware = new System.Windows.Forms.CheckBox();
+            this.chkRollerCouplers = new System.Windows.Forms.CheckBox();
+            this.chkMediaMotor = new System.Windows.Forms.CheckBox();
+            this.chkMediaBelts = new System.Windows.Forms.CheckBox();
+            this.chkMediaDrive = new System.Windows.Forms.CheckBox();
+            this.chkPulleys = new System.Windows.Forms.CheckBox();
+            this.pictureBoxMediaDriveSystem = new System.Windows.Forms.PictureBox();
+            this.panelSensors = new System.Windows.Forms.Panel();
+            this.panelSensorsHeader = new System.Windows.Forms.Panel();
+            this.lblSensors = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.chkPrintheadOpen = new System.Windows.Forms.CheckBox();
+            this.chkRibbonEncoder = new System.Windows.Forms.CheckBox();
+            this.chkMediaDoorOpen = new System.Windows.Forms.CheckBox();
+            this.chkMediaSensor = new System.Windows.Forms.CheckBox();
+            this.chkRibbonSensor = new System.Windows.Forms.CheckBox();
+            this.pictureBoxSensors = new System.Windows.Forms.PictureBox();
+            this.panelPrintMechanism = new System.Windows.Forms.Panel();
+            this.panelPrintMechanismHeader = new System.Windows.Forms.Panel();
+            this.label2 = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
+            this.lblPrintMechanism = new System.Windows.Forms.Label();
+            this.chkLatchPrint = new System.Windows.Forms.CheckBox();
+            this.chkPrintheadPCB = new System.Windows.Forms.CheckBox();
+            this.chkRuler = new System.Windows.Forms.CheckBox();
+            this.chkPrintheadGround = new System.Windows.Forms.CheckBox();
+            this.chkToggle = new System.Windows.Forms.CheckBox();
+            this.chkPrintheadCables = new System.Windows.Forms.CheckBox();
+            this.chkPivotBar = new System.Windows.Forms.CheckBox();
+            this.chkPrintMechanism = new System.Windows.Forms.CheckBox();
+            this.chkPrinthead = new System.Windows.Forms.CheckBox();
+            this.chkRibbonPlate = new System.Windows.Forms.CheckBox();
+            this.panelResults = new System.Windows.Forms.Panel();
+            this.btnCreate = new System.Windows.Forms.Button();
+            this.lblDescription = new System.Windows.Forms.Label();
+            this.lblPartNumber = new System.Windows.Forms.Label();
+            this.lstDescription = new System.Windows.Forms.ListBox();
+            this.lblResults = new System.Windows.Forms.Label();
+            this.panelElectronics = new System.Windows.Forms.Panel();
+            this.chkPCBMountingPlates = new System.Windows.Forms.CheckBox();
+            this.chkSlotCovers = new System.Windows.Forms.CheckBox();
+            this.chkReplacementAntenna = new System.Windows.Forms.CheckBox();
+            this.chkElectronicsCables = new System.Windows.Forms.CheckBox();
+            this.chkReplacementRFIDCovers = new System.Windows.Forms.CheckBox();
+            this.chkParallelCard = new System.Windows.Forms.CheckBox();
+            this.chkZebraNetPrintServer = new System.Windows.Forms.CheckBox();
+            this.chkLatchElectronics = new System.Windows.Forms.CheckBox();
+            this.panelElectronicsHeader = new System.Windows.Forms.Panel();
+            this.lblElectronics = new System.Windows.Forms.Label();
+            this.chkRFIDModule = new System.Windows.Forms.CheckBox();
+            this.chkPrintServer = new System.Windows.Forms.CheckBox();
+            this.chkApplicatorPCB = new System.Windows.Forms.CheckBox();
+            this.chkMainLogicBoard = new System.Windows.Forms.CheckBox();
+            this.chkPowerSupply = new System.Windows.Forms.CheckBox();
+            this.chkRibbonPCB = new System.Windows.Forms.CheckBox();
+            this.pictureBoxElectronics = new System.Windows.Forms.PictureBox();
+            this.panelRollers = new System.Windows.Forms.Panel();
+            this.chkAssortedHardware = new System.Windows.Forms.CheckBox();
+            this.chkRollers = new System.Windows.Forms.CheckBox();
+            this.pictureBoxMisc = new System.Windows.Forms.PictureBox();
+            this.panelRollerHeader = new System.Windows.Forms.Panel();
+            this.lblRollers = new System.Windows.Forms.Label();
+            this.panelOuterCasing = new System.Windows.Forms.Panel();
+            this.panelOuterCasingHeader = new System.Windows.Forms.Panel();
+            this.lblOuterCasing = new System.Windows.Forms.Label();
+            this.panelPhotos = new System.Windows.Forms.Panel();
+            this.panelPhotosHeader = new System.Windows.Forms.Panel();
+            this.lblAttachedPhotos = new System.Windows.Forms.Label();
+            this.btnAttachPhotos = new System.Windows.Forms.Button();
+            this.btnRemovePhoto = new System.Windows.Forms.Button();
+            this.btnClearPhotos = new System.Windows.Forms.Button();
+            this.lstAttachedPhotos = new System.Windows.Forms.ListBox();
+            this.pictureBoxPhotoPreview = new System.Windows.Forms.PictureBox();
+            this.panelInformation.SuspendLayout();
+            this.infoGrid.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxOuterCasing)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxPrintMechanism)).BeginInit();
+            this.panelBackground.SuspendLayout();
+            this.panelRibbonDriveSystemHeader.SuspendLayout();
+            this.panelMediaPathComponents.SuspendLayout();
+            this.panelMediaPathComponentsHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxMediaPathComponents)).BeginInit();
+            this.panelRibbon.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxRibbonDriveSystem)).BeginInit();
+            this.panelMediaDriveSystem.SuspendLayout();
+            this.panelMediaDriveSystemHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxMediaDriveSystem)).BeginInit();
+            this.panelSensors.SuspendLayout();
+            this.panelSensorsHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxSensors)).BeginInit();
+            this.panelPrintMechanism.SuspendLayout();
+            this.panelPrintMechanismHeader.SuspendLayout();
+            this.panelResults.SuspendLayout();
+            this.panelElectronics.SuspendLayout();
+            this.panelElectronicsHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxElectronics)).BeginInit();
+            this.panelRollers.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxMisc)).BeginInit();
+            this.panelRollerHeader.SuspendLayout();
+            this.panelOuterCasing.SuspendLayout();
+            this.panelOuterCasingHeader.SuspendLayout();
+            this.panelPhotos.SuspendLayout();
+            this.panelPhotosHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxPhotoPreview)).BeginInit();
+            this.SuspendLayout();
             // 
             // panelInformation
             // 
-            panelInformation.BackColor = Color.FromArgb(0, 56, 149);
-            panelInformation.Controls.Add(label1);
-            panelInformation.Controls.Add(txtTech);
-            panelInformation.Controls.Add(lblRMA);
-            panelInformation.Controls.Add(txtRMA);
-            panelInformation.Controls.Add(btnBack);
-            panelInformation.Controls.Add(btnClearCheckboxes);
-            panelInformation.Controls.Add(lblStatedIssue);
-            panelInformation.Controls.Add(txtStatedIssue);
-            panelInformation.Controls.Add(lblWorkDone);
-            panelInformation.Controls.Add(txtWorkDone);
-            panelInformation.Controls.Add(btnClearForm);
-            panelInformation.Controls.Add(cmbHand);
-            panelInformation.Controls.Add(cmbModel);
-            panelInformation.Controls.Add(cmbDPI);
-            panelInformation.Controls.Add(lalHand);
-            panelInformation.Controls.Add(lblDPI);
-            panelInformation.Controls.Add(lblModel);
-            panelInformation.Controls.Add(cmbDistributor);
-            panelInformation.Controls.Add(lblDistributor);
-            panelInformation.Controls.Add(txtSerialNumber);
-            panelInformation.Controls.Add(lblSerialNumber);
-            panelInformation.Controls.Add(lblJobNumber);
-            panelInformation.Controls.Add(dateTimePicker1);
-            panelInformation.Controls.Add(txtJobNumber);
-            panelInformation.Controls.Add(lblDate);
-            panelInformation.Location = new Point(16, 8);
-            panelInformation.Margin = new Padding(3, 2, 3, 2);
-            panelInformation.Name = "panelInformation";
-            panelInformation.Size = new Size(936, 344);
-            panelInformation.TabIndex = 32;
+            this.panelInformation.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.panelInformation.Controls.Add(this.infoGrid);
+            this.panelInformation.Controls.Add(this.btnClearCheckboxes);
+            this.panelInformation.Controls.Add(this.lblStatedIssue);
+            this.panelInformation.Controls.Add(this.txtStatedIssue);
+            this.panelInformation.Controls.Add(this.lblWorkDone);
+            this.panelInformation.Controls.Add(this.txtWorkDone);
+            this.panelInformation.Controls.Add(this.btnClearForm);
+            this.panelInformation.Location = new System.Drawing.Point(14, 7);
+            this.panelInformation.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelInformation.Name = "panelInformation";
+            this.panelInformation.Size = new System.Drawing.Size(802, 298);
+            this.panelInformation.TabIndex = 32;
             // 
-            // label1
+            // infoGrid
             // 
-            label1.AutoSize = true;
-            label1.BackColor = Color.FromArgb(0, 56, 149);
-            label1.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.ForeColor = Color.White;
-            label1.Location = new Point(505, 72);
-            label1.Name = "label1";
-            label1.Size = new Size(86, 19);
-            label1.TabIndex = 31;
-            label1.Text = "Technician";
-            // 
-            // txtTech
-            // 
-            txtTech.Location = new Point(600, 70);
-            txtTech.Margin = new Padding(3, 2, 3, 2);
-            txtTech.Name = "txtTech";
-            txtTech.Size = new Size(61, 23);
-            txtTech.TabIndex = 30;
-            // 
-            // lblRMA
-            // 
-            lblRMA.AutoSize = true;
-            lblRMA.BackColor = Color.FromArgb(0, 56, 149);
-            lblRMA.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblRMA.ForeColor = Color.White;
-            lblRMA.Location = new Point(243, 72);
-            lblRMA.Name = "lblRMA";
-            lblRMA.Size = new Size(109, 19);
-            lblRMA.TabIndex = 29;
-            lblRMA.Text = "RMA Number";
-            // 
-            // txtRMA
-            // 
-            txtRMA.Location = new Point(360, 70);
-            txtRMA.Margin = new Padding(3, 2, 3, 2);
-            txtRMA.Name = "txtRMA";
-            txtRMA.Size = new Size(106, 23);
-            txtRMA.TabIndex = 28;
-            // 
-            // btnBack
-            // 
-            btnBack.BackColor = Color.FromArgb(108, 143, 1);
-            btnBack.FlatAppearance.BorderColor = Color.Black;
-            btnBack.FlatStyle = FlatStyle.Flat;
-            btnBack.Font = new Font("Microsoft JhengHei", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnBack.ForeColor = Color.White;
-            btnBack.Location = new Point(8, 8);
-            btnBack.Margin = new Padding(3, 2, 3, 2);
-            btnBack.Name = "btnBack";
-            btnBack.Size = new Size(104, 36);
-            btnBack.TabIndex = 27;
-            btnBack.Text = "Back";
-            btnBack.UseVisualStyleBackColor = false;
-            // 
-            // btnClearCheckboxes
-            // 
-            btnClearCheckboxes.BackColor = Color.White;
-            btnClearCheckboxes.FlatStyle = FlatStyle.Flat;
-            btnClearCheckboxes.Font = new Font("Microsoft JhengHei", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnClearCheckboxes.ForeColor = Color.Black;
-            btnClearCheckboxes.Location = new Point(120, 8);
-            btnClearCheckboxes.Margin = new Padding(3, 2, 3, 2);
-            btnClearCheckboxes.Name = "btnClearCheckboxes";
-            btnClearCheckboxes.Size = new Size(100, 76);
-            btnClearCheckboxes.TabIndex = 26;
-            btnClearCheckboxes.Text = "Clear Checkboxes";
-            btnClearCheckboxes.UseVisualStyleBackColor = false;
-            btnClearCheckboxes.Click += btnClearCheckboxes_Click;
-            // 
-            // lblStatedIssue
-            // 
-            lblStatedIssue.AutoSize = true;
-            lblStatedIssue.BackColor = Color.FromArgb(0, 56, 149);
-            lblStatedIssue.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblStatedIssue.ForeColor = Color.White;
-            lblStatedIssue.Location = new Point(112, 104);
-            lblStatedIssue.Name = "lblStatedIssue";
-            lblStatedIssue.Size = new Size(127, 19);
-            lblStatedIssue.TabIndex = 25;
-            lblStatedIssue.Text = "Suspected Issue";
-            // 
-            // txtStatedIssue
-            // 
-            txtStatedIssue.Location = new Point(8, 136);
-            txtStatedIssue.Multiline = true;
-            txtStatedIssue.Name = "txtStatedIssue";
-            txtStatedIssue.Size = new Size(336, 192);
-            txtStatedIssue.TabIndex = 9;
-            // 
-            // lblWorkDone
-            // 
-            lblWorkDone.AutoSize = true;
-            lblWorkDone.BackColor = Color.FromArgb(0, 56, 149);
-            lblWorkDone.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblWorkDone.ForeColor = Color.White;
-            lblWorkDone.Location = new Point(600, 104);
-            lblWorkDone.Name = "lblWorkDone";
-            lblWorkDone.Size = new Size(93, 19);
-            lblWorkDone.TabIndex = 22;
-            lblWorkDone.Text = "Work Done";
-            // 
-            // txtWorkDone
-            // 
-            txtWorkDone.BackColor = Color.White;
-            txtWorkDone.Location = new Point(368, 136);
-            txtWorkDone.Margin = new Padding(3, 2, 3, 2);
-            txtWorkDone.Multiline = true;
-            txtWorkDone.Name = "txtWorkDone";
-            txtWorkDone.Size = new Size(552, 192);
-            txtWorkDone.TabIndex = 10;
-            // 
-            // btnClearForm
-            // 
-            btnClearForm.BackColor = Color.White;
-            btnClearForm.FlatStyle = FlatStyle.Flat;
-            btnClearForm.Font = new Font("Microsoft JhengHei", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnClearForm.ForeColor = Color.Black;
-            btnClearForm.Location = new Point(8, 48);
-            btnClearForm.Margin = new Padding(3, 2, 3, 2);
-            btnClearForm.Name = "btnClearForm";
-            btnClearForm.Size = new Size(104, 36);
-            btnClearForm.TabIndex = 4;
-            btnClearForm.Text = "Clear Form";
-            btnClearForm.UseVisualStyleBackColor = false;
-            btnClearForm.Click += btnClearForm_Click;
-            // 
-            // cmbHand
-            // 
-            cmbHand.DropDownStyle = ComboBoxStyle.DropDownList;
-            cmbHand.FormattingEnabled = true;
-            cmbHand.Location = new Point(696, 50);
-            cmbHand.Margin = new Padding(3, 2, 3, 2);
-            cmbHand.Name = "cmbHand";
-            cmbHand.Size = new Size(67, 23);
-            cmbHand.TabIndex = 6;
-            // 
-            // cmbModel
-            // 
-            cmbModel.DropDownStyle = ComboBoxStyle.DropDownList;
-            cmbModel.FormattingEnabled = true;
-            cmbModel.Location = new Point(856, 50);
-            cmbModel.Margin = new Padding(3, 2, 3, 2);
-            cmbModel.Name = "cmbModel";
-            cmbModel.Size = new Size(67, 23);
-            cmbModel.TabIndex = 8;
-            // 
-            // cmbDPI
-            // 
-            cmbDPI.DropDownStyle = ComboBoxStyle.DropDownList;
-            cmbDPI.FormattingEnabled = true;
-            cmbDPI.Location = new Point(776, 50);
-            cmbDPI.Margin = new Padding(3, 2, 3, 2);
-            cmbDPI.Name = "cmbDPI";
-            cmbDPI.Size = new Size(67, 23);
-            cmbDPI.TabIndex = 7;
-            // 
-            // lalHand
-            // 
-            lalHand.AutoSize = true;
-            lalHand.BackColor = Color.FromArgb(0, 56, 149);
-            lalHand.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lalHand.ForeColor = Color.White;
-            lalHand.Location = new Point(705, 24);
-            lalHand.Name = "lalHand";
-            lalHand.Size = new Size(48, 19);
-            lalHand.TabIndex = 8;
-            lalHand.Text = "Hand";
-            // 
-            // lblDPI
-            // 
-            lblDPI.AutoSize = true;
-            lblDPI.BackColor = Color.FromArgb(0, 56, 149);
-            lblDPI.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblDPI.ForeColor = Color.White;
-            lblDPI.Location = new Point(792, 24);
-            lblDPI.Name = "lblDPI";
-            lblDPI.Size = new Size(35, 19);
-            lblDPI.TabIndex = 9;
-            lblDPI.Text = "DPI";
-            // 
-            // lblModel
-            // 
-            lblModel.AutoSize = true;
-            lblModel.BackColor = Color.FromArgb(0, 56, 149);
-            lblModel.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblModel.ForeColor = Color.White;
-            lblModel.Location = new Point(861, 24);
-            lblModel.Name = "lblModel";
-            lblModel.Size = new Size(57, 19);
-            lblModel.TabIndex = 10;
-            lblModel.Text = "Model";
-            // 
-            // cmbDistributor
-            // 
-            cmbDistributor.FormattingEnabled = true;
-            cmbDistributor.Location = new Point(600, 40);
-            cmbDistributor.Margin = new Padding(3, 2, 3, 2);
-            cmbDistributor.Name = "cmbDistributor";
-            cmbDistributor.Size = new Size(61, 23);
-            cmbDistributor.TabIndex = 3;
-            // 
-            // lblDistributor
-            // 
-            lblDistributor.AutoSize = true;
-            lblDistributor.BackColor = Color.FromArgb(0, 56, 149);
-            lblDistributor.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblDistributor.ForeColor = Color.White;
-            lblDistributor.Location = new Point(504, 42);
-            lblDistributor.Name = "lblDistributor";
-            lblDistributor.Size = new Size(89, 19);
-            lblDistributor.TabIndex = 18;
-            lblDistributor.Text = "Distributor";
-            // 
-            // txtSerialNumber
-            // 
-            txtSerialNumber.Location = new Point(360, 40);
-            txtSerialNumber.Margin = new Padding(3, 2, 3, 2);
-            txtSerialNumber.Name = "txtSerialNumber";
-            txtSerialNumber.Size = new Size(106, 23);
-            txtSerialNumber.TabIndex = 2;
-            // 
-            // lblSerialNumber
-            // 
-            lblSerialNumber.AutoSize = true;
-            lblSerialNumber.BackColor = Color.FromArgb(0, 56, 149);
-            lblSerialNumber.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblSerialNumber.ForeColor = Color.White;
-            lblSerialNumber.Location = new Point(242, 42);
-            lblSerialNumber.Name = "lblSerialNumber";
-            lblSerialNumber.Size = new Size(113, 19);
-            lblSerialNumber.TabIndex = 17;
-            lblSerialNumber.Text = "Serial Number";
-            // 
-            // lblJobNumber
-            // 
-            lblJobNumber.AutoSize = true;
-            lblJobNumber.BackColor = Color.FromArgb(0, 56, 149);
-            lblJobNumber.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblJobNumber.ForeColor = Color.White;
-            lblJobNumber.Location = new Point(250, 12);
-            lblJobNumber.Name = "lblJobNumber";
-            lblJobNumber.Size = new Size(99, 19);
-            lblJobNumber.TabIndex = 15;
-            lblJobNumber.Text = "Job Number";
-            // 
-            // dateTimePicker1
-            // 
-            dateTimePicker1.Format = DateTimePickerFormat.Short;
-            dateTimePicker1.Location = new Point(549, 10);
-            dateTimePicker1.Margin = new Padding(3, 2, 3, 2);
-            dateTimePicker1.MaxDate = new DateTime(2030, 1, 1, 0, 0, 0, 0);
-            dateTimePicker1.MinDate = new DateTime(2026, 1, 1, 0, 0, 0, 0);
-            dateTimePicker1.Name = "dateTimePicker1";
-            dateTimePicker1.Size = new Size(112, 23);
-            dateTimePicker1.TabIndex = 1;
-            dateTimePicker1.Value = new DateTime(2026, 7, 31, 0, 0, 0, 0);
+            this.infoGrid.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.infoGrid.ColumnCount = 6;
+            this.infoGrid.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 129F));
+            this.infoGrid.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 112F));
+            this.infoGrid.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 102F));
+            this.infoGrid.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 99F));
+            this.infoGrid.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 77F));
+            this.infoGrid.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 105F));
+            this.infoGrid.Controls.Add(this.txtJobNumber, 1, 0);
+            this.infoGrid.Controls.Add(this.lblDate, 2, 0);
+            this.infoGrid.Controls.Add(this.dateTimePicker1, 3, 0);
+            this.infoGrid.Controls.Add(this.cmbHand, 5, 0);
+            this.infoGrid.Controls.Add(this.lblSerialNumber, 0, 1);
+            this.infoGrid.Controls.Add(this.lblDistributor, 2, 1);
+            this.infoGrid.Controls.Add(this.cmbDistributor, 3, 1);
+            this.infoGrid.Controls.Add(this.lblDPI, 4, 1);
+            this.infoGrid.Controls.Add(this.cmbDPI, 5, 1);
+            this.infoGrid.Controls.Add(this.lblRMA, 0, 2);
+            this.infoGrid.Controls.Add(this.txtRMA, 1, 2);
+            this.infoGrid.Controls.Add(this.lblTech, 2, 2);
+            this.infoGrid.Controls.Add(this.txtTech, 3, 2);
+            this.infoGrid.Controls.Add(this.lblModel, 4, 2);
+            this.infoGrid.Controls.Add(this.cmbModel, 5, 2);
+            this.infoGrid.Controls.Add(this.lblJobNumber, 0, 0);
+            this.infoGrid.Controls.Add(this.txtSerialNumber, 1, 1);
+            this.infoGrid.Controls.Add(this.lalHand, 4, 0);
+            this.infoGrid.Location = new System.Drawing.Point(168, 8);
+            this.infoGrid.Margin = new System.Windows.Forms.Padding(0);
+            this.infoGrid.Name = "infoGrid";
+            this.infoGrid.RowCount = 3;
+            this.infoGrid.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 28F));
+            this.infoGrid.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 28F));
+            this.infoGrid.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 28F));
+            this.infoGrid.Size = new System.Drawing.Size(624, 83);
+            this.infoGrid.TabIndex = 40;
             // 
             // txtJobNumber
             // 
-            txtJobNumber.Location = new Point(360, 10);
-            txtJobNumber.Margin = new Padding(3, 2, 3, 2);
-            txtJobNumber.Name = "txtJobNumber";
-            txtJobNumber.Size = new Size(106, 23);
-            txtJobNumber.TabIndex = 0;
+            this.txtJobNumber.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.txtJobNumber.Location = new System.Drawing.Point(132, 4);
+            this.txtJobNumber.Margin = new System.Windows.Forms.Padding(3, 3, 3, 2);
+            this.txtJobNumber.Name = "txtJobNumber";
+            this.txtJobNumber.Size = new System.Drawing.Size(91, 20);
+            this.txtJobNumber.TabIndex = 0;
             // 
             // lblDate
             // 
-            lblDate.AutoSize = true;
-            lblDate.BackColor = Color.FromArgb(0, 56, 149);
-            lblDate.Font = new Font("Microsoft JhengHei", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblDate.ForeColor = Color.White;
-            lblDate.Location = new Point(500, 12);
-            lblDate.Name = "lblDate";
-            lblDate.Size = new Size(44, 19);
-            lblDate.TabIndex = 16;
-            lblDate.Text = "Date";
+            this.lblDate.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.lblDate.AutoSize = true;
+            this.lblDate.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblDate.Font = new System.Drawing.Font("Microsoft JhengHei", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblDate.ForeColor = System.Drawing.Color.White;
+            this.lblDate.Location = new System.Drawing.Point(246, 5);
+            this.lblDate.Margin = new System.Windows.Forms.Padding(5, 5, 3, 3);
+            this.lblDate.Name = "lblDate";
+            this.lblDate.Size = new System.Drawing.Size(44, 19);
+            this.lblDate.TabIndex = 16;
+            this.lblDate.Text = "Date";
+            // 
+            // dateTimePicker1
+            // 
+            this.dateTimePicker1.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.dateTimePicker1.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dateTimePicker1.Location = new System.Drawing.Point(346, 4);
+            this.dateTimePicker1.Margin = new System.Windows.Forms.Padding(3, 3, 3, 2);
+            this.dateTimePicker1.Name = "dateTimePicker1";
+            this.dateTimePicker1.Size = new System.Drawing.Size(93, 20);
+            this.dateTimePicker1.TabIndex = 1;
+            this.dateTimePicker1.Value = new System.DateTime(2026, 7, 31, 0, 0, 0, 0);
+            // 
+            // cmbHand
+            // 
+            this.cmbHand.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.cmbHand.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbHand.FormattingEnabled = true;
+            this.cmbHand.Location = new System.Drawing.Point(522, 4);
+            this.cmbHand.Margin = new System.Windows.Forms.Padding(3, 3, 3, 2);
+            this.cmbHand.Name = "cmbHand";
+            this.cmbHand.Size = new System.Drawing.Size(75, 21);
+            this.cmbHand.TabIndex = 6;
+            // 
+            // lblSerialNumber
+            // 
+            this.lblSerialNumber.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.lblSerialNumber.AutoSize = true;
+            this.lblSerialNumber.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblSerialNumber.Font = new System.Drawing.Font("Microsoft JhengHei", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblSerialNumber.ForeColor = System.Drawing.Color.White;
+            this.lblSerialNumber.Location = new System.Drawing.Point(5, 33);
+            this.lblSerialNumber.Margin = new System.Windows.Forms.Padding(5, 5, 3, 3);
+            this.lblSerialNumber.Name = "lblSerialNumber";
+            this.lblSerialNumber.Size = new System.Drawing.Size(113, 19);
+            this.lblSerialNumber.TabIndex = 17;
+            this.lblSerialNumber.Text = "Serial Number";
+            // 
+            // lblDistributor
+            // 
+            this.lblDistributor.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.lblDistributor.AutoSize = true;
+            this.lblDistributor.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblDistributor.Font = new System.Drawing.Font("Microsoft JhengHei", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblDistributor.ForeColor = System.Drawing.Color.White;
+            this.lblDistributor.Location = new System.Drawing.Point(246, 33);
+            this.lblDistributor.Margin = new System.Windows.Forms.Padding(5, 5, 3, 3);
+            this.lblDistributor.Name = "lblDistributor";
+            this.lblDistributor.Size = new System.Drawing.Size(89, 19);
+            this.lblDistributor.TabIndex = 18;
+            this.lblDistributor.Text = "Distributor";
+            // 
+            // cmbDistributor
+            // 
+            this.cmbDistributor.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.cmbDistributor.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbDistributor.FormattingEnabled = true;
+            this.cmbDistributor.Location = new System.Drawing.Point(346, 32);
+            this.cmbDistributor.Margin = new System.Windows.Forms.Padding(3, 3, 3, 2);
+            this.cmbDistributor.Name = "cmbDistributor";
+            this.cmbDistributor.Size = new System.Drawing.Size(69, 21);
+            this.cmbDistributor.TabIndex = 3;
+            // 
+            // lblDPI
+            // 
+            this.lblDPI.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.lblDPI.AutoSize = true;
+            this.lblDPI.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblDPI.Font = new System.Drawing.Font("Microsoft JhengHei", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblDPI.ForeColor = System.Drawing.Color.White;
+            this.lblDPI.Location = new System.Drawing.Point(447, 33);
+            this.lblDPI.Margin = new System.Windows.Forms.Padding(5, 5, 3, 3);
+            this.lblDPI.Name = "lblDPI";
+            this.lblDPI.Size = new System.Drawing.Size(35, 19);
+            this.lblDPI.TabIndex = 9;
+            this.lblDPI.Text = "DPI";
+            // 
+            // cmbDPI
+            // 
+            this.cmbDPI.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.cmbDPI.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbDPI.FormattingEnabled = true;
+            this.cmbDPI.Location = new System.Drawing.Point(522, 32);
+            this.cmbDPI.Margin = new System.Windows.Forms.Padding(3, 3, 3, 2);
+            this.cmbDPI.Name = "cmbDPI";
+            this.cmbDPI.Size = new System.Drawing.Size(75, 21);
+            this.cmbDPI.TabIndex = 7;
+            // 
+            // lblRMA
+            // 
+            this.lblRMA.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.lblRMA.AutoSize = true;
+            this.lblRMA.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblRMA.Font = new System.Drawing.Font("Microsoft JhengHei", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblRMA.ForeColor = System.Drawing.Color.White;
+            this.lblRMA.Location = new System.Drawing.Point(5, 61);
+            this.lblRMA.Margin = new System.Windows.Forms.Padding(5, 5, 3, 3);
+            this.lblRMA.Name = "lblRMA";
+            this.lblRMA.Size = new System.Drawing.Size(109, 19);
+            this.lblRMA.TabIndex = 29;
+            this.lblRMA.Text = "RMA Number";
+            // 
+            // txtRMA
+            // 
+            this.txtRMA.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.txtRMA.Location = new System.Drawing.Point(132, 60);
+            this.txtRMA.Margin = new System.Windows.Forms.Padding(3, 3, 3, 2);
+            this.txtRMA.Name = "txtRMA";
+            this.txtRMA.Size = new System.Drawing.Size(91, 20);
+            this.txtRMA.TabIndex = 28;
+            // 
+            // lblTech
+            // 
+            this.lblTech.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.lblTech.AutoSize = true;
+            this.lblTech.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblTech.Font = new System.Drawing.Font("Microsoft JhengHei", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTech.ForeColor = System.Drawing.Color.White;
+            this.lblTech.Location = new System.Drawing.Point(246, 61);
+            this.lblTech.Margin = new System.Windows.Forms.Padding(5, 5, 3, 3);
+            this.lblTech.Name = "lblTech";
+            this.lblTech.Size = new System.Drawing.Size(86, 19);
+            this.lblTech.TabIndex = 31;
+            this.lblTech.Text = "Technician";
+            // 
+            // txtTech
+            // 
+            this.txtTech.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.txtTech.Location = new System.Drawing.Point(346, 60);
+            this.txtTech.Margin = new System.Windows.Forms.Padding(3, 3, 3, 2);
+            this.txtTech.Name = "txtTech";
+            this.txtTech.Size = new System.Drawing.Size(69, 20);
+            this.txtTech.TabIndex = 30;
+            // 
+            // lblModel
+            // 
+            this.lblModel.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.lblModel.AutoSize = true;
+            this.lblModel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblModel.Font = new System.Drawing.Font("Microsoft JhengHei", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblModel.ForeColor = System.Drawing.Color.White;
+            this.lblModel.Location = new System.Drawing.Point(447, 61);
+            this.lblModel.Margin = new System.Windows.Forms.Padding(5, 5, 3, 3);
+            this.lblModel.Name = "lblModel";
+            this.lblModel.Size = new System.Drawing.Size(57, 19);
+            this.lblModel.TabIndex = 10;
+            this.lblModel.Text = "Model";
+            // 
+            // cmbModel
+            // 
+            this.cmbModel.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.cmbModel.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbModel.FormattingEnabled = true;
+            this.cmbModel.Location = new System.Drawing.Point(522, 60);
+            this.cmbModel.Margin = new System.Windows.Forms.Padding(3, 3, 3, 2);
+            this.cmbModel.Name = "cmbModel";
+            this.cmbModel.Size = new System.Drawing.Size(75, 21);
+            this.cmbModel.TabIndex = 8;
+            // 
+            // lblJobNumber
+            // 
+            this.lblJobNumber.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.lblJobNumber.AutoSize = true;
+            this.lblJobNumber.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblJobNumber.Font = new System.Drawing.Font("Microsoft JhengHei", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblJobNumber.ForeColor = System.Drawing.Color.White;
+            this.lblJobNumber.Location = new System.Drawing.Point(5, 5);
+            this.lblJobNumber.Margin = new System.Windows.Forms.Padding(5, 5, 3, 3);
+            this.lblJobNumber.Name = "lblJobNumber";
+            this.lblJobNumber.Size = new System.Drawing.Size(99, 19);
+            this.lblJobNumber.TabIndex = 15;
+            this.lblJobNumber.Text = "Job Number";
+            // 
+            // txtSerialNumber
+            // 
+            this.txtSerialNumber.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.txtSerialNumber.Location = new System.Drawing.Point(132, 32);
+            this.txtSerialNumber.Margin = new System.Windows.Forms.Padding(3, 3, 3, 2);
+            this.txtSerialNumber.Name = "txtSerialNumber";
+            this.txtSerialNumber.Size = new System.Drawing.Size(91, 20);
+            this.txtSerialNumber.TabIndex = 2;
+            // 
+            // lalHand
+            // 
+            this.lalHand.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.lalHand.AutoSize = true;
+            this.lalHand.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lalHand.Font = new System.Drawing.Font("Microsoft JhengHei", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lalHand.ForeColor = System.Drawing.Color.White;
+            this.lalHand.Location = new System.Drawing.Point(447, 5);
+            this.lalHand.Margin = new System.Windows.Forms.Padding(5, 5, 3, 3);
+            this.lalHand.Name = "lalHand";
+            this.lalHand.Size = new System.Drawing.Size(48, 19);
+            this.lalHand.TabIndex = 8;
+            this.lalHand.Text = "Hand";
+            // 
+            // btnClearCheckboxes
+            // 
+            this.btnClearCheckboxes.BackColor = System.Drawing.Color.White;
+            this.btnClearCheckboxes.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnClearCheckboxes.Font = new System.Drawing.Font("Microsoft JhengHei", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnClearCheckboxes.ForeColor = System.Drawing.Color.Black;
+            this.btnClearCheckboxes.Location = new System.Drawing.Point(7, 7);
+            this.btnClearCheckboxes.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnClearCheckboxes.Name = "btnClearCheckboxes";
+            this.btnClearCheckboxes.Size = new System.Drawing.Size(145, 31);
+            this.btnClearCheckboxes.TabIndex = 26;
+            this.btnClearCheckboxes.Text = "Clear Checkboxes";
+            this.btnClearCheckboxes.UseVisualStyleBackColor = false;
+            this.btnClearCheckboxes.Click += new System.EventHandler(this.btnClearCheckboxes_Click);
+            // 
+            // lblStatedIssue
+            // 
+            this.lblStatedIssue.AutoSize = true;
+            this.lblStatedIssue.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblStatedIssue.Font = new System.Drawing.Font("Microsoft JhengHei", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblStatedIssue.ForeColor = System.Drawing.Color.White;
+            this.lblStatedIssue.Location = new System.Drawing.Point(90, 96);
+            this.lblStatedIssue.Name = "lblStatedIssue";
+            this.lblStatedIssue.Size = new System.Drawing.Size(127, 19);
+            this.lblStatedIssue.TabIndex = 25;
+            this.lblStatedIssue.Text = "Suspected Issue";
+            // 
+            // txtStatedIssue
+            // 
+            this.txtStatedIssue.Location = new System.Drawing.Point(7, 118);
+            this.txtStatedIssue.Multiline = true;
+            this.txtStatedIssue.Name = "txtStatedIssue";
+            this.txtStatedIssue.Size = new System.Drawing.Size(289, 167);
+            this.txtStatedIssue.TabIndex = 9;
+            // 
+            // lblWorkDone
+            // 
+            this.lblWorkDone.AutoSize = true;
+            this.lblWorkDone.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblWorkDone.Font = new System.Drawing.Font("Microsoft JhengHei", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblWorkDone.ForeColor = System.Drawing.Color.White;
+            this.lblWorkDone.Location = new System.Drawing.Point(512, 96);
+            this.lblWorkDone.Name = "lblWorkDone";
+            this.lblWorkDone.Size = new System.Drawing.Size(93, 19);
+            this.lblWorkDone.TabIndex = 22;
+            this.lblWorkDone.Text = "Work Done";
+            // 
+            // txtWorkDone
+            // 
+            this.txtWorkDone.BackColor = System.Drawing.Color.White;
+            this.txtWorkDone.Location = new System.Drawing.Point(315, 118);
+            this.txtWorkDone.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtWorkDone.Multiline = true;
+            this.txtWorkDone.Name = "txtWorkDone";
+            this.txtWorkDone.Size = new System.Drawing.Size(474, 167);
+            this.txtWorkDone.TabIndex = 10;
+            // 
+            // btnClearForm
+            // 
+            this.btnClearForm.BackColor = System.Drawing.Color.White;
+            this.btnClearForm.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnClearForm.Font = new System.Drawing.Font("Microsoft JhengHei", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnClearForm.ForeColor = System.Drawing.Color.Black;
+            this.btnClearForm.Location = new System.Drawing.Point(7, 42);
+            this.btnClearForm.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnClearForm.Name = "btnClearForm";
+            this.btnClearForm.Size = new System.Drawing.Size(145, 31);
+            this.btnClearForm.TabIndex = 4;
+            this.btnClearForm.Text = "Clear Form";
+            this.btnClearForm.UseVisualStyleBackColor = false;
+            this.btnClearForm.Click += new System.EventHandler(this.btnClearForm_Click);
             // 
             // btnSubmit
             // 
-            btnSubmit.BackColor = Color.White;
-            btnSubmit.FlatAppearance.BorderColor = Color.White;
-            btnSubmit.FlatStyle = FlatStyle.Flat;
-            btnSubmit.Font = new Font("Microsoft JhengHei", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnSubmit.ForeColor = Color.Black;
-            btnSubmit.Location = new Point(720, 8);
-            btnSubmit.Margin = new Padding(3, 2, 3, 2);
-            btnSubmit.Name = "btnSubmit";
-            btnSubmit.Size = new Size(100, 48);
-            btnSubmit.TabIndex = 5;
-            btnSubmit.Text = "Get parts";
-            btnSubmit.UseVisualStyleBackColor = false;
-            btnSubmit.Click += btnSubmit_Click;
+            this.btnSubmit.BackColor = System.Drawing.Color.White;
+            this.btnSubmit.FlatAppearance.BorderColor = System.Drawing.Color.White;
+            this.btnSubmit.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnSubmit.Font = new System.Drawing.Font("Microsoft JhengHei", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnSubmit.ForeColor = System.Drawing.Color.Black;
+            this.btnSubmit.Location = new System.Drawing.Point(540, 8);
+            this.btnSubmit.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnSubmit.Name = "btnSubmit";
+            this.btnSubmit.Size = new System.Drawing.Size(86, 40);
+            this.btnSubmit.TabIndex = 5;
+            this.btnSubmit.Text = "Get parts";
+            this.btnSubmit.UseVisualStyleBackColor = false;
+            this.btnSubmit.Click += new System.EventHandler(this.btnSubmit_Click);
             // 
             // chkMediaCover
             // 
-            chkMediaCover.AutoSize = true;
-            chkMediaCover.BackColor = Color.White;
-            chkMediaCover.Font = new Font("Microsoft JhengHei", 9F);
-            chkMediaCover.Location = new Point(744, 96);
-            chkMediaCover.Margin = new Padding(3, 2, 3, 2);
-            chkMediaCover.Name = "chkMediaCover";
-            chkMediaCover.Size = new Size(117, 20);
-            chkMediaCover.TabIndex = 11;
-            chkMediaCover.Text = "Media Cover (1)";
-            chkMediaCover.UseVisualStyleBackColor = false;
+            this.chkMediaCover.AutoSize = true;
+            this.chkMediaCover.BackColor = System.Drawing.Color.White;
+            this.chkMediaCover.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkMediaCover.Location = new System.Drawing.Point(624, 85);
+            this.chkMediaCover.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkMediaCover.Name = "chkMediaCover";
+            this.chkMediaCover.Size = new System.Drawing.Size(117, 20);
+            this.chkMediaCover.TabIndex = 11;
+            this.chkMediaCover.Text = "Media Cover (1)";
+            this.chkMediaCover.UseVisualStyleBackColor = false;
             // 
             // chkCoverWindow
             // 
-            chkCoverWindow.AutoSize = true;
-            chkCoverWindow.BackColor = Color.White;
-            chkCoverWindow.Font = new Font("Microsoft JhengHei", 9F);
-            chkCoverWindow.Location = new Point(744, 192);
-            chkCoverWindow.Margin = new Padding(3, 2, 3, 2);
-            chkCoverWindow.Name = "chkCoverWindow";
-            chkCoverWindow.Size = new Size(109, 20);
-            chkCoverWindow.TabIndex = 12;
-            chkCoverWindow.Text = "Cover Window";
-            chkCoverWindow.UseVisualStyleBackColor = false;
+            this.chkCoverWindow.AutoSize = true;
+            this.chkCoverWindow.BackColor = System.Drawing.Color.White;
+            this.chkCoverWindow.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkCoverWindow.Location = new System.Drawing.Point(624, 168);
+            this.chkCoverWindow.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkCoverWindow.Name = "chkCoverWindow";
+            this.chkCoverWindow.Size = new System.Drawing.Size(109, 20);
+            this.chkCoverWindow.TabIndex = 12;
+            this.chkCoverWindow.Text = "Cover Window";
+            this.chkCoverWindow.UseVisualStyleBackColor = false;
             // 
             // chkCoverHinges
             // 
-            chkCoverHinges.AutoSize = true;
-            chkCoverHinges.BackColor = Color.White;
-            chkCoverHinges.Font = new Font("Microsoft JhengHei", 9F);
-            chkCoverHinges.Location = new Point(744, 224);
-            chkCoverHinges.Margin = new Padding(3, 2, 3, 2);
-            chkCoverHinges.Name = "chkCoverHinges";
-            chkCoverHinges.Size = new Size(101, 20);
-            chkCoverHinges.TabIndex = 17;
-            chkCoverHinges.Text = "Cover Hinges";
-            chkCoverHinges.UseVisualStyleBackColor = false;
+            this.chkCoverHinges.AutoSize = true;
+            this.chkCoverHinges.BackColor = System.Drawing.Color.White;
+            this.chkCoverHinges.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkCoverHinges.Location = new System.Drawing.Point(624, 196);
+            this.chkCoverHinges.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkCoverHinges.Name = "chkCoverHinges";
+            this.chkCoverHinges.Size = new System.Drawing.Size(101, 20);
+            this.chkCoverHinges.TabIndex = 17;
+            this.chkCoverHinges.Text = "Cover Hinges";
+            this.chkCoverHinges.UseVisualStyleBackColor = false;
             // 
             // chkControlPanel
             // 
-            chkControlPanel.AutoSize = true;
-            chkControlPanel.BackColor = Color.White;
-            chkControlPanel.Font = new Font("Microsoft JhengHei", 9F);
-            chkControlPanel.Location = new Point(744, 128);
-            chkControlPanel.Margin = new Padding(3, 2, 3, 2);
-            chkControlPanel.Name = "chkControlPanel";
-            chkControlPanel.Size = new Size(120, 20);
-            chkControlPanel.TabIndex = 13;
-            chkControlPanel.Text = "Control Panel (2)";
-            chkControlPanel.UseVisualStyleBackColor = false;
+            this.chkControlPanel.AutoSize = true;
+            this.chkControlPanel.BackColor = System.Drawing.Color.White;
+            this.chkControlPanel.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkControlPanel.Location = new System.Drawing.Point(624, 113);
+            this.chkControlPanel.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkControlPanel.Name = "chkControlPanel";
+            this.chkControlPanel.Size = new System.Drawing.Size(120, 20);
+            this.chkControlPanel.TabIndex = 13;
+            this.chkControlPanel.Text = "Control Panel (2)";
+            this.chkControlPanel.UseVisualStyleBackColor = false;
             // 
             // chkControlPanelCovers
             // 
-            chkControlPanelCovers.AutoSize = true;
-            chkControlPanelCovers.BackColor = Color.White;
-            chkControlPanelCovers.Font = new Font("Microsoft JhengHei", 9F);
-            chkControlPanelCovers.Location = new Point(744, 256);
-            chkControlPanelCovers.Margin = new Padding(3, 2, 3, 2);
-            chkControlPanelCovers.Name = "chkControlPanelCovers";
-            chkControlPanelCovers.Size = new Size(143, 20);
-            chkControlPanelCovers.TabIndex = 14;
-            chkControlPanelCovers.Text = "Control Panel Covers";
-            chkControlPanelCovers.UseVisualStyleBackColor = false;
+            this.chkControlPanelCovers.AutoSize = true;
+            this.chkControlPanelCovers.BackColor = System.Drawing.Color.White;
+            this.chkControlPanelCovers.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkControlPanelCovers.Location = new System.Drawing.Point(624, 224);
+            this.chkControlPanelCovers.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkControlPanelCovers.Name = "chkControlPanelCovers";
+            this.chkControlPanelCovers.Size = new System.Drawing.Size(143, 20);
+            this.chkControlPanelCovers.TabIndex = 14;
+            this.chkControlPanelCovers.Text = "Control Panel Covers";
+            this.chkControlPanelCovers.UseVisualStyleBackColor = false;
             // 
             // chkElectronicsCover
             // 
-            chkElectronicsCover.AutoSize = true;
-            chkElectronicsCover.BackColor = Color.White;
-            chkElectronicsCover.Font = new Font("Microsoft JhengHei", 9F);
-            chkElectronicsCover.Location = new Point(744, 160);
-            chkElectronicsCover.Margin = new Padding(3, 2, 3, 2);
-            chkElectronicsCover.Name = "chkElectronicsCover";
-            chkElectronicsCover.Size = new Size(140, 20);
-            chkElectronicsCover.TabIndex = 15;
-            chkElectronicsCover.Text = "Electronics Cover (3)";
-            chkElectronicsCover.UseVisualStyleBackColor = false;
+            this.chkElectronicsCover.AutoSize = true;
+            this.chkElectronicsCover.BackColor = System.Drawing.Color.White;
+            this.chkElectronicsCover.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkElectronicsCover.Location = new System.Drawing.Point(624, 141);
+            this.chkElectronicsCover.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkElectronicsCover.Name = "chkElectronicsCover";
+            this.chkElectronicsCover.Size = new System.Drawing.Size(140, 20);
+            this.chkElectronicsCover.TabIndex = 15;
+            this.chkElectronicsCover.Text = "Electronics Cover (3)";
+            this.chkElectronicsCover.UseVisualStyleBackColor = false;
             // 
             // chkCoverScrews
             // 
-            chkCoverScrews.AutoSize = true;
-            chkCoverScrews.BackColor = Color.White;
-            chkCoverScrews.Font = new Font("Microsoft JhengHei", 9F);
-            chkCoverScrews.Location = new Point(744, 288);
-            chkCoverScrews.Margin = new Padding(3, 2, 3, 2);
-            chkCoverScrews.Name = "chkCoverScrews";
-            chkCoverScrews.Size = new Size(100, 20);
-            chkCoverScrews.TabIndex = 16;
-            chkCoverScrews.Text = "Cover Screws";
-            chkCoverScrews.UseVisualStyleBackColor = false;
+            this.chkCoverScrews.AutoSize = true;
+            this.chkCoverScrews.BackColor = System.Drawing.Color.White;
+            this.chkCoverScrews.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkCoverScrews.Location = new System.Drawing.Point(624, 252);
+            this.chkCoverScrews.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkCoverScrews.Name = "chkCoverScrews";
+            this.chkCoverScrews.Size = new System.Drawing.Size(100, 20);
+            this.chkCoverScrews.TabIndex = 16;
+            this.chkCoverScrews.Text = "Cover Screws";
+            this.chkCoverScrews.UseVisualStyleBackColor = false;
             // 
             // pictureBoxOuterCasing
             // 
-            pictureBoxOuterCasing.BorderStyle = BorderStyle.FixedSingle;
-            pictureBoxOuterCasing.Image = Properties.Resources.outerCasing;
-            pictureBoxOuterCasing.Location = new Point(8, 64);
-            pictureBoxOuterCasing.Margin = new Padding(3, 2, 3, 2);
-            pictureBoxOuterCasing.Name = "pictureBoxOuterCasing";
-            pictureBoxOuterCasing.Size = new Size(720, 280);
-            pictureBoxOuterCasing.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBoxOuterCasing.TabIndex = 30;
-            pictureBoxOuterCasing.TabStop = false;
+            this.pictureBoxOuterCasing.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pictureBoxOuterCasing.Location = new System.Drawing.Point(7, 55);
+            this.pictureBoxOuterCasing.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBoxOuterCasing.Name = "pictureBoxOuterCasing";
+            this.pictureBoxOuterCasing.Size = new System.Drawing.Size(601, 243);
+            this.pictureBoxOuterCasing.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxOuterCasing.TabIndex = 30;
+            this.pictureBoxOuterCasing.TabStop = false;
             // 
             // lstResults
             // 
-            lstResults.Font = new Font("Microsoft JhengHei", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lstResults.FormattingEnabled = true;
-            lstResults.Location = new Point(16, 88);
-            lstResults.Margin = new Padding(3, 2, 3, 2);
-            lstResults.Name = "lstResults";
-            lstResults.Size = new Size(176, 242);
-            lstResults.TabIndex = 100;
+            this.lstResults.Font = new System.Drawing.Font("Microsoft JhengHei", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lstResults.FormattingEnabled = true;
+            this.lstResults.ItemHeight = 17;
+            this.lstResults.Location = new System.Drawing.Point(14, 76);
+            this.lstResults.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.lstResults.Name = "lstResults";
+            this.lstResults.Size = new System.Drawing.Size(151, 208);
+            this.lstResults.TabIndex = 100;
             // 
             // pictureBoxPrintMechanism
             // 
-            pictureBoxPrintMechanism.BorderStyle = BorderStyle.FixedSingle;
-            pictureBoxPrintMechanism.Image = Properties.Resources.printMechanism;
-            pictureBoxPrintMechanism.Location = new Point(8, 64);
-            pictureBoxPrintMechanism.Margin = new Padding(3, 2, 3, 2);
-            pictureBoxPrintMechanism.Name = "pictureBoxPrintMechanism";
-            pictureBoxPrintMechanism.Size = new Size(584, 280);
-            pictureBoxPrintMechanism.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBoxPrintMechanism.TabIndex = 33;
-            pictureBoxPrintMechanism.TabStop = false;
+            this.pictureBoxPrintMechanism.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pictureBoxPrintMechanism.Location = new System.Drawing.Point(7, 55);
+            this.pictureBoxPrintMechanism.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBoxPrintMechanism.Name = "pictureBoxPrintMechanism";
+            this.pictureBoxPrintMechanism.Size = new System.Drawing.Size(465, 291);
+            this.pictureBoxPrintMechanism.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxPrintMechanism.TabIndex = 33;
+            this.pictureBoxPrintMechanism.TabStop = false;
             // 
             // panelBackground
             // 
-            panelBackground.BackColor = Color.Silver;
-            panelBackground.BackgroundImageLayout = ImageLayout.Zoom;
-            panelBackground.Controls.Add(panelRollers);
-            panelBackground.Controls.Add(panelMediaPathComponents);
-            panelBackground.Controls.Add(panelRibbon);
-            panelBackground.Controls.Add(panelMediaDriveSystem);
-            panelBackground.Controls.Add(panelSensors);
-            panelBackground.Controls.Add(panelElectronics);
-            panelBackground.Controls.Add(panelInformation);
-            panelBackground.Controls.Add(panelOuterCasing);
-            panelBackground.Controls.Add(panelPrintMechanism);
-            panelBackground.Controls.Add(panelResults);
-            panelBackground.Location = new Point(0, 0);
-            panelBackground.Margin = new Padding(3, 2, 3, 2);
-            panelBackground.Name = "panelBackground";
-            panelBackground.Size = new Size(1920, 2040);
-            panelBackground.TabIndex = 11;
+            this.panelBackground.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
+            this.panelBackground.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.panelBackground.Controls.Add(this.panelMediaPathComponents);
+            this.panelBackground.Controls.Add(this.panelRibbon);
+            this.panelBackground.Controls.Add(this.panelMediaDriveSystem);
+            this.panelBackground.Controls.Add(this.panelSensors);
+            this.panelBackground.Controls.Add(this.panelInformation);
+            this.panelBackground.Controls.Add(this.panelPrintMechanism);
+            this.panelBackground.Controls.Add(this.panelResults);
+            this.panelBackground.Controls.Add(this.panelElectronics);
+            this.panelBackground.Controls.Add(this.panelRollers);
+            this.panelBackground.Controls.Add(this.panelOuterCasing);
+            this.panelBackground.Controls.Add(this.panelPhotos);
+            this.panelBackground.Location = new System.Drawing.Point(0, 0);
+            this.panelBackground.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelBackground.Name = "panelBackground";
+            this.panelBackground.Size = new System.Drawing.Size(1646, 2090);
+            this.panelBackground.TabIndex = 11;
             // 
-            // panelRollers
+            // panelRibbonDriveSystemHeader
             // 
-            panelRollers.BackColor = Color.White;
-            panelRollers.BorderStyle = BorderStyle.FixedSingle;
-            panelRollers.Controls.Add(chkAssortedHardware);
-            panelRollers.Controls.Add(chkRollers);
-            panelRollers.Controls.Add(lblRollers);
-            panelRollers.Controls.Add(pictureBoxMisc);
-            panelRollers.Location = new Point(968, 368);
-            panelRollers.Margin = new Padding(3, 2, 3, 2);
-            panelRollers.Name = "panelRollers";
-            panelRollers.Size = new Size(904, 352);
-            panelRollers.TabIndex = 37;
+            this.panelRibbonDriveSystemHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.panelRibbonDriveSystemHeader.Controls.Add(this.label3);
+            this.panelRibbonDriveSystemHeader.Controls.Add(this.label8);
+            this.panelRibbonDriveSystemHeader.Controls.Add(this.label9);
+            this.panelRibbonDriveSystemHeader.Location = new System.Drawing.Point(0, 0);
+            this.panelRibbonDriveSystemHeader.Name = "panelRibbonDriveSystemHeader";
+            this.panelRibbonDriveSystemHeader.Size = new System.Drawing.Size(775, 49);
+            this.panelRibbonDriveSystemHeader.TabIndex = 39;
             // 
-            // chkAssortedHardware
+            // label3
             // 
-            chkAssortedHardware.AutoSize = true;
-            chkAssortedHardware.BackColor = Color.White;
-            chkAssortedHardware.Font = new Font("Microsoft JhengHei", 9F);
-            chkAssortedHardware.Location = new Point(640, 200);
-            chkAssortedHardware.Margin = new Padding(3, 2, 3, 2);
-            chkAssortedHardware.Name = "chkAssortedHardware";
-            chkAssortedHardware.Size = new Size(262, 20);
-            chkAssortedHardware.TabIndex = 19;
-            chkAssortedHardware.Text = "Assorted Hardware (screws, washers, etc…)";
-            chkAssortedHardware.UseVisualStyleBackColor = false;
+            this.label3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.label3.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.label3.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.ForeColor = System.Drawing.Color.White;
+            this.label3.Location = new System.Drawing.Point(0, 0);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(775, 49);
+            this.label3.TabIndex = 36;
+            this.label3.Text = "Ribbon Drive System";
+            this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // chkRollers
+            // label8
             // 
-            chkRollers.AutoSize = true;
-            chkRollers.BackColor = Color.White;
-            chkRollers.Font = new Font("Microsoft JhengHei", 9F);
-            chkRollers.Location = new Point(640, 168);
-            chkRollers.Margin = new Padding(3, 2, 3, 2);
-            chkRollers.Name = "chkRollers";
-            chkRollers.Size = new Size(208, 20);
-            chkRollers.TabIndex = 18;
-            chkRollers.Text = "Platen, Pinch and Peel Rollers (1)";
-            chkRollers.UseVisualStyleBackColor = false;
+            this.label8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.label8.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.label8.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.ForeColor = System.Drawing.Color.White;
+            this.label8.Location = new System.Drawing.Point(0, 0);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(775, 49);
+            this.label8.TabIndex = 35;
+            this.label8.Text = "Print Mechanism";
+            this.label8.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // lblRollers
+            // label9
             // 
-            lblRollers.AutoSize = true;
-            lblRollers.BackColor = Color.White;
-            lblRollers.Font = new Font("Microsoft JhengHei", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblRollers.Location = new Point(248, 16);
-            lblRollers.Name = "lblRollers";
-            lblRollers.Size = new Size(415, 35);
-            lblRollers.TabIndex = 34;
-            lblRollers.Text = "Rollers and Assorted Hardware";
-            // 
-            // pictureBoxMisc
-            // 
-            pictureBoxMisc.BorderStyle = BorderStyle.FixedSingle;
-            pictureBoxMisc.Image = Properties.Resources.rollers;
-            pictureBoxMisc.Location = new Point(8, 64);
-            pictureBoxMisc.Margin = new Padding(3, 2, 3, 2);
-            pictureBoxMisc.Name = "pictureBoxMisc";
-            pictureBoxMisc.Size = new Size(616, 280);
-            pictureBoxMisc.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBoxMisc.TabIndex = 33;
-            pictureBoxMisc.TabStop = false;
+            this.label9.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.label9.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.label9.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label9.ForeColor = System.Drawing.Color.White;
+            this.label9.Location = new System.Drawing.Point(0, 0);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(775, 49);
+            this.label9.TabIndex = 34;
+            this.label9.Text = "Print Mechanism";
+            this.label9.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // panelMediaPathComponents
             // 
-            panelMediaPathComponents.BackColor = Color.White;
-            panelMediaPathComponents.BorderStyle = BorderStyle.FixedSingle;
-            panelMediaPathComponents.Controls.Add(chkPeelScrew);
-            panelMediaPathComponents.Controls.Add(chkStandardPeelBar);
-            panelMediaPathComponents.Controls.Add(chkExtendedPeelBar);
-            panelMediaPathComponents.Controls.Add(chkLatchAndDeflector);
-            panelMediaPathComponents.Controls.Add(chkRollerPlates);
-            panelMediaPathComponents.Controls.Add(chkMediaGuides);
-            panelMediaPathComponents.Controls.Add(chkPeelBracket);
-            panelMediaPathComponents.Controls.Add(chkUpperPinchRoller);
-            panelMediaPathComponents.Controls.Add(chkMediaGuidePosts);
-            panelMediaPathComponents.Controls.Add(chkPlatenSupport);
-            panelMediaPathComponents.Controls.Add(lblMediaPath);
-            panelMediaPathComponents.Controls.Add(pictureBoxMediaPathComponents);
-            panelMediaPathComponents.Location = new Point(960, 1632);
-            panelMediaPathComponents.Margin = new Padding(3, 2, 3, 2);
-            panelMediaPathComponents.Name = "panelMediaPathComponents";
-            panelMediaPathComponents.Size = new Size(896, 408);
-            panelMediaPathComponents.TabIndex = 40;
+            this.panelMediaPathComponents.BackColor = System.Drawing.Color.White;
+            this.panelMediaPathComponents.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panelMediaPathComponents.Controls.Add(this.panelMediaPathComponentsHeader);
+            this.panelMediaPathComponents.Controls.Add(this.chkPeelScrew);
+            this.panelMediaPathComponents.Controls.Add(this.chkStandardPeelBar);
+            this.panelMediaPathComponents.Controls.Add(this.chkExtendedPeelBar);
+            this.panelMediaPathComponents.Controls.Add(this.chkLatchAndDeflector);
+            this.panelMediaPathComponents.Controls.Add(this.chkRollerPlates);
+            this.panelMediaPathComponents.Controls.Add(this.chkMediaGuides);
+            this.panelMediaPathComponents.Controls.Add(this.chkPeelBracket);
+            this.panelMediaPathComponents.Controls.Add(this.chkUpperPinchRoller);
+            this.panelMediaPathComponents.Controls.Add(this.chkMediaGuidePosts);
+            this.panelMediaPathComponents.Controls.Add(this.chkPlatenSupport);
+            this.panelMediaPathComponents.Controls.Add(this.pictureBoxMediaPathComponents);
+            this.panelMediaPathComponents.Location = new System.Drawing.Point(832, 1710);
+            this.panelMediaPathComponents.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelMediaPathComponents.Name = "panelMediaPathComponents";
+            this.panelMediaPathComponents.Size = new System.Drawing.Size(775, 354);
+            this.panelMediaPathComponents.TabIndex = 40;
+            // 
+            // panelMediaPathComponentsHeader
+            // 
+            this.panelMediaPathComponentsHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.panelMediaPathComponentsHeader.Controls.Add(this.lblMediaPathComponents);
+            this.panelMediaPathComponentsHeader.Controls.Add(this.label11);
+            this.panelMediaPathComponentsHeader.Controls.Add(this.label12);
+            this.panelMediaPathComponentsHeader.Location = new System.Drawing.Point(0, 0);
+            this.panelMediaPathComponentsHeader.Name = "panelMediaPathComponentsHeader";
+            this.panelMediaPathComponentsHeader.Size = new System.Drawing.Size(775, 49);
+            this.panelMediaPathComponentsHeader.TabIndex = 39;
+            // 
+            // lblMediaPathComponents
+            // 
+            this.lblMediaPathComponents.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblMediaPathComponents.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblMediaPathComponents.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblMediaPathComponents.ForeColor = System.Drawing.Color.White;
+            this.lblMediaPathComponents.Location = new System.Drawing.Point(0, 0);
+            this.lblMediaPathComponents.Name = "lblMediaPathComponents";
+            this.lblMediaPathComponents.Size = new System.Drawing.Size(775, 49);
+            this.lblMediaPathComponents.TabIndex = 36;
+            this.lblMediaPathComponents.Text = "Media Path Components";
+            this.lblMediaPathComponents.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label11
+            // 
+            this.label11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.label11.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.label11.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label11.ForeColor = System.Drawing.Color.White;
+            this.label11.Location = new System.Drawing.Point(0, 0);
+            this.label11.Name = "label11";
+            this.label11.Size = new System.Drawing.Size(775, 49);
+            this.label11.TabIndex = 35;
+            this.label11.Text = "Print Mechanism";
+            this.label11.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label12
+            // 
+            this.label12.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.label12.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.label12.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label12.ForeColor = System.Drawing.Color.White;
+            this.label12.Location = new System.Drawing.Point(0, 0);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(775, 49);
+            this.label12.TabIndex = 34;
+            this.label12.Text = "Print Mechanism";
+            this.label12.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // chkPeelScrew
             // 
-            chkPeelScrew.AutoSize = true;
-            chkPeelScrew.BackColor = Color.White;
-            chkPeelScrew.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkPeelScrew.Location = new Point(488, 360);
-            chkPeelScrew.Margin = new Padding(3, 2, 3, 2);
-            chkPeelScrew.Name = "chkPeelScrew";
-            chkPeelScrew.Size = new Size(403, 22);
-            chkPeelScrew.TabIndex = 35;
-            chkPeelScrew.Text = "Screw for mounting the Peel Bracket Assembly (Qty of 5)";
-            chkPeelScrew.UseVisualStyleBackColor = false;
+            this.chkPeelScrew.AutoSize = true;
+            this.chkPeelScrew.BackColor = System.Drawing.Color.White;
+            this.chkPeelScrew.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkPeelScrew.Location = new System.Drawing.Point(432, 315);
+            this.chkPeelScrew.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkPeelScrew.Name = "chkPeelScrew";
+            this.chkPeelScrew.Size = new System.Drawing.Size(340, 20);
+            this.chkPeelScrew.TabIndex = 35;
+            this.chkPeelScrew.Text = "Screw for mounting the Peel Bracket Assembly (Qty of 5)";
+            this.chkPeelScrew.UseVisualStyleBackColor = false;
             // 
             // chkStandardPeelBar
             // 
-            chkStandardPeelBar.AutoSize = true;
-            chkStandardPeelBar.BackColor = Color.White;
-            chkStandardPeelBar.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkStandardPeelBar.Location = new Point(488, 264);
-            chkStandardPeelBar.Margin = new Padding(3, 2, 3, 2);
-            chkStandardPeelBar.Name = "chkStandardPeelBar";
-            chkStandardPeelBar.Size = new Size(217, 22);
-            chkStandardPeelBar.TabIndex = 24;
-            chkStandardPeelBar.Text = "Standard Length Peel Bar (7)";
-            chkStandardPeelBar.UseVisualStyleBackColor = false;
+            this.chkStandardPeelBar.AutoSize = true;
+            this.chkStandardPeelBar.BackColor = System.Drawing.Color.White;
+            this.chkStandardPeelBar.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkStandardPeelBar.Location = new System.Drawing.Point(432, 232);
+            this.chkStandardPeelBar.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkStandardPeelBar.Name = "chkStandardPeelBar";
+            this.chkStandardPeelBar.Size = new System.Drawing.Size(186, 20);
+            this.chkStandardPeelBar.TabIndex = 24;
+            this.chkStandardPeelBar.Text = "Standard Length Peel Bar (7)";
+            this.chkStandardPeelBar.UseVisualStyleBackColor = false;
             // 
             // chkExtendedPeelBar
             // 
-            chkExtendedPeelBar.AutoSize = true;
-            chkExtendedPeelBar.BackColor = Color.White;
-            chkExtendedPeelBar.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkExtendedPeelBar.Location = new Point(488, 296);
-            chkExtendedPeelBar.Margin = new Padding(3, 2, 3, 2);
-            chkExtendedPeelBar.Name = "chkExtendedPeelBar";
-            chkExtendedPeelBar.Size = new Size(219, 22);
-            chkExtendedPeelBar.TabIndex = 25;
-            chkExtendedPeelBar.Text = "Extended Length Peel Bar (7)";
-            chkExtendedPeelBar.UseVisualStyleBackColor = false;
+            this.chkExtendedPeelBar.AutoSize = true;
+            this.chkExtendedPeelBar.BackColor = System.Drawing.Color.White;
+            this.chkExtendedPeelBar.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkExtendedPeelBar.Location = new System.Drawing.Point(432, 260);
+            this.chkExtendedPeelBar.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkExtendedPeelBar.Name = "chkExtendedPeelBar";
+            this.chkExtendedPeelBar.Size = new System.Drawing.Size(188, 20);
+            this.chkExtendedPeelBar.TabIndex = 25;
+            this.chkExtendedPeelBar.Text = "Extended Length Peel Bar (7)";
+            this.chkExtendedPeelBar.UseVisualStyleBackColor = false;
             // 
             // chkLatchAndDeflector
             // 
-            chkLatchAndDeflector.AutoSize = true;
-            chkLatchAndDeflector.BackColor = Color.White;
-            chkLatchAndDeflector.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkLatchAndDeflector.Location = new Point(488, 168);
-            chkLatchAndDeflector.Margin = new Padding(3, 2, 3, 2);
-            chkLatchAndDeflector.Name = "chkLatchAndDeflector";
-            chkLatchAndDeflector.Size = new Size(179, 22);
-            chkLatchAndDeflector.TabIndex = 22;
-            chkLatchAndDeflector.Text = "Latch and Deflector (4)";
-            chkLatchAndDeflector.UseVisualStyleBackColor = false;
+            this.chkLatchAndDeflector.AutoSize = true;
+            this.chkLatchAndDeflector.BackColor = System.Drawing.Color.White;
+            this.chkLatchAndDeflector.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkLatchAndDeflector.Location = new System.Drawing.Point(432, 149);
+            this.chkLatchAndDeflector.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkLatchAndDeflector.Name = "chkLatchAndDeflector";
+            this.chkLatchAndDeflector.Size = new System.Drawing.Size(154, 20);
+            this.chkLatchAndDeflector.TabIndex = 22;
+            this.chkLatchAndDeflector.Text = "Latch and Deflector (4)";
+            this.chkLatchAndDeflector.UseVisualStyleBackColor = false;
             // 
             // chkRollerPlates
             // 
-            chkRollerPlates.AutoSize = true;
-            chkRollerPlates.BackColor = Color.White;
-            chkRollerPlates.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkRollerPlates.Location = new Point(488, 328);
-            chkRollerPlates.Margin = new Padding(3, 2, 3, 2);
-            chkRollerPlates.Name = "chkRollerPlates";
-            chkRollerPlates.Size = new Size(129, 22);
-            chkRollerPlates.TabIndex = 26;
-            chkRollerPlates.Text = "Roller Plates (8)";
-            chkRollerPlates.UseVisualStyleBackColor = false;
+            this.chkRollerPlates.AutoSize = true;
+            this.chkRollerPlates.BackColor = System.Drawing.Color.White;
+            this.chkRollerPlates.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkRollerPlates.Location = new System.Drawing.Point(432, 287);
+            this.chkRollerPlates.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRollerPlates.Name = "chkRollerPlates";
+            this.chkRollerPlates.Size = new System.Drawing.Size(113, 20);
+            this.chkRollerPlates.TabIndex = 26;
+            this.chkRollerPlates.Text = "Roller Plates (8)";
+            this.chkRollerPlates.UseVisualStyleBackColor = false;
             // 
             // chkMediaGuides
             // 
-            chkMediaGuides.AutoSize = true;
-            chkMediaGuides.BackColor = Color.White;
-            chkMediaGuides.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkMediaGuides.Location = new Point(488, 136);
-            chkMediaGuides.Margin = new Padding(3, 2, 3, 2);
-            chkMediaGuides.Name = "chkMediaGuides";
-            chkMediaGuides.Size = new Size(140, 22);
-            chkMediaGuides.TabIndex = 20;
-            chkMediaGuides.Text = "Media Guides (3)";
-            chkMediaGuides.UseVisualStyleBackColor = false;
+            this.chkMediaGuides.AutoSize = true;
+            this.chkMediaGuides.BackColor = System.Drawing.Color.White;
+            this.chkMediaGuides.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkMediaGuides.Location = new System.Drawing.Point(432, 121);
+            this.chkMediaGuides.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkMediaGuides.Name = "chkMediaGuides";
+            this.chkMediaGuides.Size = new System.Drawing.Size(123, 20);
+            this.chkMediaGuides.TabIndex = 20;
+            this.chkMediaGuides.Text = "Media Guides (3)";
+            this.chkMediaGuides.UseVisualStyleBackColor = false;
             // 
             // chkPeelBracket
             // 
-            chkPeelBracket.AutoSize = true;
-            chkPeelBracket.BackColor = Color.White;
-            chkPeelBracket.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkPeelBracket.Location = new Point(488, 200);
-            chkPeelBracket.Margin = new Padding(3, 2, 3, 2);
-            chkPeelBracket.Name = "chkPeelBracket";
-            chkPeelBracket.Size = new Size(195, 22);
-            chkPeelBracket.TabIndex = 21;
-            chkPeelBracket.Text = "Peel Bracket Assembly (5)";
-            chkPeelBracket.UseVisualStyleBackColor = false;
+            this.chkPeelBracket.AutoSize = true;
+            this.chkPeelBracket.BackColor = System.Drawing.Color.White;
+            this.chkPeelBracket.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkPeelBracket.Location = new System.Drawing.Point(432, 176);
+            this.chkPeelBracket.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkPeelBracket.Name = "chkPeelBracket";
+            this.chkPeelBracket.Size = new System.Drawing.Size(168, 20);
+            this.chkPeelBracket.TabIndex = 21;
+            this.chkPeelBracket.Text = "Peel Bracket Assembly (5)";
+            this.chkPeelBracket.UseVisualStyleBackColor = false;
             // 
             // chkUpperPinchRoller
             // 
-            chkUpperPinchRoller.AutoSize = true;
-            chkUpperPinchRoller.BackColor = Color.White;
-            chkUpperPinchRoller.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkUpperPinchRoller.Location = new Point(488, 104);
-            chkUpperPinchRoller.Margin = new Padding(3, 2, 3, 2);
-            chkUpperPinchRoller.Name = "chkUpperPinchRoller";
-            chkUpperPinchRoller.Size = new Size(320, 22);
-            chkUpperPinchRoller.TabIndex = 19;
-            chkUpperPinchRoller.Text = "Upper Segmented Pinch Roller Assembly (2)";
-            chkUpperPinchRoller.UseVisualStyleBackColor = false;
+            this.chkUpperPinchRoller.AutoSize = true;
+            this.chkUpperPinchRoller.BackColor = System.Drawing.Color.White;
+            this.chkUpperPinchRoller.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkUpperPinchRoller.Location = new System.Drawing.Point(432, 93);
+            this.chkUpperPinchRoller.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkUpperPinchRoller.Name = "chkUpperPinchRoller";
+            this.chkUpperPinchRoller.Size = new System.Drawing.Size(274, 20);
+            this.chkUpperPinchRoller.TabIndex = 19;
+            this.chkUpperPinchRoller.Text = "Upper Segmented Pinch Roller Assembly (2)";
+            this.chkUpperPinchRoller.UseVisualStyleBackColor = false;
             // 
             // chkMediaGuidePosts
             // 
-            chkMediaGuidePosts.AutoSize = true;
-            chkMediaGuidePosts.BackColor = Color.White;
-            chkMediaGuidePosts.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkMediaGuidePosts.Location = new Point(488, 72);
-            chkMediaGuidePosts.Margin = new Padding(3, 2, 3, 2);
-            chkMediaGuidePosts.Name = "chkMediaGuidePosts";
-            chkMediaGuidePosts.Size = new Size(172, 22);
-            chkMediaGuidePosts.TabIndex = 18;
-            chkMediaGuidePosts.Text = "Media Guide Posts (1)";
-            chkMediaGuidePosts.UseVisualStyleBackColor = false;
+            this.chkMediaGuidePosts.AutoSize = true;
+            this.chkMediaGuidePosts.BackColor = System.Drawing.Color.White;
+            this.chkMediaGuidePosts.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkMediaGuidePosts.Location = new System.Drawing.Point(432, 65);
+            this.chkMediaGuidePosts.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkMediaGuidePosts.Name = "chkMediaGuidePosts";
+            this.chkMediaGuidePosts.Size = new System.Drawing.Size(150, 20);
+            this.chkMediaGuidePosts.TabIndex = 18;
+            this.chkMediaGuidePosts.Text = "Media Guide Posts (1)";
+            this.chkMediaGuidePosts.UseVisualStyleBackColor = false;
             // 
             // chkPlatenSupport
             // 
-            chkPlatenSupport.AutoSize = true;
-            chkPlatenSupport.BackColor = Color.White;
-            chkPlatenSupport.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkPlatenSupport.Location = new Point(488, 232);
-            chkPlatenSupport.Margin = new Padding(3, 2, 3, 2);
-            chkPlatenSupport.Name = "chkPlatenSupport";
-            chkPlatenSupport.Size = new Size(314, 22);
-            chkPlatenSupport.TabIndex = 23;
-            chkPlatenSupport.Text = "Platen Support and Guard for Printhead (6)";
-            chkPlatenSupport.UseVisualStyleBackColor = false;
-            // 
-            // lblMediaPath
-            // 
-            lblMediaPath.AutoSize = true;
-            lblMediaPath.BackColor = Color.White;
-            lblMediaPath.Font = new Font("Microsoft JhengHei", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblMediaPath.Location = new Point(296, 16);
-            lblMediaPath.Name = "lblMediaPath";
-            lblMediaPath.Size = new Size(336, 35);
-            lblMediaPath.TabIndex = 34;
-            lblMediaPath.Text = "Media Path Components";
+            this.chkPlatenSupport.AutoSize = true;
+            this.chkPlatenSupport.BackColor = System.Drawing.Color.White;
+            this.chkPlatenSupport.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkPlatenSupport.Location = new System.Drawing.Point(432, 204);
+            this.chkPlatenSupport.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkPlatenSupport.Name = "chkPlatenSupport";
+            this.chkPlatenSupport.Size = new System.Drawing.Size(267, 20);
+            this.chkPlatenSupport.TabIndex = 23;
+            this.chkPlatenSupport.Text = "Platen Support and Guard for Printhead (6)";
+            this.chkPlatenSupport.UseVisualStyleBackColor = false;
             // 
             // pictureBoxMediaPathComponents
             // 
-            pictureBoxMediaPathComponents.BorderStyle = BorderStyle.FixedSingle;
-            pictureBoxMediaPathComponents.Image = Properties.Resources.mediaPathComponents;
-            pictureBoxMediaPathComponents.Location = new Point(8, 64);
-            pictureBoxMediaPathComponents.Margin = new Padding(3, 2, 3, 2);
-            pictureBoxMediaPathComponents.Name = "pictureBoxMediaPathComponents";
-            pictureBoxMediaPathComponents.Size = new Size(465, 334);
-            pictureBoxMediaPathComponents.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBoxMediaPathComponents.TabIndex = 33;
-            pictureBoxMediaPathComponents.TabStop = false;
+            this.pictureBoxMediaPathComponents.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pictureBoxMediaPathComponents.Location = new System.Drawing.Point(7, 55);
+            this.pictureBoxMediaPathComponents.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBoxMediaPathComponents.Name = "pictureBoxMediaPathComponents";
+            this.pictureBoxMediaPathComponents.Size = new System.Drawing.Size(409, 290);
+            this.pictureBoxMediaPathComponents.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxMediaPathComponents.TabIndex = 33;
+            this.pictureBoxMediaPathComponents.TabStop = false;
             // 
             // panelRibbon
             // 
-            panelRibbon.BackColor = Color.White;
-            panelRibbon.BorderStyle = BorderStyle.FixedSingle;
-            panelRibbon.Controls.Add(chkRibbonCovers);
-            panelRibbon.Controls.Add(chkRibbonHardware);
-            panelRibbon.Controls.Add(chkRibbonRollers);
-            panelRibbon.Controls.Add(chkRibbonSpindles);
-            panelRibbon.Controls.Add(chkRibbonGears);
-            panelRibbon.Controls.Add(chkRibbonDriveSystem);
-            panelRibbon.Controls.Add(chkRibbonShield);
-            panelRibbon.Controls.Add(lblRibbonDriveSystem);
-            panelRibbon.Controls.Add(pictureBoxRibbonDriveSystem);
-            panelRibbon.Location = new Point(48, 1632);
-            panelRibbon.Margin = new Padding(3, 2, 3, 2);
-            panelRibbon.Name = "panelRibbon";
-            panelRibbon.Size = new Size(896, 408);
-            panelRibbon.TabIndex = 40;
+            this.panelRibbon.BackColor = System.Drawing.Color.White;
+            this.panelRibbon.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panelRibbon.Controls.Add(this.panelRibbonDriveSystemHeader);
+            this.panelRibbon.Controls.Add(this.chkRibbonCovers);
+            this.panelRibbon.Controls.Add(this.chkRibbonHardware);
+            this.panelRibbon.Controls.Add(this.chkRibbonRollers);
+            this.panelRibbon.Controls.Add(this.chkRibbonSpindles);
+            this.panelRibbon.Controls.Add(this.chkRibbonGears);
+            this.panelRibbon.Controls.Add(this.chkRibbonDriveSystem);
+            this.panelRibbon.Controls.Add(this.chkRibbonShield);
+            this.panelRibbon.Controls.Add(this.pictureBoxRibbonDriveSystem);
+            this.panelRibbon.Location = new System.Drawing.Point(27, 1710);
+            this.panelRibbon.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelRibbon.Name = "panelRibbon";
+            this.panelRibbon.Size = new System.Drawing.Size(775, 354);
+            this.panelRibbon.TabIndex = 40;
             // 
             // chkRibbonCovers
             // 
-            chkRibbonCovers.AutoSize = true;
-            chkRibbonCovers.BackColor = Color.White;
-            chkRibbonCovers.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkRibbonCovers.Location = new Point(472, 304);
-            chkRibbonCovers.Margin = new Padding(3, 2, 3, 2);
-            chkRibbonCovers.Name = "chkRibbonCovers";
-            chkRibbonCovers.Size = new Size(408, 22);
-            chkRibbonCovers.TabIndex = 40;
-            chkRibbonCovers.Text = "Covers for Media Drive System and Ribbon Spindle Drive";
-            chkRibbonCovers.UseVisualStyleBackColor = false;
+            this.chkRibbonCovers.AutoSize = true;
+            this.chkRibbonCovers.BackColor = System.Drawing.Color.White;
+            this.chkRibbonCovers.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkRibbonCovers.Location = new System.Drawing.Point(424, 267);
+            this.chkRibbonCovers.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRibbonCovers.Name = "chkRibbonCovers";
+            this.chkRibbonCovers.Size = new System.Drawing.Size(346, 20);
+            this.chkRibbonCovers.TabIndex = 40;
+            this.chkRibbonCovers.Text = "Covers for Media Drive System and Ribbon Spindle Drive";
+            this.chkRibbonCovers.UseVisualStyleBackColor = false;
             // 
             // chkRibbonHardware
             // 
-            chkRibbonHardware.AutoSize = true;
-            chkRibbonHardware.BackColor = Color.White;
-            chkRibbonHardware.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkRibbonHardware.Location = new Point(472, 240);
-            chkRibbonHardware.Margin = new Padding(3, 2, 3, 2);
-            chkRibbonHardware.Name = "chkRibbonHardware";
-            chkRibbonHardware.Size = new Size(330, 22);
-            chkRibbonHardware.TabIndex = 39;
-            chkRibbonHardware.Text = "Mounting Hardware for Ribbon Drive System";
-            chkRibbonHardware.UseVisualStyleBackColor = false;
+            this.chkRibbonHardware.AutoSize = true;
+            this.chkRibbonHardware.BackColor = System.Drawing.Color.White;
+            this.chkRibbonHardware.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkRibbonHardware.Location = new System.Drawing.Point(424, 212);
+            this.chkRibbonHardware.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRibbonHardware.Name = "chkRibbonHardware";
+            this.chkRibbonHardware.Size = new System.Drawing.Size(279, 20);
+            this.chkRibbonHardware.TabIndex = 39;
+            this.chkRibbonHardware.Text = "Mounting Hardware for Ribbon Drive System";
+            this.chkRibbonHardware.UseVisualStyleBackColor = false;
             // 
             // chkRibbonRollers
             // 
-            chkRibbonRollers.AutoSize = true;
-            chkRibbonRollers.BackColor = Color.White;
-            chkRibbonRollers.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkRibbonRollers.Location = new Point(472, 208);
-            chkRibbonRollers.Margin = new Padding(3, 2, 3, 2);
-            chkRibbonRollers.Name = "chkRibbonRollers";
-            chkRibbonRollers.Size = new Size(145, 22);
-            chkRibbonRollers.TabIndex = 38;
-            chkRibbonRollers.Text = "Ribbon Rollers (4)";
-            chkRibbonRollers.UseVisualStyleBackColor = false;
+            this.chkRibbonRollers.AutoSize = true;
+            this.chkRibbonRollers.BackColor = System.Drawing.Color.White;
+            this.chkRibbonRollers.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkRibbonRollers.Location = new System.Drawing.Point(424, 184);
+            this.chkRibbonRollers.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRibbonRollers.Name = "chkRibbonRollers";
+            this.chkRibbonRollers.Size = new System.Drawing.Size(127, 20);
+            this.chkRibbonRollers.TabIndex = 38;
+            this.chkRibbonRollers.Text = "Ribbon Rollers (4)";
+            this.chkRibbonRollers.UseVisualStyleBackColor = false;
             // 
             // chkRibbonSpindles
             // 
-            chkRibbonSpindles.AutoSize = true;
-            chkRibbonSpindles.BackColor = Color.White;
-            chkRibbonSpindles.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkRibbonSpindles.Location = new Point(472, 176);
-            chkRibbonSpindles.Margin = new Padding(3, 2, 3, 2);
-            chkRibbonSpindles.Name = "chkRibbonSpindles";
-            chkRibbonSpindles.Size = new Size(305, 22);
-            chkRibbonSpindles.TabIndex = 37;
-            chkRibbonSpindles.Text = "Ribbon Spindles (Supply and Take-Up) (3)";
-            chkRibbonSpindles.UseVisualStyleBackColor = false;
+            this.chkRibbonSpindles.AutoSize = true;
+            this.chkRibbonSpindles.BackColor = System.Drawing.Color.White;
+            this.chkRibbonSpindles.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkRibbonSpindles.Location = new System.Drawing.Point(424, 157);
+            this.chkRibbonSpindles.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRibbonSpindles.Name = "chkRibbonSpindles";
+            this.chkRibbonSpindles.Size = new System.Drawing.Size(264, 20);
+            this.chkRibbonSpindles.TabIndex = 37;
+            this.chkRibbonSpindles.Text = "Ribbon Spindles (Supply and Take-Up) (3)";
+            this.chkRibbonSpindles.UseVisualStyleBackColor = false;
             // 
             // chkRibbonGears
             // 
-            chkRibbonGears.AutoSize = true;
-            chkRibbonGears.BackColor = Color.White;
-            chkRibbonGears.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkRibbonGears.Location = new Point(472, 144);
-            chkRibbonGears.Margin = new Padding(3, 2, 3, 2);
-            chkRibbonGears.Name = "chkRibbonGears";
-            chkRibbonGears.Size = new Size(260, 22);
-            chkRibbonGears.TabIndex = 36;
-            chkRibbonGears.Text = "Drive Gears for Ribbon Spindles (2)";
-            chkRibbonGears.UseVisualStyleBackColor = false;
+            this.chkRibbonGears.AutoSize = true;
+            this.chkRibbonGears.BackColor = System.Drawing.Color.White;
+            this.chkRibbonGears.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkRibbonGears.Location = new System.Drawing.Point(424, 129);
+            this.chkRibbonGears.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRibbonGears.Name = "chkRibbonGears";
+            this.chkRibbonGears.Size = new System.Drawing.Size(223, 20);
+            this.chkRibbonGears.TabIndex = 36;
+            this.chkRibbonGears.Text = "Drive Gears for Ribbon Spindles (2)";
+            this.chkRibbonGears.UseVisualStyleBackColor = false;
             // 
             // chkRibbonDriveSystem
             // 
-            chkRibbonDriveSystem.AutoSize = true;
-            chkRibbonDriveSystem.BackColor = Color.White;
-            chkRibbonDriveSystem.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkRibbonDriveSystem.Location = new Point(472, 112);
-            chkRibbonDriveSystem.Margin = new Padding(3, 2, 3, 2);
-            chkRibbonDriveSystem.Name = "chkRibbonDriveSystem";
-            chkRibbonDriveSystem.Size = new Size(186, 22);
-            chkRibbonDriveSystem.TabIndex = 35;
-            chkRibbonDriveSystem.Text = "Ribbon Drive System (1)";
-            chkRibbonDriveSystem.UseVisualStyleBackColor = false;
+            this.chkRibbonDriveSystem.AutoSize = true;
+            this.chkRibbonDriveSystem.BackColor = System.Drawing.Color.White;
+            this.chkRibbonDriveSystem.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkRibbonDriveSystem.Location = new System.Drawing.Point(424, 101);
+            this.chkRibbonDriveSystem.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRibbonDriveSystem.Name = "chkRibbonDriveSystem";
+            this.chkRibbonDriveSystem.Size = new System.Drawing.Size(161, 20);
+            this.chkRibbonDriveSystem.TabIndex = 35;
+            this.chkRibbonDriveSystem.Text = "Ribbon Drive System (1)";
+            this.chkRibbonDriveSystem.UseVisualStyleBackColor = false;
             // 
             // chkRibbonShield
             // 
-            chkRibbonShield.AutoSize = true;
-            chkRibbonShield.BackColor = Color.White;
-            chkRibbonShield.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkRibbonShield.Location = new Point(472, 272);
-            chkRibbonShield.Margin = new Padding(3, 2, 3, 2);
-            chkRibbonShield.Name = "chkRibbonShield";
-            chkRibbonShield.Size = new Size(284, 22);
-            chkRibbonShield.TabIndex = 23;
-            chkRibbonShield.Text = "Shield for the Ribbon Take Up Spindle";
-            chkRibbonShield.UseVisualStyleBackColor = false;
-            // 
-            // lblRibbonDriveSystem
-            // 
-            lblRibbonDriveSystem.AutoSize = true;
-            lblRibbonDriveSystem.BackColor = Color.White;
-            lblRibbonDriveSystem.Font = new Font("Microsoft JhengHei", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblRibbonDriveSystem.Location = new Point(320, 16);
-            lblRibbonDriveSystem.Name = "lblRibbonDriveSystem";
-            lblRibbonDriveSystem.Size = new Size(286, 35);
-            lblRibbonDriveSystem.TabIndex = 34;
-            lblRibbonDriveSystem.Text = "Ribbon Drive System";
+            this.chkRibbonShield.AutoSize = true;
+            this.chkRibbonShield.BackColor = System.Drawing.Color.White;
+            this.chkRibbonShield.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkRibbonShield.Location = new System.Drawing.Point(424, 240);
+            this.chkRibbonShield.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRibbonShield.Name = "chkRibbonShield";
+            this.chkRibbonShield.Size = new System.Drawing.Size(242, 20);
+            this.chkRibbonShield.TabIndex = 23;
+            this.chkRibbonShield.Text = "Shield for the Ribbon Take Up Spindle";
+            this.chkRibbonShield.UseVisualStyleBackColor = false;
             // 
             // pictureBoxRibbonDriveSystem
             // 
-            pictureBoxRibbonDriveSystem.BorderStyle = BorderStyle.FixedSingle;
-            pictureBoxRibbonDriveSystem.Image = Properties.Resources.ribbonDriveSystem;
-            pictureBoxRibbonDriveSystem.Location = new Point(8, 64);
-            pictureBoxRibbonDriveSystem.Margin = new Padding(3, 2, 3, 2);
-            pictureBoxRibbonDriveSystem.Name = "pictureBoxRibbonDriveSystem";
-            pictureBoxRibbonDriveSystem.Size = new Size(457, 334);
-            pictureBoxRibbonDriveSystem.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBoxRibbonDriveSystem.TabIndex = 33;
-            pictureBoxRibbonDriveSystem.TabStop = false;
+            this.pictureBoxRibbonDriveSystem.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pictureBoxRibbonDriveSystem.Location = new System.Drawing.Point(7, 55);
+            this.pictureBoxRibbonDriveSystem.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBoxRibbonDriveSystem.Name = "pictureBoxRibbonDriveSystem";
+            this.pictureBoxRibbonDriveSystem.Size = new System.Drawing.Size(401, 290);
+            this.pictureBoxRibbonDriveSystem.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxRibbonDriveSystem.TabIndex = 33;
+            this.pictureBoxRibbonDriveSystem.TabStop = false;
             // 
             // panelMediaDriveSystem
             // 
-            panelMediaDriveSystem.BackColor = Color.White;
-            panelMediaDriveSystem.BorderStyle = BorderStyle.FixedSingle;
-            panelMediaDriveSystem.Controls.Add(chkIdler);
-            panelMediaDriveSystem.Controls.Add(chkMediaHardware);
-            panelMediaDriveSystem.Controls.Add(chkRollerCouplers);
-            panelMediaDriveSystem.Controls.Add(chkMediaMotor);
-            panelMediaDriveSystem.Controls.Add(chkMediaBelts);
-            panelMediaDriveSystem.Controls.Add(chkMediaDrive);
-            panelMediaDriveSystem.Controls.Add(chkPulleys);
-            panelMediaDriveSystem.Controls.Add(lblMediaDriveSystem);
-            panelMediaDriveSystem.Controls.Add(pictureBoxMediaDriveSystem);
-            panelMediaDriveSystem.Location = new Point(960, 1216);
-            panelMediaDriveSystem.Margin = new Padding(3, 2, 3, 2);
-            panelMediaDriveSystem.Name = "panelMediaDriveSystem";
-            panelMediaDriveSystem.Size = new Size(896, 408);
-            panelMediaDriveSystem.TabIndex = 37;
+            this.panelMediaDriveSystem.BackColor = System.Drawing.Color.White;
+            this.panelMediaDriveSystem.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panelMediaDriveSystem.Controls.Add(this.panelMediaDriveSystemHeader);
+            this.panelMediaDriveSystem.Controls.Add(this.chkIdler);
+            this.panelMediaDriveSystem.Controls.Add(this.chkMediaHardware);
+            this.panelMediaDriveSystem.Controls.Add(this.chkRollerCouplers);
+            this.panelMediaDriveSystem.Controls.Add(this.chkMediaMotor);
+            this.panelMediaDriveSystem.Controls.Add(this.chkMediaBelts);
+            this.panelMediaDriveSystem.Controls.Add(this.chkMediaDrive);
+            this.panelMediaDriveSystem.Controls.Add(this.chkPulleys);
+            this.panelMediaDriveSystem.Controls.Add(this.pictureBoxMediaDriveSystem);
+            this.panelMediaDriveSystem.Location = new System.Drawing.Point(832, 1342);
+            this.panelMediaDriveSystem.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelMediaDriveSystem.Name = "panelMediaDriveSystem";
+            this.panelMediaDriveSystem.Size = new System.Drawing.Size(775, 354);
+            this.panelMediaDriveSystem.TabIndex = 37;
             // 
-            // chkIdler
+            // panelMediaDriveSystemHeader
             // 
-            chkIdler.AutoSize = true;
-            chkIdler.BackColor = Color.White;
-            chkIdler.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkIdler.Location = new Point(624, 312);
-            chkIdler.Margin = new Padding(3, 2, 3, 2);
-            chkIdler.Name = "chkIdler";
-            chkIdler.Size = new Size(107, 22);
-            chkIdler.TabIndex = 36;
-            chkIdler.Text = "Idler Pulleys";
-            chkIdler.UseVisualStyleBackColor = false;
-            // 
-            // chkMediaHardware
-            // 
-            chkMediaHardware.AutoSize = true;
-            chkMediaHardware.BackColor = Color.White;
-            chkMediaHardware.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkMediaHardware.Location = new Point(624, 280);
-            chkMediaHardware.Margin = new Padding(3, 2, 3, 2);
-            chkMediaHardware.Name = "chkMediaHardware";
-            chkMediaHardware.Size = new Size(252, 22);
-            chkMediaHardware.TabIndex = 35;
-            chkMediaHardware.Text = "Hardware for Media Drive System";
-            chkMediaHardware.UseVisualStyleBackColor = false;
-            // 
-            // chkRollerCouplers
-            // 
-            chkRollerCouplers.AutoSize = true;
-            chkRollerCouplers.BackColor = Color.White;
-            chkRollerCouplers.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkRollerCouplers.Location = new Point(624, 216);
-            chkRollerCouplers.Margin = new Padding(3, 2, 3, 2);
-            chkRollerCouplers.Name = "chkRollerCouplers";
-            chkRollerCouplers.Size = new Size(205, 22);
-            chkRollerCouplers.TabIndex = 20;
-            chkRollerCouplers.Text = "Couplers for Media Rollers";
-            chkRollerCouplers.UseVisualStyleBackColor = false;
-            // 
-            // chkMediaMotor
-            // 
-            chkMediaMotor.AutoSize = true;
-            chkMediaMotor.BackColor = Color.White;
-            chkMediaMotor.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkMediaMotor.Location = new Point(624, 184);
-            chkMediaMotor.Margin = new Padding(3, 2, 3, 2);
-            chkMediaMotor.Name = "chkMediaMotor";
-            chkMediaMotor.Size = new Size(175, 22);
-            chkMediaMotor.TabIndex = 21;
-            chkMediaMotor.Text = "Media Drive Motor (3)";
-            chkMediaMotor.UseVisualStyleBackColor = false;
-            // 
-            // chkMediaBelts
-            // 
-            chkMediaBelts.AutoSize = true;
-            chkMediaBelts.BackColor = Color.White;
-            chkMediaBelts.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkMediaBelts.Location = new Point(624, 152);
-            chkMediaBelts.Margin = new Padding(3, 2, 3, 2);
-            chkMediaBelts.Name = "chkMediaBelts";
-            chkMediaBelts.Size = new Size(165, 22);
-            chkMediaBelts.TabIndex = 19;
-            chkMediaBelts.Text = "Media Drive Belts (2)";
-            chkMediaBelts.UseVisualStyleBackColor = false;
-            // 
-            // chkMediaDrive
-            // 
-            chkMediaDrive.AutoSize = true;
-            chkMediaDrive.BackColor = Color.White;
-            chkMediaDrive.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkMediaDrive.Location = new Point(624, 120);
-            chkMediaDrive.Margin = new Padding(3, 2, 3, 2);
-            chkMediaDrive.Name = "chkMediaDrive";
-            chkMediaDrive.Size = new Size(180, 22);
-            chkMediaDrive.TabIndex = 18;
-            chkMediaDrive.Text = "Media Drive System (1)";
-            chkMediaDrive.UseVisualStyleBackColor = false;
-            // 
-            // chkPulleys
-            // 
-            chkPulleys.AutoSize = true;
-            chkPulleys.BackColor = Color.White;
-            chkPulleys.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkPulleys.Location = new Point(624, 248);
-            chkPulleys.Margin = new Padding(3, 2, 3, 2);
-            chkPulleys.Name = "chkPulleys";
-            chkPulleys.Size = new Size(159, 22);
-            chkPulleys.TabIndex = 23;
-            chkPulleys.Text = "Media Drive Pulleys";
-            chkPulleys.UseVisualStyleBackColor = false;
+            this.panelMediaDriveSystemHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.panelMediaDriveSystemHeader.Controls.Add(this.lblMediaDriveSystem);
+            this.panelMediaDriveSystemHeader.Controls.Add(this.label6);
+            this.panelMediaDriveSystemHeader.Controls.Add(this.label7);
+            this.panelMediaDriveSystemHeader.Location = new System.Drawing.Point(0, 0);
+            this.panelMediaDriveSystemHeader.Name = "panelMediaDriveSystemHeader";
+            this.panelMediaDriveSystemHeader.Size = new System.Drawing.Size(775, 49);
+            this.panelMediaDriveSystemHeader.TabIndex = 38;
             // 
             // lblMediaDriveSystem
             // 
-            lblMediaDriveSystem.AutoSize = true;
-            lblMediaDriveSystem.BackColor = Color.White;
-            lblMediaDriveSystem.Font = new Font("Microsoft JhengHei", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblMediaDriveSystem.Location = new Point(320, 16);
-            lblMediaDriveSystem.Name = "lblMediaDriveSystem";
-            lblMediaDriveSystem.Size = new Size(274, 35);
-            lblMediaDriveSystem.TabIndex = 34;
-            lblMediaDriveSystem.Text = "Media Drive System";
+            this.lblMediaDriveSystem.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblMediaDriveSystem.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblMediaDriveSystem.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblMediaDriveSystem.ForeColor = System.Drawing.Color.White;
+            this.lblMediaDriveSystem.Location = new System.Drawing.Point(0, 0);
+            this.lblMediaDriveSystem.Name = "lblMediaDriveSystem";
+            this.lblMediaDriveSystem.Size = new System.Drawing.Size(775, 49);
+            this.lblMediaDriveSystem.TabIndex = 36;
+            this.lblMediaDriveSystem.Text = "Media Drive System";
+            this.lblMediaDriveSystem.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label6
+            // 
+            this.label6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.label6.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.label6.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.ForeColor = System.Drawing.Color.White;
+            this.label6.Location = new System.Drawing.Point(0, 0);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(775, 49);
+            this.label6.TabIndex = 35;
+            this.label6.Text = "Print Mechanism";
+            this.label6.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label7
+            // 
+            this.label7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.label7.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.label7.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.ForeColor = System.Drawing.Color.White;
+            this.label7.Location = new System.Drawing.Point(0, 0);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(775, 49);
+            this.label7.TabIndex = 34;
+            this.label7.Text = "Print Mechanism";
+            this.label7.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // chkIdler
+            // 
+            this.chkIdler.AutoSize = true;
+            this.chkIdler.BackColor = System.Drawing.Color.White;
+            this.chkIdler.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkIdler.Location = new System.Drawing.Point(552, 271);
+            this.chkIdler.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkIdler.Name = "chkIdler";
+            this.chkIdler.Size = new System.Drawing.Size(92, 20);
+            this.chkIdler.TabIndex = 36;
+            this.chkIdler.Text = "Idler Pulleys";
+            this.chkIdler.UseVisualStyleBackColor = false;
+            // 
+            // chkMediaHardware
+            // 
+            this.chkMediaHardware.AutoSize = true;
+            this.chkMediaHardware.BackColor = System.Drawing.Color.White;
+            this.chkMediaHardware.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkMediaHardware.Location = new System.Drawing.Point(552, 244);
+            this.chkMediaHardware.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkMediaHardware.Name = "chkMediaHardware";
+            this.chkMediaHardware.Size = new System.Drawing.Size(215, 20);
+            this.chkMediaHardware.TabIndex = 35;
+            this.chkMediaHardware.Text = "Hardware for Media Drive System";
+            this.chkMediaHardware.UseVisualStyleBackColor = false;
+            // 
+            // chkRollerCouplers
+            // 
+            this.chkRollerCouplers.AutoSize = true;
+            this.chkRollerCouplers.BackColor = System.Drawing.Color.White;
+            this.chkRollerCouplers.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkRollerCouplers.Location = new System.Drawing.Point(552, 188);
+            this.chkRollerCouplers.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRollerCouplers.Name = "chkRollerCouplers";
+            this.chkRollerCouplers.Size = new System.Drawing.Size(176, 20);
+            this.chkRollerCouplers.TabIndex = 20;
+            this.chkRollerCouplers.Text = "Couplers for Media Rollers";
+            this.chkRollerCouplers.UseVisualStyleBackColor = false;
+            // 
+            // chkMediaMotor
+            // 
+            this.chkMediaMotor.AutoSize = true;
+            this.chkMediaMotor.BackColor = System.Drawing.Color.White;
+            this.chkMediaMotor.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkMediaMotor.Location = new System.Drawing.Point(552, 160);
+            this.chkMediaMotor.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkMediaMotor.Name = "chkMediaMotor";
+            this.chkMediaMotor.Size = new System.Drawing.Size(152, 20);
+            this.chkMediaMotor.TabIndex = 21;
+            this.chkMediaMotor.Text = "Media Drive Motor (3)";
+            this.chkMediaMotor.UseVisualStyleBackColor = false;
+            // 
+            // chkMediaBelts
+            // 
+            this.chkMediaBelts.AutoSize = true;
+            this.chkMediaBelts.BackColor = System.Drawing.Color.White;
+            this.chkMediaBelts.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkMediaBelts.Location = new System.Drawing.Point(552, 133);
+            this.chkMediaBelts.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkMediaBelts.Name = "chkMediaBelts";
+            this.chkMediaBelts.Size = new System.Drawing.Size(142, 20);
+            this.chkMediaBelts.TabIndex = 19;
+            this.chkMediaBelts.Text = "Media Drive Belts (2)";
+            this.chkMediaBelts.UseVisualStyleBackColor = false;
+            // 
+            // chkMediaDrive
+            // 
+            this.chkMediaDrive.AutoSize = true;
+            this.chkMediaDrive.BackColor = System.Drawing.Color.White;
+            this.chkMediaDrive.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkMediaDrive.Location = new System.Drawing.Point(552, 105);
+            this.chkMediaDrive.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkMediaDrive.Name = "chkMediaDrive";
+            this.chkMediaDrive.Size = new System.Drawing.Size(156, 20);
+            this.chkMediaDrive.TabIndex = 18;
+            this.chkMediaDrive.Text = "Media Drive System (1)";
+            this.chkMediaDrive.UseVisualStyleBackColor = false;
+            // 
+            // chkPulleys
+            // 
+            this.chkPulleys.AutoSize = true;
+            this.chkPulleys.BackColor = System.Drawing.Color.White;
+            this.chkPulleys.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkPulleys.Location = new System.Drawing.Point(552, 216);
+            this.chkPulleys.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkPulleys.Name = "chkPulleys";
+            this.chkPulleys.Size = new System.Drawing.Size(136, 20);
+            this.chkPulleys.TabIndex = 23;
+            this.chkPulleys.Text = "Media Drive Pulleys";
+            this.chkPulleys.UseVisualStyleBackColor = false;
             // 
             // pictureBoxMediaDriveSystem
             // 
-            pictureBoxMediaDriveSystem.BorderStyle = BorderStyle.FixedSingle;
-            pictureBoxMediaDriveSystem.Image = Properties.Resources.mediaDriveSystem;
-            pictureBoxMediaDriveSystem.Location = new Point(8, 64);
-            pictureBoxMediaDriveSystem.Margin = new Padding(3, 2, 3, 2);
-            pictureBoxMediaDriveSystem.Name = "pictureBoxMediaDriveSystem";
-            pictureBoxMediaDriveSystem.Size = new Size(600, 336);
-            pictureBoxMediaDriveSystem.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBoxMediaDriveSystem.TabIndex = 33;
-            pictureBoxMediaDriveSystem.TabStop = false;
+            this.pictureBoxMediaDriveSystem.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pictureBoxMediaDriveSystem.Location = new System.Drawing.Point(7, 55);
+            this.pictureBoxMediaDriveSystem.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBoxMediaDriveSystem.Name = "pictureBoxMediaDriveSystem";
+            this.pictureBoxMediaDriveSystem.Size = new System.Drawing.Size(529, 291);
+            this.pictureBoxMediaDriveSystem.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxMediaDriveSystem.TabIndex = 33;
+            this.pictureBoxMediaDriveSystem.TabStop = false;
             // 
             // panelSensors
             // 
-            panelSensors.BackColor = Color.White;
-            panelSensors.BorderStyle = BorderStyle.FixedSingle;
-            panelSensors.Controls.Add(chkPrintheadOpen);
-            panelSensors.Controls.Add(chkRibbonEncoder);
-            panelSensors.Controls.Add(chkMediaDoorOpen);
-            panelSensors.Controls.Add(chkMediaSensor);
-            panelSensors.Controls.Add(chkRibbonSensor);
-            panelSensors.Controls.Add(lblSensors);
-            panelSensors.Controls.Add(pictureBoxSensors);
-            panelSensors.Location = new Point(48, 1216);
-            panelSensors.Margin = new Padding(3, 2, 3, 2);
-            panelSensors.Name = "panelSensors";
-            panelSensors.Size = new Size(896, 408);
-            panelSensors.TabIndex = 36;
+            this.panelSensors.BackColor = System.Drawing.Color.White;
+            this.panelSensors.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panelSensors.Controls.Add(this.panelSensorsHeader);
+            this.panelSensors.Controls.Add(this.chkPrintheadOpen);
+            this.panelSensors.Controls.Add(this.chkRibbonEncoder);
+            this.panelSensors.Controls.Add(this.chkMediaDoorOpen);
+            this.panelSensors.Controls.Add(this.chkMediaSensor);
+            this.panelSensors.Controls.Add(this.chkRibbonSensor);
+            this.panelSensors.Controls.Add(this.pictureBoxSensors);
+            this.panelSensors.Location = new System.Drawing.Point(27, 1342);
+            this.panelSensors.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelSensors.Name = "panelSensors";
+            this.panelSensors.Size = new System.Drawing.Size(775, 354);
+            this.panelSensors.TabIndex = 36;
             // 
-            // chkPrintheadOpen
+            // panelSensorsHeader
             // 
-            chkPrintheadOpen.AutoSize = true;
-            chkPrintheadOpen.BackColor = Color.White;
-            chkPrintheadOpen.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkPrintheadOpen.Location = new Point(536, 248);
-            chkPrintheadOpen.Margin = new Padding(3, 2, 3, 2);
-            chkPrintheadOpen.Name = "chkPrintheadOpen";
-            chkPrintheadOpen.Size = new Size(202, 22);
-            chkPrintheadOpen.TabIndex = 20;
-            chkPrintheadOpen.Text = "Printhead Open Sensor (4)";
-            chkPrintheadOpen.UseVisualStyleBackColor = false;
-            // 
-            // chkRibbonEncoder
-            // 
-            chkRibbonEncoder.AutoSize = true;
-            chkRibbonEncoder.BackColor = Color.White;
-            chkRibbonEncoder.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkRibbonEncoder.Location = new Point(536, 216);
-            chkRibbonEncoder.Margin = new Padding(3, 2, 3, 2);
-            chkRibbonEncoder.Name = "chkRibbonEncoder";
-            chkRibbonEncoder.Size = new Size(323, 22);
-            chkRibbonEncoder.TabIndex = 21;
-            chkRibbonEncoder.Text = "Encoder Sensors for Ribbon Drive System (3)";
-            chkRibbonEncoder.UseVisualStyleBackColor = false;
-            // 
-            // chkMediaDoorOpen
-            // 
-            chkMediaDoorOpen.AutoSize = true;
-            chkMediaDoorOpen.BackColor = Color.White;
-            chkMediaDoorOpen.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkMediaDoorOpen.Location = new Point(536, 184);
-            chkMediaDoorOpen.Margin = new Padding(3, 2, 3, 2);
-            chkMediaDoorOpen.Name = "chkMediaDoorOpen";
-            chkMediaDoorOpen.Size = new Size(218, 22);
-            chkMediaDoorOpen.TabIndex = 19;
-            chkMediaDoorOpen.Text = "Media Door Open Sensor (2)";
-            chkMediaDoorOpen.UseVisualStyleBackColor = false;
-            // 
-            // chkMediaSensor
-            // 
-            chkMediaSensor.AutoSize = true;
-            chkMediaSensor.BackColor = Color.White;
-            chkMediaSensor.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkMediaSensor.Location = new Point(536, 152);
-            chkMediaSensor.Margin = new Padding(3, 2, 3, 2);
-            chkMediaSensor.Name = "chkMediaSensor";
-            chkMediaSensor.Size = new Size(139, 22);
-            chkMediaSensor.TabIndex = 18;
-            chkMediaSensor.Text = "Media Sensor (1)";
-            chkMediaSensor.UseVisualStyleBackColor = false;
-            // 
-            // chkRibbonSensor
-            // 
-            chkRibbonSensor.AutoSize = true;
-            chkRibbonSensor.BackColor = Color.White;
-            chkRibbonSensor.Font = new Font("Microsoft JhengHei", 10.2F);
-            chkRibbonSensor.Location = new Point(536, 280);
-            chkRibbonSensor.Margin = new Padding(3, 2, 3, 2);
-            chkRibbonSensor.Name = "chkRibbonSensor";
-            chkRibbonSensor.Size = new Size(145, 22);
-            chkRibbonSensor.TabIndex = 23;
-            chkRibbonSensor.Text = "Ribbon Sensor (5)";
-            chkRibbonSensor.UseVisualStyleBackColor = false;
+            this.panelSensorsHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.panelSensorsHeader.Controls.Add(this.lblSensors);
+            this.panelSensorsHeader.Controls.Add(this.label4);
+            this.panelSensorsHeader.Controls.Add(this.label5);
+            this.panelSensorsHeader.Location = new System.Drawing.Point(0, 0);
+            this.panelSensorsHeader.Name = "panelSensorsHeader";
+            this.panelSensorsHeader.Size = new System.Drawing.Size(775, 49);
+            this.panelSensorsHeader.TabIndex = 37;
             // 
             // lblSensors
             // 
-            lblSensors.AutoSize = true;
-            lblSensors.BackColor = Color.White;
-            lblSensors.Font = new Font("Microsoft JhengHei", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblSensors.Location = new Point(392, 16);
-            lblSensors.Name = "lblSensors";
-            lblSensors.Size = new Size(117, 35);
-            lblSensors.TabIndex = 34;
-            lblSensors.Text = "Sensors";
+            this.lblSensors.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblSensors.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblSensors.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblSensors.ForeColor = System.Drawing.Color.White;
+            this.lblSensors.Location = new System.Drawing.Point(0, 0);
+            this.lblSensors.Name = "lblSensors";
+            this.lblSensors.Size = new System.Drawing.Size(775, 49);
+            this.lblSensors.TabIndex = 36;
+            this.lblSensors.Text = "Sensors";
+            this.lblSensors.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label4
+            // 
+            this.label4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.label4.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.label4.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.ForeColor = System.Drawing.Color.White;
+            this.label4.Location = new System.Drawing.Point(0, 0);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(775, 49);
+            this.label4.TabIndex = 35;
+            this.label4.Text = "Print Mechanism";
+            this.label4.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label5
+            // 
+            this.label5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.label5.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.label5.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.ForeColor = System.Drawing.Color.White;
+            this.label5.Location = new System.Drawing.Point(0, 0);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(775, 49);
+            this.label5.TabIndex = 34;
+            this.label5.Text = "Print Mechanism";
+            this.label5.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // chkPrintheadOpen
+            // 
+            this.chkPrintheadOpen.AutoSize = true;
+            this.chkPrintheadOpen.BackColor = System.Drawing.Color.White;
+            this.chkPrintheadOpen.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkPrintheadOpen.Location = new System.Drawing.Point(488, 220);
+            this.chkPrintheadOpen.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkPrintheadOpen.Name = "chkPrintheadOpen";
+            this.chkPrintheadOpen.Size = new System.Drawing.Size(174, 20);
+            this.chkPrintheadOpen.TabIndex = 20;
+            this.chkPrintheadOpen.Text = "Printhead Open Sensor (4)";
+            this.chkPrintheadOpen.UseVisualStyleBackColor = false;
+            // 
+            // chkRibbonEncoder
+            // 
+            this.chkRibbonEncoder.AutoSize = true;
+            this.chkRibbonEncoder.BackColor = System.Drawing.Color.White;
+            this.chkRibbonEncoder.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkRibbonEncoder.Location = new System.Drawing.Point(488, 192);
+            this.chkRibbonEncoder.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRibbonEncoder.Name = "chkRibbonEncoder";
+            this.chkRibbonEncoder.Size = new System.Drawing.Size(276, 20);
+            this.chkRibbonEncoder.TabIndex = 21;
+            this.chkRibbonEncoder.Text = "Encoder Sensors for Ribbon Drive System (3)";
+            this.chkRibbonEncoder.UseVisualStyleBackColor = false;
+            // 
+            // chkMediaDoorOpen
+            // 
+            this.chkMediaDoorOpen.AutoSize = true;
+            this.chkMediaDoorOpen.BackColor = System.Drawing.Color.White;
+            this.chkMediaDoorOpen.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkMediaDoorOpen.Location = new System.Drawing.Point(488, 164);
+            this.chkMediaDoorOpen.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkMediaDoorOpen.Name = "chkMediaDoorOpen";
+            this.chkMediaDoorOpen.Size = new System.Drawing.Size(189, 20);
+            this.chkMediaDoorOpen.TabIndex = 19;
+            this.chkMediaDoorOpen.Text = "Media Door Open Sensor (2)";
+            this.chkMediaDoorOpen.UseVisualStyleBackColor = false;
+            // 
+            // chkMediaSensor
+            // 
+            this.chkMediaSensor.AutoSize = true;
+            this.chkMediaSensor.BackColor = System.Drawing.Color.White;
+            this.chkMediaSensor.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkMediaSensor.Location = new System.Drawing.Point(488, 137);
+            this.chkMediaSensor.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkMediaSensor.Name = "chkMediaSensor";
+            this.chkMediaSensor.Size = new System.Drawing.Size(122, 20);
+            this.chkMediaSensor.TabIndex = 18;
+            this.chkMediaSensor.Text = "Media Sensor (1)";
+            this.chkMediaSensor.UseVisualStyleBackColor = false;
+            // 
+            // chkRibbonSensor
+            // 
+            this.chkRibbonSensor.AutoSize = true;
+            this.chkRibbonSensor.BackColor = System.Drawing.Color.White;
+            this.chkRibbonSensor.Font = new System.Drawing.Font("Microsoft JhengHei", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.chkRibbonSensor.Location = new System.Drawing.Point(488, 248);
+            this.chkRibbonSensor.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRibbonSensor.Name = "chkRibbonSensor";
+            this.chkRibbonSensor.Size = new System.Drawing.Size(127, 20);
+            this.chkRibbonSensor.TabIndex = 23;
+            this.chkRibbonSensor.Text = "Ribbon Sensor (5)";
+            this.chkRibbonSensor.UseVisualStyleBackColor = false;
             // 
             // pictureBoxSensors
             // 
-            pictureBoxSensors.BorderStyle = BorderStyle.FixedSingle;
-            pictureBoxSensors.Image = Properties.Resources.sensors;
-            pictureBoxSensors.Location = new Point(8, 64);
-            pictureBoxSensors.Margin = new Padding(3, 2, 3, 2);
-            pictureBoxSensors.Name = "pictureBoxSensors";
-            pictureBoxSensors.Size = new Size(512, 336);
-            pictureBoxSensors.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBoxSensors.TabIndex = 33;
-            pictureBoxSensors.TabStop = false;
-            // 
-            // panelElectronics
-            // 
-            panelElectronics.BackColor = Color.White;
-            panelElectronics.BorderStyle = BorderStyle.FixedSingle;
-            panelElectronics.Controls.Add(chkPCBMountingPlates);
-            panelElectronics.Controls.Add(chkSlotCovers);
-            panelElectronics.Controls.Add(chkReplacementAntenna);
-            panelElectronics.Controls.Add(chkElectronicsCables);
-            panelElectronics.Controls.Add(chkReplacementRFIDCovers);
-            panelElectronics.Controls.Add(chkParallelCard);
-            panelElectronics.Controls.Add(chkZebraNetPrintServer);
-            panelElectronics.Controls.Add(chkLatchElectronics);
-            panelElectronics.Controls.Add(chkRFIDModule);
-            panelElectronics.Controls.Add(chkPrintServer);
-            panelElectronics.Controls.Add(chkApplicatorPCB);
-            panelElectronics.Controls.Add(chkMainLogicBoard);
-            panelElectronics.Controls.Add(chkPowerSupply);
-            panelElectronics.Controls.Add(chkRibbonPCB);
-            panelElectronics.Controls.Add(lblElectronics);
-            panelElectronics.Controls.Add(pictureBoxElectronics);
-            panelElectronics.Location = new Point(968, 736);
-            panelElectronics.Margin = new Padding(3, 2, 3, 2);
-            panelElectronics.Name = "panelElectronics";
-            panelElectronics.Size = new Size(904, 352);
-            panelElectronics.TabIndex = 36;
-            // 
-            // chkPCBMountingPlates
-            // 
-            chkPCBMountingPlates.AutoSize = true;
-            chkPCBMountingPlates.BackColor = Color.White;
-            chkPCBMountingPlates.Font = new Font("Microsoft JhengHei", 9F);
-            chkPCBMountingPlates.Location = new Point(560, 320);
-            chkPCBMountingPlates.Margin = new Padding(3, 2, 3, 2);
-            chkPCBMountingPlates.Name = "chkPCBMountingPlates";
-            chkPCBMountingPlates.Size = new Size(226, 20);
-            chkPCBMountingPlates.TabIndex = 39;
-            chkPCBMountingPlates.Text = "Mounting Plates/Brackets for PCBAs";
-            chkPCBMountingPlates.UseVisualStyleBackColor = false;
-            // 
-            // chkSlotCovers
-            // 
-            chkSlotCovers.AutoSize = true;
-            chkSlotCovers.BackColor = Color.White;
-            chkSlotCovers.Font = new Font("Microsoft JhengHei", 9F);
-            chkSlotCovers.Location = new Point(560, 296);
-            chkSlotCovers.Margin = new Padding(3, 2, 3, 2);
-            chkSlotCovers.Name = "chkSlotCovers";
-            chkSlotCovers.Size = new Size(156, 20);
-            chkSlotCovers.TabIndex = 38;
-            chkSlotCovers.Text = "Slot Covers for Options";
-            chkSlotCovers.UseVisualStyleBackColor = false;
-            // 
-            // chkReplacementAntenna
-            // 
-            chkReplacementAntenna.AutoSize = true;
-            chkReplacementAntenna.BackColor = Color.White;
-            chkReplacementAntenna.Font = new Font("Microsoft JhengHei", 9F);
-            chkReplacementAntenna.Location = new Point(560, 272);
-            chkReplacementAntenna.Margin = new Padding(3, 2, 3, 2);
-            chkReplacementAntenna.Name = "chkReplacementAntenna";
-            chkReplacementAntenna.Size = new Size(336, 20);
-            chkReplacementAntenna.TabIndex = 37;
-            chkReplacementAntenna.Text = "Replacement Antenna for 802.11ac Wireless PrintServer";
-            chkReplacementAntenna.UseVisualStyleBackColor = false;
-            // 
-            // chkElectronicsCables
-            // 
-            chkElectronicsCables.AutoSize = true;
-            chkElectronicsCables.BackColor = Color.White;
-            chkElectronicsCables.Font = new Font("Microsoft JhengHei", 9F);
-            chkElectronicsCables.Location = new Point(560, 248);
-            chkElectronicsCables.Margin = new Padding(3, 2, 3, 2);
-            chkElectronicsCables.Name = "chkElectronicsCables";
-            chkElectronicsCables.Size = new Size(127, 20);
-            chkElectronicsCables.TabIndex = 36;
-            chkElectronicsCables.Text = "Electronics Cables";
-            chkElectronicsCables.UseVisualStyleBackColor = false;
-            // 
-            // chkReplacementRFIDCovers
-            // 
-            chkReplacementRFIDCovers.AutoSize = true;
-            chkReplacementRFIDCovers.BackColor = Color.White;
-            chkReplacementRFIDCovers.Font = new Font("Microsoft JhengHei", 9F);
-            chkReplacementRFIDCovers.Location = new Point(560, 224);
-            chkReplacementRFIDCovers.Margin = new Padding(3, 2, 3, 2);
-            chkReplacementRFIDCovers.Name = "chkReplacementRFIDCovers";
-            chkReplacementRFIDCovers.Size = new Size(308, 20);
-            chkReplacementRFIDCovers.TabIndex = 35;
-            chkReplacementRFIDCovers.Text = "Replacement RFID Covers, Cables, Hardware, etc...";
-            chkReplacementRFIDCovers.UseVisualStyleBackColor = false;
-            // 
-            // chkParallelCard
-            // 
-            chkParallelCard.AutoSize = true;
-            chkParallelCard.BackColor = Color.White;
-            chkParallelCard.Font = new Font("Microsoft JhengHei", 9F);
-            chkParallelCard.Location = new Point(560, 152);
-            chkParallelCard.Margin = new Padding(3, 2, 3, 2);
-            chkParallelCard.Name = "chkParallelCard";
-            chkParallelCard.Size = new Size(123, 20);
-            chkParallelCard.TabIndex = 24;
-            chkParallelCard.Text = "Parallel Port Card";
-            chkParallelCard.UseVisualStyleBackColor = false;
-            // 
-            // chkZebraNetPrintServer
-            // 
-            chkZebraNetPrintServer.AutoSize = true;
-            chkZebraNetPrintServer.BackColor = Color.White;
-            chkZebraNetPrintServer.Font = new Font("Microsoft JhengHei", 9F);
-            chkZebraNetPrintServer.Location = new Point(560, 176);
-            chkZebraNetPrintServer.Margin = new Padding(3, 2, 3, 2);
-            chkZebraNetPrintServer.Name = "chkZebraNetPrintServer";
-            chkZebraNetPrintServer.Size = new Size(231, 20);
-            chkZebraNetPrintServer.TabIndex = 25;
-            chkZebraNetPrintServer.Text = "Internal ZebraNet 10/100 PrintServer";
-            chkZebraNetPrintServer.UseVisualStyleBackColor = false;
-            // 
-            // chkLatchElectronics
-            // 
-            chkLatchElectronics.AutoSize = true;
-            chkLatchElectronics.BackColor = Color.White;
-            chkLatchElectronics.Font = new Font("Microsoft JhengHei", 9F);
-            chkLatchElectronics.Location = new Point(560, 80);
-            chkLatchElectronics.Margin = new Padding(3, 2, 3, 2);
-            chkLatchElectronics.Name = "chkLatchElectronics";
-            chkLatchElectronics.Size = new Size(199, 20);
-            chkLatchElectronics.TabIndex = 22;
-            chkLatchElectronics.Text = "Latch for Electronics Chassis (4)";
-            chkLatchElectronics.UseVisualStyleBackColor = false;
-            // 
-            // chkRFIDModule
-            // 
-            chkRFIDModule.AutoSize = true;
-            chkRFIDModule.BackColor = Color.White;
-            chkRFIDModule.Font = new Font("Microsoft JhengHei", 9F);
-            chkRFIDModule.Location = new Point(560, 200);
-            chkRFIDModule.Margin = new Padding(3, 2, 3, 2);
-            chkRFIDModule.Name = "chkRFIDModule";
-            chkRFIDModule.Size = new Size(202, 20);
-            chkRFIDModule.TabIndex = 26;
-            chkRFIDModule.Text = "RFID Module, USA and Canada";
-            chkRFIDModule.UseVisualStyleBackColor = false;
-            // 
-            // chkPrintServer
-            // 
-            chkPrintServer.AutoSize = true;
-            chkPrintServer.BackColor = Color.White;
-            chkPrintServer.Font = new Font("Microsoft JhengHei", 9F);
-            chkPrintServer.Location = new Point(560, 56);
-            chkPrintServer.Margin = new Padding(3, 2, 3, 2);
-            chkPrintServer.Name = "chkPrintServer";
-            chkPrintServer.Size = new Size(309, 20);
-            chkPrintServer.TabIndex = 20;
-            chkPrintServer.Text = "Wireless 802.11ac PrintServer, USA and Canada (3)";
-            chkPrintServer.UseVisualStyleBackColor = false;
-            // 
-            // chkApplicatorPCB
-            // 
-            chkApplicatorPCB.AutoSize = true;
-            chkApplicatorPCB.BackColor = Color.White;
-            chkApplicatorPCB.Font = new Font("Microsoft JhengHei", 9F);
-            chkApplicatorPCB.Location = new Point(560, 104);
-            chkApplicatorPCB.Margin = new Padding(3, 2, 3, 2);
-            chkApplicatorPCB.Name = "chkApplicatorPCB";
-            chkApplicatorPCB.Size = new Size(188, 20);
-            chkApplicatorPCB.TabIndex = 21;
-            chkApplicatorPCB.Text = "Applicator Interface PCBA (5)";
-            chkApplicatorPCB.UseVisualStyleBackColor = false;
-            // 
-            // chkMainLogicBoard
-            // 
-            chkMainLogicBoard.AutoSize = true;
-            chkMainLogicBoard.BackColor = Color.White;
-            chkMainLogicBoard.Font = new Font("Microsoft JhengHei", 9F);
-            chkMainLogicBoard.Location = new Point(560, 32);
-            chkMainLogicBoard.Margin = new Padding(3, 2, 3, 2);
-            chkMainLogicBoard.Name = "chkMainLogicBoard";
-            chkMainLogicBoard.Size = new Size(144, 20);
-            chkMainLogicBoard.TabIndex = 19;
-            chkMainLogicBoard.Text = "Main Logic Board (2)";
-            chkMainLogicBoard.UseVisualStyleBackColor = false;
-            // 
-            // chkPowerSupply
-            // 
-            chkPowerSupply.AutoSize = true;
-            chkPowerSupply.BackColor = Color.White;
-            chkPowerSupply.Font = new Font("Microsoft JhengHei", 9F);
-            chkPowerSupply.Location = new Point(560, 8);
-            chkPowerSupply.Margin = new Padding(3, 2, 3, 2);
-            chkPowerSupply.Name = "chkPowerSupply";
-            chkPowerSupply.Size = new Size(121, 20);
-            chkPowerSupply.TabIndex = 18;
-            chkPowerSupply.Text = "Power Supply (1)";
-            chkPowerSupply.UseVisualStyleBackColor = false;
-            // 
-            // chkRibbonPCB
-            // 
-            chkRibbonPCB.AutoSize = true;
-            chkRibbonPCB.BackColor = Color.White;
-            chkRibbonPCB.Font = new Font("Microsoft JhengHei", 9F);
-            chkRibbonPCB.Location = new Point(560, 128);
-            chkRibbonPCB.Margin = new Padding(3, 2, 3, 2);
-            chkRibbonPCB.Name = "chkRibbonPCB";
-            chkRibbonPCB.Size = new Size(185, 20);
-            chkRibbonPCB.TabIndex = 23;
-            chkRibbonPCB.Text = "Ribbon Motor Control PCBA";
-            chkRibbonPCB.UseVisualStyleBackColor = false;
-            // 
-            // lblElectronics
-            // 
-            lblElectronics.AutoSize = true;
-            lblElectronics.BackColor = Color.White;
-            lblElectronics.Font = new Font("Microsoft JhengHei", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblElectronics.Location = new Point(208, 16);
-            lblElectronics.Name = "lblElectronics";
-            lblElectronics.Size = new Size(155, 35);
-            lblElectronics.TabIndex = 34;
-            lblElectronics.Text = "Electronics";
-            // 
-            // pictureBoxElectronics
-            // 
-            pictureBoxElectronics.BorderStyle = BorderStyle.FixedSingle;
-            pictureBoxElectronics.Image = Properties.Resources.electronics;
-            pictureBoxElectronics.Location = new Point(8, 64);
-            pictureBoxElectronics.Margin = new Padding(3, 2, 3, 2);
-            pictureBoxElectronics.Name = "pictureBoxElectronics";
-            pictureBoxElectronics.Size = new Size(536, 280);
-            pictureBoxElectronics.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBoxElectronics.TabIndex = 33;
-            pictureBoxElectronics.TabStop = false;
-            // 
-            // panelOuterCasing
-            // 
-            panelOuterCasing.BackColor = Color.White;
-            panelOuterCasing.BorderStyle = BorderStyle.FixedSingle;
-            panelOuterCasing.Controls.Add(lblOuterCasing);
-            panelOuterCasing.Controls.Add(chkControlPanelCovers);
-            panelOuterCasing.Controls.Add(chkMediaCover);
-            panelOuterCasing.Controls.Add(pictureBoxOuterCasing);
-            panelOuterCasing.Controls.Add(chkCoverWindow);
-            panelOuterCasing.Controls.Add(chkCoverScrews);
-            panelOuterCasing.Controls.Add(chkCoverHinges);
-            panelOuterCasing.Controls.Add(chkElectronicsCover);
-            panelOuterCasing.Controls.Add(chkControlPanel);
-            panelOuterCasing.Location = new Point(32, 368);
-            panelOuterCasing.Margin = new Padding(3, 2, 3, 2);
-            panelOuterCasing.Name = "panelOuterCasing";
-            panelOuterCasing.Size = new Size(904, 352);
-            panelOuterCasing.TabIndex = 34;
-            // 
-            // lblOuterCasing
-            // 
-            lblOuterCasing.AutoSize = true;
-            lblOuterCasing.BackColor = Color.Transparent;
-            lblOuterCasing.Font = new Font("Microsoft JhengHei", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblOuterCasing.ForeColor = Color.Black;
-            lblOuterCasing.Location = new Point(351, 15);
-            lblOuterCasing.Name = "lblOuterCasing";
-            lblOuterCasing.Size = new Size(184, 35);
-            lblOuterCasing.TabIndex = 31;
-            lblOuterCasing.Text = "Outer Casing";
+            this.pictureBoxSensors.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pictureBoxSensors.Location = new System.Drawing.Point(7, 55);
+            this.pictureBoxSensors.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBoxSensors.Name = "pictureBoxSensors";
+            this.pictureBoxSensors.Size = new System.Drawing.Size(465, 291);
+            this.pictureBoxSensors.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxSensors.TabIndex = 33;
+            this.pictureBoxSensors.TabStop = false;
             // 
             // panelPrintMechanism
             // 
-            panelPrintMechanism.BackColor = Color.White;
-            panelPrintMechanism.BorderStyle = BorderStyle.FixedSingle;
-            panelPrintMechanism.Controls.Add(chkLatchPrint);
-            panelPrintMechanism.Controls.Add(chkPrintheadPCB);
-            panelPrintMechanism.Controls.Add(chkRuler);
-            panelPrintMechanism.Controls.Add(chkPrintheadGround);
-            panelPrintMechanism.Controls.Add(chkToggle);
-            panelPrintMechanism.Controls.Add(chkPrintheadCables);
-            panelPrintMechanism.Controls.Add(chkPivotBar);
-            panelPrintMechanism.Controls.Add(chkPrintMechanism);
-            panelPrintMechanism.Controls.Add(chkPrinthead);
-            panelPrintMechanism.Controls.Add(chkRibbonPlate);
-            panelPrintMechanism.Controls.Add(lblPrintMechanism);
-            panelPrintMechanism.Controls.Add(pictureBoxPrintMechanism);
-            panelPrintMechanism.Location = new Point(32, 736);
-            panelPrintMechanism.Margin = new Padding(3, 2, 3, 2);
-            panelPrintMechanism.Name = "panelPrintMechanism";
-            panelPrintMechanism.Size = new Size(904, 352);
-            panelPrintMechanism.TabIndex = 35;
+            this.panelPrintMechanism.BackColor = System.Drawing.Color.White;
+            this.panelPrintMechanism.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panelPrintMechanism.Controls.Add(this.panelPrintMechanismHeader);
+            this.panelPrintMechanism.Controls.Add(this.chkLatchPrint);
+            this.panelPrintMechanism.Controls.Add(this.chkPrintheadPCB);
+            this.panelPrintMechanism.Controls.Add(this.chkRuler);
+            this.panelPrintMechanism.Controls.Add(this.chkPrintheadGround);
+            this.panelPrintMechanism.Controls.Add(this.chkToggle);
+            this.panelPrintMechanism.Controls.Add(this.chkPrintheadCables);
+            this.panelPrintMechanism.Controls.Add(this.chkPivotBar);
+            this.panelPrintMechanism.Controls.Add(this.chkPrintMechanism);
+            this.panelPrintMechanism.Controls.Add(this.chkPrinthead);
+            this.panelPrintMechanism.Controls.Add(this.chkRibbonPlate);
+            this.panelPrintMechanism.Controls.Add(this.pictureBoxPrintMechanism);
+            this.panelPrintMechanism.Location = new System.Drawing.Point(27, 972);
+            this.panelPrintMechanism.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelPrintMechanism.Name = "panelPrintMechanism";
+            this.panelPrintMechanism.Size = new System.Drawing.Size(775, 354);
+            this.panelPrintMechanism.TabIndex = 35;
             // 
-            // chkLatchPrint
+            // panelPrintMechanismHeader
             // 
-            chkLatchPrint.AutoSize = true;
-            chkLatchPrint.BackColor = Color.White;
-            chkLatchPrint.Font = new Font("Microsoft JhengHei", 9F);
-            chkLatchPrint.Location = new Point(608, 232);
-            chkLatchPrint.Margin = new Padding(3, 2, 3, 2);
-            chkLatchPrint.Name = "chkLatchPrint";
-            chkLatchPrint.Size = new Size(189, 20);
-            chkLatchPrint.TabIndex = 24;
-            chkLatchPrint.Text = "Latch for Print Mechanism (7)";
-            chkLatchPrint.UseVisualStyleBackColor = false;
+            this.panelPrintMechanismHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.panelPrintMechanismHeader.Controls.Add(this.label2);
+            this.panelPrintMechanismHeader.Controls.Add(this.label1);
+            this.panelPrintMechanismHeader.Controls.Add(this.lblPrintMechanism);
+            this.panelPrintMechanismHeader.Location = new System.Drawing.Point(0, 0);
+            this.panelPrintMechanismHeader.Name = "panelPrintMechanismHeader";
+            this.panelPrintMechanismHeader.Size = new System.Drawing.Size(775, 49);
+            this.panelPrintMechanismHeader.TabIndex = 35;
             // 
-            // chkPrintheadPCB
+            // label2
             // 
-            chkPrintheadPCB.AutoSize = true;
-            chkPrintheadPCB.BackColor = Color.White;
-            chkPrintheadPCB.Font = new Font("Microsoft JhengHei", 9F);
-            chkPrintheadPCB.Location = new Point(608, 280);
-            chkPrintheadPCB.Margin = new Padding(3, 2, 3, 2);
-            chkPrintheadPCB.Name = "chkPrintheadPCB";
-            chkPrintheadPCB.Size = new Size(254, 20);
-            chkPrintheadPCB.TabIndex = 25;
-            chkPrintheadPCB.Text = "PCBA for the Printhead Interface Adapter";
-            chkPrintheadPCB.UseVisualStyleBackColor = false;
+            this.label2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.label2.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.label2.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.Color.White;
+            this.label2.Location = new System.Drawing.Point(0, 0);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(775, 49);
+            this.label2.TabIndex = 36;
+            this.label2.Text = "Print Mechanism";
+            this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // chkRuler
+            // label1
             // 
-            chkRuler.AutoSize = true;
-            chkRuler.BackColor = Color.White;
-            chkRuler.Font = new Font("Microsoft JhengHei", 9F);
-            chkRuler.Location = new Point(608, 256);
-            chkRuler.Margin = new Padding(3, 2, 3, 2);
-            chkRuler.Name = "chkRuler";
-            chkRuler.Size = new Size(166, 20);
-            chkRuler.TabIndex = 22;
-            chkRuler.Text = "Ruler for Toggle Position";
-            chkRuler.UseVisualStyleBackColor = false;
-            // 
-            // chkPrintheadGround
-            // 
-            chkPrintheadGround.AutoSize = true;
-            chkPrintheadGround.BackColor = Color.White;
-            chkPrintheadGround.Font = new Font("Microsoft JhengHei", 9F);
-            chkPrintheadGround.Location = new Point(608, 304);
-            chkPrintheadGround.Margin = new Padding(3, 2, 3, 2);
-            chkPrintheadGround.Name = "chkPrintheadGround";
-            chkPrintheadGround.Size = new Size(231, 20);
-            chkPrintheadGround.TabIndex = 26;
-            chkPrintheadGround.Text = "Ground Contact for Print Mechanism";
-            chkPrintheadGround.UseVisualStyleBackColor = false;
-            // 
-            // chkToggle
-            // 
-            chkToggle.AutoSize = true;
-            chkToggle.BackColor = Color.White;
-            chkToggle.Font = new Font("Microsoft JhengHei", 9F);
-            chkToggle.Location = new Point(608, 160);
-            chkToggle.Margin = new Padding(3, 2, 3, 2);
-            chkToggle.Name = "chkToggle";
-            chkToggle.Size = new Size(150, 20);
-            chkToggle.TabIndex = 20;
-            chkToggle.Text = "Toggle Assemblies (4)";
-            chkToggle.UseVisualStyleBackColor = false;
-            // 
-            // chkPrintheadCables
-            // 
-            chkPrintheadCables.AutoSize = true;
-            chkPrintheadCables.BackColor = Color.White;
-            chkPrintheadCables.Font = new Font("Microsoft JhengHei", 9F);
-            chkPrintheadCables.Location = new Point(608, 208);
-            chkPrintheadCables.Margin = new Padding(3, 2, 3, 2);
-            chkPrintheadCables.Name = "chkPrintheadCables";
-            chkPrintheadCables.Size = new Size(285, 20);
-            chkPrintheadCables.TabIndex = 27;
-            chkPrintheadCables.Text = "Cables for Printhead (power, data, ground) (6)";
-            chkPrintheadCables.UseVisualStyleBackColor = false;
-            // 
-            // chkPivotBar
-            // 
-            chkPivotBar.AutoSize = true;
-            chkPivotBar.BackColor = Color.White;
-            chkPivotBar.Font = new Font("Microsoft JhengHei", 9F);
-            chkPivotBar.Location = new Point(608, 136);
-            chkPivotBar.Margin = new Padding(3, 2, 3, 2);
-            chkPivotBar.Name = "chkPivotBar";
-            chkPivotBar.Size = new Size(227, 20);
-            chkPivotBar.TabIndex = 21;
-            chkPivotBar.Text = "Pivot Bar and Toggle Assemblies (3)";
-            chkPivotBar.UseVisualStyleBackColor = false;
-            // 
-            // chkPrintMechanism
-            // 
-            chkPrintMechanism.AutoSize = true;
-            chkPrintMechanism.BackColor = Color.White;
-            chkPrintMechanism.Font = new Font("Microsoft JhengHei", 9F);
-            chkPrintMechanism.Location = new Point(608, 112);
-            chkPrintMechanism.Margin = new Padding(3, 2, 3, 2);
-            chkPrintMechanism.Name = "chkPrintMechanism";
-            chkPrintMechanism.Size = new Size(137, 20);
-            chkPrintMechanism.TabIndex = 19;
-            chkPrintMechanism.Text = "Print Mechanism (2)";
-            chkPrintMechanism.UseVisualStyleBackColor = false;
-            // 
-            // chkPrinthead
-            // 
-            chkPrinthead.AutoSize = true;
-            chkPrinthead.BackColor = Color.White;
-            chkPrinthead.Font = new Font("Microsoft JhengHei", 9F);
-            chkPrinthead.Location = new Point(608, 88);
-            chkPrinthead.Margin = new Padding(3, 2, 3, 2);
-            chkPrinthead.Name = "chkPrinthead";
-            chkPrinthead.Size = new Size(98, 20);
-            chkPrinthead.TabIndex = 18;
-            chkPrinthead.Text = "Printhead (1)";
-            chkPrinthead.UseVisualStyleBackColor = false;
-            // 
-            // chkRibbonPlate
-            // 
-            chkRibbonPlate.AutoSize = true;
-            chkRibbonPlate.BackColor = Color.White;
-            chkRibbonPlate.Font = new Font("Microsoft JhengHei", 9F);
-            chkRibbonPlate.Location = new Point(608, 184);
-            chkRibbonPlate.Margin = new Padding(3, 2, 3, 2);
-            chkRibbonPlate.Name = "chkRibbonPlate";
-            chkRibbonPlate.Size = new Size(283, 20);
-            chkRibbonPlate.TabIndex = 23;
-            chkRibbonPlate.Text = "Ribbon Strip Plate and Ribbon Static Brush (5)";
-            chkRibbonPlate.UseVisualStyleBackColor = false;
+            this.label1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.label1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.label1.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.ForeColor = System.Drawing.Color.White;
+            this.label1.Location = new System.Drawing.Point(0, 0);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(775, 49);
+            this.label1.TabIndex = 35;
+            this.label1.Text = "Print Mechanism";
+            this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // lblPrintMechanism
             // 
-            lblPrintMechanism.AutoSize = true;
-            lblPrintMechanism.BackColor = Color.White;
-            lblPrintMechanism.Font = new Font("Microsoft JhengHei", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblPrintMechanism.Location = new Point(336, 16);
-            lblPrintMechanism.Name = "lblPrintMechanism";
-            lblPrintMechanism.Size = new Size(235, 35);
-            lblPrintMechanism.TabIndex = 34;
-            lblPrintMechanism.Text = "Print Mechanism";
+            this.lblPrintMechanism.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblPrintMechanism.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblPrintMechanism.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPrintMechanism.ForeColor = System.Drawing.Color.White;
+            this.lblPrintMechanism.Location = new System.Drawing.Point(0, 0);
+            this.lblPrintMechanism.Name = "lblPrintMechanism";
+            this.lblPrintMechanism.Size = new System.Drawing.Size(775, 49);
+            this.lblPrintMechanism.TabIndex = 34;
+            this.lblPrintMechanism.Text = "Print Mechanism";
+            this.lblPrintMechanism.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // chkLatchPrint
+            // 
+            this.chkLatchPrint.AutoSize = true;
+            this.chkLatchPrint.BackColor = System.Drawing.Color.White;
+            this.chkLatchPrint.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkLatchPrint.Location = new System.Drawing.Point(488, 221);
+            this.chkLatchPrint.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkLatchPrint.Name = "chkLatchPrint";
+            this.chkLatchPrint.Size = new System.Drawing.Size(189, 20);
+            this.chkLatchPrint.TabIndex = 24;
+            this.chkLatchPrint.Text = "Latch for Print Mechanism (7)";
+            this.chkLatchPrint.UseVisualStyleBackColor = false;
+            // 
+            // chkPrintheadPCB
+            // 
+            this.chkPrintheadPCB.AutoSize = true;
+            this.chkPrintheadPCB.BackColor = System.Drawing.Color.White;
+            this.chkPrintheadPCB.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkPrintheadPCB.Location = new System.Drawing.Point(488, 262);
+            this.chkPrintheadPCB.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkPrintheadPCB.Name = "chkPrintheadPCB";
+            this.chkPrintheadPCB.Size = new System.Drawing.Size(254, 20);
+            this.chkPrintheadPCB.TabIndex = 25;
+            this.chkPrintheadPCB.Text = "PCBA for the Printhead Interface Adapter";
+            this.chkPrintheadPCB.UseVisualStyleBackColor = false;
+            // 
+            // chkRuler
+            // 
+            this.chkRuler.AutoSize = true;
+            this.chkRuler.BackColor = System.Drawing.Color.White;
+            this.chkRuler.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkRuler.Location = new System.Drawing.Point(488, 242);
+            this.chkRuler.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRuler.Name = "chkRuler";
+            this.chkRuler.Size = new System.Drawing.Size(166, 20);
+            this.chkRuler.TabIndex = 22;
+            this.chkRuler.Text = "Ruler for Toggle Position";
+            this.chkRuler.UseVisualStyleBackColor = false;
+            // 
+            // chkPrintheadGround
+            // 
+            this.chkPrintheadGround.AutoSize = true;
+            this.chkPrintheadGround.BackColor = System.Drawing.Color.White;
+            this.chkPrintheadGround.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkPrintheadGround.Location = new System.Drawing.Point(488, 283);
+            this.chkPrintheadGround.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkPrintheadGround.Name = "chkPrintheadGround";
+            this.chkPrintheadGround.Size = new System.Drawing.Size(231, 20);
+            this.chkPrintheadGround.TabIndex = 26;
+            this.chkPrintheadGround.Text = "Ground Contact for Print Mechanism";
+            this.chkPrintheadGround.UseVisualStyleBackColor = false;
+            // 
+            // chkToggle
+            // 
+            this.chkToggle.AutoSize = true;
+            this.chkToggle.BackColor = System.Drawing.Color.White;
+            this.chkToggle.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkToggle.Location = new System.Drawing.Point(488, 158);
+            this.chkToggle.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkToggle.Name = "chkToggle";
+            this.chkToggle.Size = new System.Drawing.Size(150, 20);
+            this.chkToggle.TabIndex = 20;
+            this.chkToggle.Text = "Toggle Assemblies (4)";
+            this.chkToggle.UseVisualStyleBackColor = false;
+            // 
+            // chkPrintheadCables
+            // 
+            this.chkPrintheadCables.AutoSize = true;
+            this.chkPrintheadCables.BackColor = System.Drawing.Color.White;
+            this.chkPrintheadCables.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkPrintheadCables.Location = new System.Drawing.Point(488, 200);
+            this.chkPrintheadCables.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkPrintheadCables.Name = "chkPrintheadCables";
+            this.chkPrintheadCables.Size = new System.Drawing.Size(285, 20);
+            this.chkPrintheadCables.TabIndex = 27;
+            this.chkPrintheadCables.Text = "Cables for Printhead (power, data, ground) (6)";
+            this.chkPrintheadCables.UseVisualStyleBackColor = false;
+            // 
+            // chkPivotBar
+            // 
+            this.chkPivotBar.AutoSize = true;
+            this.chkPivotBar.BackColor = System.Drawing.Color.White;
+            this.chkPivotBar.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkPivotBar.Location = new System.Drawing.Point(488, 138);
+            this.chkPivotBar.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkPivotBar.Name = "chkPivotBar";
+            this.chkPivotBar.Size = new System.Drawing.Size(227, 20);
+            this.chkPivotBar.TabIndex = 21;
+            this.chkPivotBar.Text = "Pivot Bar and Toggle Assemblies (3)";
+            this.chkPivotBar.UseVisualStyleBackColor = false;
+            // 
+            // chkPrintMechanism
+            // 
+            this.chkPrintMechanism.AutoSize = true;
+            this.chkPrintMechanism.BackColor = System.Drawing.Color.White;
+            this.chkPrintMechanism.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkPrintMechanism.Location = new System.Drawing.Point(488, 117);
+            this.chkPrintMechanism.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkPrintMechanism.Name = "chkPrintMechanism";
+            this.chkPrintMechanism.Size = new System.Drawing.Size(137, 20);
+            this.chkPrintMechanism.TabIndex = 19;
+            this.chkPrintMechanism.Text = "Print Mechanism (2)";
+            this.chkPrintMechanism.UseVisualStyleBackColor = false;
+            // 
+            // chkPrinthead
+            // 
+            this.chkPrinthead.AutoSize = true;
+            this.chkPrinthead.BackColor = System.Drawing.Color.White;
+            this.chkPrinthead.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkPrinthead.Location = new System.Drawing.Point(488, 96);
+            this.chkPrinthead.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkPrinthead.Name = "chkPrinthead";
+            this.chkPrinthead.Size = new System.Drawing.Size(98, 20);
+            this.chkPrinthead.TabIndex = 18;
+            this.chkPrinthead.Text = "Printhead (1)";
+            this.chkPrinthead.UseVisualStyleBackColor = false;
+            // 
+            // chkRibbonPlate
+            // 
+            this.chkRibbonPlate.AutoSize = true;
+            this.chkRibbonPlate.BackColor = System.Drawing.Color.White;
+            this.chkRibbonPlate.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkRibbonPlate.Location = new System.Drawing.Point(488, 179);
+            this.chkRibbonPlate.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRibbonPlate.Name = "chkRibbonPlate";
+            this.chkRibbonPlate.Size = new System.Drawing.Size(283, 20);
+            this.chkRibbonPlate.TabIndex = 23;
+            this.chkRibbonPlate.Text = "Ribbon Strip Plate and Ribbon Static Brush (5)";
+            this.chkRibbonPlate.UseVisualStyleBackColor = false;
             // 
             // panelResults
             // 
-            panelResults.BackColor = Color.FromArgb(0, 56, 149);
-            panelResults.Controls.Add(btnCreate);
-            panelResults.Controls.Add(lblDescription);
-            panelResults.Controls.Add(lblPartNumber);
-            panelResults.Controls.Add(lstDescription);
-            panelResults.Controls.Add(lblResults);
-            panelResults.Controls.Add(lstResults);
-            panelResults.Controls.Add(btnSubmit);
-            panelResults.Location = new Point(952, 8);
-            panelResults.Margin = new Padding(3, 2, 3, 2);
-            panelResults.Name = "panelResults";
-            panelResults.Size = new Size(936, 344);
-            panelResults.TabIndex = 38;
+            this.panelResults.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.panelResults.Controls.Add(this.btnCreate);
+            this.panelResults.Controls.Add(this.lblDescription);
+            this.panelResults.Controls.Add(this.lblPartNumber);
+            this.panelResults.Controls.Add(this.lstDescription);
+            this.panelResults.Controls.Add(this.lblResults);
+            this.panelResults.Controls.Add(this.lstResults);
+            this.panelResults.Controls.Add(this.btnSubmit);
+            this.panelResults.Location = new System.Drawing.Point(816, 7);
+            this.panelResults.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelResults.Name = "panelResults";
+            this.panelResults.Size = new System.Drawing.Size(802, 298);
+            this.panelResults.TabIndex = 38;
             // 
             // btnCreate
             // 
-            btnCreate.BackColor = Color.FromArgb(108, 143, 1);
-            btnCreate.FlatAppearance.BorderColor = Color.Black;
-            btnCreate.FlatStyle = FlatStyle.Flat;
-            btnCreate.Font = new Font("Microsoft JhengHei", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnCreate.ForeColor = Color.White;
-            btnCreate.Location = new Point(828, 8);
-            btnCreate.Margin = new Padding(3, 2, 3, 2);
-            btnCreate.Name = "btnCreate";
-            btnCreate.Size = new Size(100, 48);
-            btnCreate.TabIndex = 104;
-            btnCreate.Text = "Create PDF and Send";
-            btnCreate.UseVisualStyleBackColor = false;
+            this.btnCreate.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(108)))), ((int)(((byte)(143)))), ((int)(((byte)(1)))));
+            this.btnCreate.FlatAppearance.BorderColor = System.Drawing.Color.Black;
+            this.btnCreate.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnCreate.Font = new System.Drawing.Font("Microsoft JhengHei", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnCreate.ForeColor = System.Drawing.Color.White;
+            this.btnCreate.Location = new System.Drawing.Point(632, 7);
+            this.btnCreate.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnCreate.Name = "btnCreate";
+            this.btnCreate.Size = new System.Drawing.Size(164, 42);
+            this.btnCreate.TabIndex = 104;
+            this.btnCreate.Text = "Complete report";
+            this.btnCreate.UseVisualStyleBackColor = false;
+            this.btnCreate.Click += new System.EventHandler(this.btnCreate_Click);
             // 
             // lblDescription
             // 
-            lblDescription.AutoSize = true;
-            lblDescription.Font = new Font("Microsoft JhengHei", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblDescription.ForeColor = Color.White;
-            lblDescription.Location = new Point(536, 64);
-            lblDescription.Name = "lblDescription";
-            lblDescription.Size = new Size(80, 17);
-            lblDescription.TabIndex = 103;
-            lblDescription.Text = "Description";
+            this.lblDescription.AutoSize = true;
+            this.lblDescription.Font = new System.Drawing.Font("Microsoft JhengHei", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblDescription.ForeColor = System.Drawing.Color.White;
+            this.lblDescription.Location = new System.Drawing.Point(446, 56);
+            this.lblDescription.Name = "lblDescription";
+            this.lblDescription.Size = new System.Drawing.Size(94, 19);
+            this.lblDescription.TabIndex = 103;
+            this.lblDescription.Text = "Description";
             // 
             // lblPartNumber
             // 
-            lblPartNumber.AutoSize = true;
-            lblPartNumber.Font = new Font("Microsoft JhengHei", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblPartNumber.ForeColor = Color.White;
-            lblPartNumber.Location = new Point(64, 64);
-            lblPartNumber.Name = "lblPartNumber";
-            lblPartNumber.Size = new Size(87, 17);
-            lblPartNumber.TabIndex = 102;
-            lblPartNumber.Text = "Part Number";
+            this.lblPartNumber.AutoSize = true;
+            this.lblPartNumber.Font = new System.Drawing.Font("Microsoft JhengHei", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPartNumber.ForeColor = System.Drawing.Color.White;
+            this.lblPartNumber.Location = new System.Drawing.Point(40, 56);
+            this.lblPartNumber.Name = "lblPartNumber";
+            this.lblPartNumber.Size = new System.Drawing.Size(102, 19);
+            this.lblPartNumber.TabIndex = 102;
+            this.lblPartNumber.Text = "Part Number";
             // 
             // lstDescription
             // 
-            lstDescription.Font = new Font("Microsoft JhengHei", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lstDescription.FormattingEnabled = true;
-            lstDescription.Location = new Point(216, 88);
-            lstDescription.Margin = new Padding(3, 2, 3, 2);
-            lstDescription.Name = "lstDescription";
-            lstDescription.Size = new Size(712, 242);
-            lstDescription.TabIndex = 101;
+            this.lstDescription.Font = new System.Drawing.Font("Microsoft JhengHei", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lstDescription.FormattingEnabled = true;
+            this.lstDescription.ItemHeight = 17;
+            this.lstDescription.Location = new System.Drawing.Point(185, 76);
+            this.lstDescription.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.lstDescription.Name = "lstDescription";
+            this.lstDescription.Size = new System.Drawing.Size(611, 208);
+            this.lstDescription.TabIndex = 101;
             // 
             // lblResults
             // 
-            lblResults.AutoSize = true;
-            lblResults.BackColor = Color.FromArgb(0, 56, 149);
-            lblResults.Font = new Font("Microsoft JhengHei", 19.8000011F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblResults.ForeColor = Color.White;
-            lblResults.Location = new Point(280, 16);
-            lblResults.Name = "lblResults";
-            lblResults.Size = new Size(250, 35);
-            lblResults.TabIndex = 34;
-            lblResults.Text = "Evaluation Results";
+            this.lblResults.AutoSize = true;
+            this.lblResults.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblResults.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblResults.ForeColor = System.Drawing.Color.White;
+            this.lblResults.Location = new System.Drawing.Point(152, 10);
+            this.lblResults.Name = "lblResults";
+            this.lblResults.Size = new System.Drawing.Size(250, 35);
+            this.lblResults.TabIndex = 34;
+            this.lblResults.Text = "Evaluation Results";
+            // 
+            // panelElectronics
+            // 
+            this.panelElectronics.BackColor = System.Drawing.Color.White;
+            this.panelElectronics.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panelElectronics.Controls.Add(this.chkPCBMountingPlates);
+            this.panelElectronics.Controls.Add(this.chkSlotCovers);
+            this.panelElectronics.Controls.Add(this.chkReplacementAntenna);
+            this.panelElectronics.Controls.Add(this.chkElectronicsCables);
+            this.panelElectronics.Controls.Add(this.chkReplacementRFIDCovers);
+            this.panelElectronics.Controls.Add(this.chkParallelCard);
+            this.panelElectronics.Controls.Add(this.chkZebraNetPrintServer);
+            this.panelElectronics.Controls.Add(this.chkLatchElectronics);
+            this.panelElectronics.Controls.Add(this.panelElectronicsHeader);
+            this.panelElectronics.Controls.Add(this.chkRFIDModule);
+            this.panelElectronics.Controls.Add(this.chkPrintServer);
+            this.panelElectronics.Controls.Add(this.chkApplicatorPCB);
+            this.panelElectronics.Controls.Add(this.chkMainLogicBoard);
+            this.panelElectronics.Controls.Add(this.chkPowerSupply);
+            this.panelElectronics.Controls.Add(this.chkRibbonPCB);
+            this.panelElectronics.Controls.Add(this.pictureBoxElectronics);
+            this.panelElectronics.Location = new System.Drawing.Point(830, 972);
+            this.panelElectronics.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelElectronics.Name = "panelElectronics";
+            this.panelElectronics.Size = new System.Drawing.Size(775, 354);
+            this.panelElectronics.TabIndex = 36;
+            // 
+            // chkPCBMountingPlates
+            // 
+            this.chkPCBMountingPlates.AutoSize = true;
+            this.chkPCBMountingPlates.BackColor = System.Drawing.Color.White;
+            this.chkPCBMountingPlates.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkPCBMountingPlates.Location = new System.Drawing.Point(418, 326);
+            this.chkPCBMountingPlates.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkPCBMountingPlates.Name = "chkPCBMountingPlates";
+            this.chkPCBMountingPlates.Size = new System.Drawing.Size(226, 20);
+            this.chkPCBMountingPlates.TabIndex = 39;
+            this.chkPCBMountingPlates.Text = "Mounting Plates/Brackets for PCBAs";
+            this.chkPCBMountingPlates.UseVisualStyleBackColor = false;
+            // 
+            // chkSlotCovers
+            // 
+            this.chkSlotCovers.AutoSize = true;
+            this.chkSlotCovers.BackColor = System.Drawing.Color.White;
+            this.chkSlotCovers.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkSlotCovers.Location = new System.Drawing.Point(418, 305);
+            this.chkSlotCovers.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkSlotCovers.Name = "chkSlotCovers";
+            this.chkSlotCovers.Size = new System.Drawing.Size(156, 20);
+            this.chkSlotCovers.TabIndex = 38;
+            this.chkSlotCovers.Text = "Slot Covers for Options";
+            this.chkSlotCovers.UseVisualStyleBackColor = false;
+            // 
+            // chkReplacementAntenna
+            // 
+            this.chkReplacementAntenna.AutoSize = true;
+            this.chkReplacementAntenna.BackColor = System.Drawing.Color.White;
+            this.chkReplacementAntenna.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkReplacementAntenna.Location = new System.Drawing.Point(418, 284);
+            this.chkReplacementAntenna.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkReplacementAntenna.Name = "chkReplacementAntenna";
+            this.chkReplacementAntenna.Size = new System.Drawing.Size(336, 20);
+            this.chkReplacementAntenna.TabIndex = 37;
+            this.chkReplacementAntenna.Text = "Replacement Antenna for 802.11ac Wireless PrintServer";
+            this.chkReplacementAntenna.UseVisualStyleBackColor = false;
+            // 
+            // chkElectronicsCables
+            // 
+            this.chkElectronicsCables.AutoSize = true;
+            this.chkElectronicsCables.BackColor = System.Drawing.Color.White;
+            this.chkElectronicsCables.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkElectronicsCables.Location = new System.Drawing.Point(418, 263);
+            this.chkElectronicsCables.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkElectronicsCables.Name = "chkElectronicsCables";
+            this.chkElectronicsCables.Size = new System.Drawing.Size(127, 20);
+            this.chkElectronicsCables.TabIndex = 36;
+            this.chkElectronicsCables.Text = "Electronics Cables";
+            this.chkElectronicsCables.UseVisualStyleBackColor = false;
+            // 
+            // chkReplacementRFIDCovers
+            // 
+            this.chkReplacementRFIDCovers.AutoSize = true;
+            this.chkReplacementRFIDCovers.BackColor = System.Drawing.Color.White;
+            this.chkReplacementRFIDCovers.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkReplacementRFIDCovers.Location = new System.Drawing.Point(418, 243);
+            this.chkReplacementRFIDCovers.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkReplacementRFIDCovers.Name = "chkReplacementRFIDCovers";
+            this.chkReplacementRFIDCovers.Size = new System.Drawing.Size(308, 20);
+            this.chkReplacementRFIDCovers.TabIndex = 35;
+            this.chkReplacementRFIDCovers.Text = "Replacement RFID Covers, Cables, Hardware, etc...";
+            this.chkReplacementRFIDCovers.UseVisualStyleBackColor = false;
+            // 
+            // chkParallelCard
+            // 
+            this.chkParallelCard.AutoSize = true;
+            this.chkParallelCard.BackColor = System.Drawing.Color.White;
+            this.chkParallelCard.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkParallelCard.Location = new System.Drawing.Point(418, 180);
+            this.chkParallelCard.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkParallelCard.Name = "chkParallelCard";
+            this.chkParallelCard.Size = new System.Drawing.Size(123, 20);
+            this.chkParallelCard.TabIndex = 24;
+            this.chkParallelCard.Text = "Parallel Port Card";
+            this.chkParallelCard.UseVisualStyleBackColor = false;
+            // 
+            // chkZebraNetPrintServer
+            // 
+            this.chkZebraNetPrintServer.AutoSize = true;
+            this.chkZebraNetPrintServer.BackColor = System.Drawing.Color.White;
+            this.chkZebraNetPrintServer.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkZebraNetPrintServer.Location = new System.Drawing.Point(418, 201);
+            this.chkZebraNetPrintServer.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkZebraNetPrintServer.Name = "chkZebraNetPrintServer";
+            this.chkZebraNetPrintServer.Size = new System.Drawing.Size(231, 20);
+            this.chkZebraNetPrintServer.TabIndex = 25;
+            this.chkZebraNetPrintServer.Text = "Internal ZebraNet 10/100 PrintServer";
+            this.chkZebraNetPrintServer.UseVisualStyleBackColor = false;
+            // 
+            // chkLatchElectronics
+            // 
+            this.chkLatchElectronics.AutoSize = true;
+            this.chkLatchElectronics.BackColor = System.Drawing.Color.White;
+            this.chkLatchElectronics.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkLatchElectronics.Location = new System.Drawing.Point(418, 118);
+            this.chkLatchElectronics.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkLatchElectronics.Name = "chkLatchElectronics";
+            this.chkLatchElectronics.Size = new System.Drawing.Size(199, 20);
+            this.chkLatchElectronics.TabIndex = 22;
+            this.chkLatchElectronics.Text = "Latch for Electronics Chassis (4)";
+            this.chkLatchElectronics.UseVisualStyleBackColor = false;
+            // 
+            // panelElectronicsHeader
+            // 
+            this.panelElectronicsHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.panelElectronicsHeader.Controls.Add(this.lblElectronics);
+            this.panelElectronicsHeader.Location = new System.Drawing.Point(-1, -1);
+            this.panelElectronicsHeader.Name = "panelElectronicsHeader";
+            this.panelElectronicsHeader.Size = new System.Drawing.Size(775, 49);
+            this.panelElectronicsHeader.TabIndex = 35;
+            // 
+            // lblElectronics
+            // 
+            this.lblElectronics.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblElectronics.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblElectronics.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblElectronics.ForeColor = System.Drawing.Color.White;
+            this.lblElectronics.Location = new System.Drawing.Point(0, 0);
+            this.lblElectronics.Name = "lblElectronics";
+            this.lblElectronics.Size = new System.Drawing.Size(775, 49);
+            this.lblElectronics.TabIndex = 34;
+            this.lblElectronics.Text = "Electronics";
+            this.lblElectronics.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // chkRFIDModule
+            // 
+            this.chkRFIDModule.AutoSize = true;
+            this.chkRFIDModule.BackColor = System.Drawing.Color.White;
+            this.chkRFIDModule.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkRFIDModule.Location = new System.Drawing.Point(418, 222);
+            this.chkRFIDModule.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRFIDModule.Name = "chkRFIDModule";
+            this.chkRFIDModule.Size = new System.Drawing.Size(202, 20);
+            this.chkRFIDModule.TabIndex = 26;
+            this.chkRFIDModule.Text = "RFID Module, USA and Canada";
+            this.chkRFIDModule.UseVisualStyleBackColor = false;
+            // 
+            // chkPrintServer
+            // 
+            this.chkPrintServer.AutoSize = true;
+            this.chkPrintServer.BackColor = System.Drawing.Color.White;
+            this.chkPrintServer.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkPrintServer.Location = new System.Drawing.Point(418, 97);
+            this.chkPrintServer.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkPrintServer.Name = "chkPrintServer";
+            this.chkPrintServer.Size = new System.Drawing.Size(309, 20);
+            this.chkPrintServer.TabIndex = 20;
+            this.chkPrintServer.Text = "Wireless 802.11ac PrintServer, USA and Canada (3)";
+            this.chkPrintServer.UseVisualStyleBackColor = false;
+            // 
+            // chkApplicatorPCB
+            // 
+            this.chkApplicatorPCB.AutoSize = true;
+            this.chkApplicatorPCB.BackColor = System.Drawing.Color.White;
+            this.chkApplicatorPCB.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkApplicatorPCB.Location = new System.Drawing.Point(418, 139);
+            this.chkApplicatorPCB.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkApplicatorPCB.Name = "chkApplicatorPCB";
+            this.chkApplicatorPCB.Size = new System.Drawing.Size(188, 20);
+            this.chkApplicatorPCB.TabIndex = 21;
+            this.chkApplicatorPCB.Text = "Applicator Interface PCBA (5)";
+            this.chkApplicatorPCB.UseVisualStyleBackColor = false;
+            // 
+            // chkMainLogicBoard
+            // 
+            this.chkMainLogicBoard.AutoSize = true;
+            this.chkMainLogicBoard.BackColor = System.Drawing.Color.White;
+            this.chkMainLogicBoard.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkMainLogicBoard.Location = new System.Drawing.Point(418, 76);
+            this.chkMainLogicBoard.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkMainLogicBoard.Name = "chkMainLogicBoard";
+            this.chkMainLogicBoard.Size = new System.Drawing.Size(144, 20);
+            this.chkMainLogicBoard.TabIndex = 19;
+            this.chkMainLogicBoard.Text = "Main Logic Board (2)";
+            this.chkMainLogicBoard.UseVisualStyleBackColor = false;
+            // 
+            // chkPowerSupply
+            // 
+            this.chkPowerSupply.AutoSize = true;
+            this.chkPowerSupply.BackColor = System.Drawing.Color.White;
+            this.chkPowerSupply.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkPowerSupply.Location = new System.Drawing.Point(418, 55);
+            this.chkPowerSupply.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkPowerSupply.Name = "chkPowerSupply";
+            this.chkPowerSupply.Size = new System.Drawing.Size(121, 20);
+            this.chkPowerSupply.TabIndex = 18;
+            this.chkPowerSupply.Text = "Power Supply (1)";
+            this.chkPowerSupply.UseVisualStyleBackColor = false;
+            // 
+            // chkRibbonPCB
+            // 
+            this.chkRibbonPCB.AutoSize = true;
+            this.chkRibbonPCB.BackColor = System.Drawing.Color.White;
+            this.chkRibbonPCB.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkRibbonPCB.Location = new System.Drawing.Point(418, 159);
+            this.chkRibbonPCB.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRibbonPCB.Name = "chkRibbonPCB";
+            this.chkRibbonPCB.Size = new System.Drawing.Size(185, 20);
+            this.chkRibbonPCB.TabIndex = 23;
+            this.chkRibbonPCB.Text = "Ribbon Motor Control PCBA";
+            this.chkRibbonPCB.UseVisualStyleBackColor = false;
+            // 
+            // pictureBoxElectronics
+            // 
+            this.pictureBoxElectronics.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pictureBoxElectronics.Location = new System.Drawing.Point(7, 55);
+            this.pictureBoxElectronics.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBoxElectronics.Name = "pictureBoxElectronics";
+            this.pictureBoxElectronics.Size = new System.Drawing.Size(399, 290);
+            this.pictureBoxElectronics.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxElectronics.TabIndex = 33;
+            this.pictureBoxElectronics.TabStop = false;
+            // 
+            // panelRollers
+            // 
+            this.panelRollers.BackColor = System.Drawing.Color.White;
+            this.panelRollers.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panelRollers.Controls.Add(this.chkAssortedHardware);
+            this.panelRollers.Controls.Add(this.chkRollers);
+            this.panelRollers.Controls.Add(this.pictureBoxMisc);
+            this.panelRollers.Controls.Add(this.panelRollerHeader);
+            this.panelRollers.Location = new System.Drawing.Point(830, 653);
+            this.panelRollers.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelRollers.Name = "panelRollers";
+            this.panelRollers.Size = new System.Drawing.Size(775, 305);
+            this.panelRollers.TabIndex = 37;
+            // 
+            // chkAssortedHardware
+            // 
+            this.chkAssortedHardware.AutoSize = true;
+            this.chkAssortedHardware.BackColor = System.Drawing.Color.White;
+            this.chkAssortedHardware.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkAssortedHardware.Location = new System.Drawing.Point(512, 176);
+            this.chkAssortedHardware.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkAssortedHardware.Name = "chkAssortedHardware";
+            this.chkAssortedHardware.Size = new System.Drawing.Size(262, 20);
+            this.chkAssortedHardware.TabIndex = 19;
+            this.chkAssortedHardware.Text = "Assorted Hardware (screws, washers, etc…)";
+            this.chkAssortedHardware.UseVisualStyleBackColor = false;
+            // 
+            // chkRollers
+            // 
+            this.chkRollers.AutoSize = true;
+            this.chkRollers.BackColor = System.Drawing.Color.White;
+            this.chkRollers.Font = new System.Drawing.Font("Microsoft JhengHei", 9F);
+            this.chkRollers.Location = new System.Drawing.Point(512, 149);
+            this.chkRollers.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRollers.Name = "chkRollers";
+            this.chkRollers.Size = new System.Drawing.Size(208, 20);
+            this.chkRollers.TabIndex = 18;
+            this.chkRollers.Text = "Platen, Pinch and Peel Rollers (1)";
+            this.chkRollers.UseVisualStyleBackColor = false;
+            // 
+            // pictureBoxMisc
+            // 
+            this.pictureBoxMisc.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pictureBoxMisc.Location = new System.Drawing.Point(7, 55);
+            this.pictureBoxMisc.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBoxMisc.Name = "pictureBoxMisc";
+            this.pictureBoxMisc.Size = new System.Drawing.Size(489, 243);
+            this.pictureBoxMisc.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxMisc.TabIndex = 33;
+            this.pictureBoxMisc.TabStop = false;
+            // 
+            // panelRollerHeader
+            // 
+            this.panelRollerHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.panelRollerHeader.Controls.Add(this.lblRollers);
+            this.panelRollerHeader.Location = new System.Drawing.Point(-1, -1);
+            this.panelRollerHeader.Name = "panelRollerHeader";
+            this.panelRollerHeader.Size = new System.Drawing.Size(775, 49);
+            this.panelRollerHeader.TabIndex = 32;
+            // 
+            // lblRollers
+            // 
+            this.lblRollers.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.lblRollers.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblRollers.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblRollers.ForeColor = System.Drawing.Color.White;
+            this.lblRollers.Location = new System.Drawing.Point(0, 0);
+            this.lblRollers.Name = "lblRollers";
+            this.lblRollers.Size = new System.Drawing.Size(775, 49);
+            this.lblRollers.TabIndex = 34;
+            this.lblRollers.Text = "Rollers and Assorted Hardware";
+            this.lblRollers.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // panelOuterCasing
+            // 
+            this.panelOuterCasing.BackColor = System.Drawing.Color.White;
+            this.panelOuterCasing.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panelOuterCasing.Controls.Add(this.panelOuterCasingHeader);
+            this.panelOuterCasing.Controls.Add(this.chkControlPanelCovers);
+            this.panelOuterCasing.Controls.Add(this.chkMediaCover);
+            this.panelOuterCasing.Controls.Add(this.pictureBoxOuterCasing);
+            this.panelOuterCasing.Controls.Add(this.chkCoverWindow);
+            this.panelOuterCasing.Controls.Add(this.chkCoverScrews);
+            this.panelOuterCasing.Controls.Add(this.chkCoverHinges);
+            this.panelOuterCasing.Controls.Add(this.chkElectronicsCover);
+            this.panelOuterCasing.Controls.Add(this.chkControlPanel);
+            this.panelOuterCasing.Location = new System.Drawing.Point(27, 653);
+            this.panelOuterCasing.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelOuterCasing.Name = "panelOuterCasing";
+            this.panelOuterCasing.Size = new System.Drawing.Size(775, 305);
+            this.panelOuterCasing.TabIndex = 34;
+            // 
+            // panelOuterCasingHeader
+            // 
+            this.panelOuterCasingHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.panelOuterCasingHeader.Controls.Add(this.lblOuterCasing);
+            this.panelOuterCasingHeader.Location = new System.Drawing.Point(0, 0);
+            this.panelOuterCasingHeader.Name = "panelOuterCasingHeader";
+            this.panelOuterCasingHeader.Size = new System.Drawing.Size(775, 49);
+            this.panelOuterCasingHeader.TabIndex = 31;
+            // 
+            // lblOuterCasing
+            // 
+            this.lblOuterCasing.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(59)))), ((int)(((byte)(149)))));
+            this.lblOuterCasing.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblOuterCasing.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblOuterCasing.ForeColor = System.Drawing.Color.White;
+            this.lblOuterCasing.Location = new System.Drawing.Point(0, 0);
+            this.lblOuterCasing.Name = "lblOuterCasing";
+            this.lblOuterCasing.Size = new System.Drawing.Size(775, 49);
+            this.lblOuterCasing.TabIndex = 31;
+            this.lblOuterCasing.Text = "Outer Casing";
+            this.lblOuterCasing.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // panelPhotos
+            // 
+            this.panelPhotos.BackColor = System.Drawing.Color.White;
+            this.panelPhotos.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panelPhotos.Controls.Add(this.pictureBoxPhotoPreview);
+            this.panelPhotos.Controls.Add(this.lstAttachedPhotos);
+            this.panelPhotos.Controls.Add(this.btnClearPhotos);
+            this.panelPhotos.Controls.Add(this.btnRemovePhoto);
+            this.panelPhotos.Controls.Add(this.btnAttachPhotos);
+            this.panelPhotos.Controls.Add(this.panelPhotosHeader);
+            this.panelPhotos.Location = new System.Drawing.Point(27, 319);
+            this.panelPhotos.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelPhotos.Name = "panelPhotos";
+            this.panelPhotos.Size = new System.Drawing.Size(1580, 320);
+            this.panelPhotos.TabIndex = 41;
+            // 
+            // panelPhotosHeader
+            // 
+            this.panelPhotosHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.panelPhotosHeader.Controls.Add(this.lblAttachedPhotos);
+            this.panelPhotosHeader.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panelPhotosHeader.Location = new System.Drawing.Point(0, 0);
+            this.panelPhotosHeader.Name = "panelPhotosHeader";
+            this.panelPhotosHeader.Size = new System.Drawing.Size(1578, 49);
+            this.panelPhotosHeader.TabIndex = 0;
+            // 
+            // lblAttachedPhotos
+            // 
+            this.lblAttachedPhotos.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblAttachedPhotos.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblAttachedPhotos.ForeColor = System.Drawing.Color.White;
+            this.lblAttachedPhotos.Location = new System.Drawing.Point(0, 0);
+            this.lblAttachedPhotos.Name = "lblAttachedPhotos";
+            this.lblAttachedPhotos.Size = new System.Drawing.Size(1578, 49);
+            this.lblAttachedPhotos.TabIndex = 0;
+            this.lblAttachedPhotos.Text = "Evaluation Photos";
+            this.lblAttachedPhotos.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // btnAttachPhotos
+            // 
+            this.btnAttachPhotos.BackColor = System.Drawing.Color.White;
+            this.btnAttachPhotos.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnAttachPhotos.Font = new System.Drawing.Font("Microsoft JhengHei", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAttachPhotos.ForeColor = System.Drawing.Color.Black;
+            this.btnAttachPhotos.Location = new System.Drawing.Point(20, 68);
+            this.btnAttachPhotos.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnAttachPhotos.Name = "btnAttachPhotos";
+            this.btnAttachPhotos.Size = new System.Drawing.Size(175, 38);
+            this.btnAttachPhotos.TabIndex = 1;
+            this.btnAttachPhotos.Text = "Attach Photos...";
+            this.btnAttachPhotos.UseVisualStyleBackColor = false;
+            this.btnAttachPhotos.Click += new System.EventHandler(this.btnAttachPhotos_Click);
+            // 
+            // btnRemovePhoto
+            // 
+            this.btnRemovePhoto.BackColor = System.Drawing.Color.White;
+            this.btnRemovePhoto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRemovePhoto.Font = new System.Drawing.Font("Microsoft JhengHei", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRemovePhoto.ForeColor = System.Drawing.Color.Black;
+            this.btnRemovePhoto.Location = new System.Drawing.Point(205, 68);
+            this.btnRemovePhoto.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnRemovePhoto.Name = "btnRemovePhoto";
+            this.btnRemovePhoto.Size = new System.Drawing.Size(165, 38);
+            this.btnRemovePhoto.TabIndex = 2;
+            this.btnRemovePhoto.Text = "Remove Selected";
+            this.btnRemovePhoto.UseVisualStyleBackColor = false;
+            this.btnRemovePhoto.Click += new System.EventHandler(this.btnRemovePhoto_Click);
+            // 
+            // btnClearPhotos
+            // 
+            this.btnClearPhotos.BackColor = System.Drawing.Color.White;
+            this.btnClearPhotos.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnClearPhotos.Font = new System.Drawing.Font("Microsoft JhengHei", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnClearPhotos.ForeColor = System.Drawing.Color.Black;
+            this.btnClearPhotos.Location = new System.Drawing.Point(380, 68);
+            this.btnClearPhotos.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnClearPhotos.Name = "btnClearPhotos";
+            this.btnClearPhotos.Size = new System.Drawing.Size(130, 38);
+            this.btnClearPhotos.TabIndex = 3;
+            this.btnClearPhotos.Text = "Clear All";
+            this.btnClearPhotos.UseVisualStyleBackColor = false;
+            this.btnClearPhotos.Click += new System.EventHandler(this.btnClearPhotos_Click);
+            // 
+            // lstAttachedPhotos
+            // 
+            this.lstAttachedPhotos.Font = new System.Drawing.Font("Microsoft JhengHei", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lstAttachedPhotos.FormattingEnabled = true;
+            this.lstAttachedPhotos.ItemHeight = 17;
+            this.lstAttachedPhotos.Location = new System.Drawing.Point(20, 118);
+            this.lstAttachedPhotos.Name = "lstAttachedPhotos";
+            this.lstAttachedPhotos.Size = new System.Drawing.Size(730, 174);
+            this.lstAttachedPhotos.TabIndex = 4;
+            this.lstAttachedPhotos.SelectedIndexChanged += new System.EventHandler(this.lstAttachedPhotos_SelectedIndexChanged);
+            // 
+            // pictureBoxPhotoPreview
+            // 
+            this.pictureBoxPhotoPreview.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pictureBoxPhotoPreview.Location = new System.Drawing.Point(775, 68);
+            this.pictureBoxPhotoPreview.Name = "pictureBoxPhotoPreview";
+            this.pictureBoxPhotoPreview.Size = new System.Drawing.Size(780, 224);
+            this.pictureBoxPhotoPreview.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxPhotoPreview.TabIndex = 5;
+            this.pictureBoxPhotoPreview.TabStop = false;
             // 
             // ZE500
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
-            AutoScaleMode = AutoScaleMode.Font;
-            AutoScroll = true;
-            AutoSizeMode = AutoSizeMode.GrowAndShrink;
-            BackColor = SystemColors.ButtonFace;
-            ClientSize = new Size(1924, 1066);
-            Controls.Add(panelBackground);
-            Margin = new Padding(3, 2, 3, 2);
-            Name = "ZE500";
-            Text = "ZE500 Evaluation Form";
-            panelInformation.ResumeLayout(false);
-            panelInformation.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxOuterCasing).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxPrintMechanism).EndInit();
-            panelBackground.ResumeLayout(false);
-            panelRollers.ResumeLayout(false);
-            panelRollers.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxMisc).EndInit();
-            panelMediaPathComponents.ResumeLayout(false);
-            panelMediaPathComponents.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxMediaPathComponents).EndInit();
-            panelRibbon.ResumeLayout(false);
-            panelRibbon.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxRibbonDriveSystem).EndInit();
-            panelMediaDriveSystem.ResumeLayout(false);
-            panelMediaDriveSystem.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxMediaDriveSystem).EndInit();
-            panelSensors.ResumeLayout(false);
-            panelSensors.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxSensors).EndInit();
-            panelElectronics.ResumeLayout(false);
-            panelElectronics.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBoxElectronics).EndInit();
-            panelOuterCasing.ResumeLayout(false);
-            panelOuterCasing.PerformLayout();
-            panelPrintMechanism.ResumeLayout(false);
-            panelPrintMechanism.PerformLayout();
-            panelResults.ResumeLayout(false);
-            panelResults.PerformLayout();
-            ResumeLayout(false);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScroll = true;
+            this.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.BackColor = System.Drawing.SystemColors.ButtonFace;
+            this.Controls.Add(this.panelBackground);
+            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.Name = "ZE500";
+            this.Size = new System.Drawing.Size(1530, 805);
+            this.panelInformation.ResumeLayout(false);
+            this.panelInformation.PerformLayout();
+            this.infoGrid.ResumeLayout(false);
+            this.infoGrid.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxOuterCasing)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxPrintMechanism)).EndInit();
+            this.panelBackground.ResumeLayout(false);
+            this.panelRibbonDriveSystemHeader.ResumeLayout(false);
+            this.panelMediaPathComponents.ResumeLayout(false);
+            this.panelMediaPathComponents.PerformLayout();
+            this.panelMediaPathComponentsHeader.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxMediaPathComponents)).EndInit();
+            this.panelRibbon.ResumeLayout(false);
+            this.panelRibbon.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxRibbonDriveSystem)).EndInit();
+            this.panelMediaDriveSystem.ResumeLayout(false);
+            this.panelMediaDriveSystem.PerformLayout();
+            this.panelMediaDriveSystemHeader.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxMediaDriveSystem)).EndInit();
+            this.panelSensors.ResumeLayout(false);
+            this.panelSensors.PerformLayout();
+            this.panelSensorsHeader.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxSensors)).EndInit();
+            this.panelPrintMechanism.ResumeLayout(false);
+            this.panelPrintMechanism.PerformLayout();
+            this.panelPrintMechanismHeader.ResumeLayout(false);
+            this.panelResults.ResumeLayout(false);
+            this.panelResults.PerformLayout();
+            this.panelElectronics.ResumeLayout(false);
+            this.panelElectronics.PerformLayout();
+            this.panelElectronicsHeader.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxElectronics)).EndInit();
+            this.panelRollers.ResumeLayout(false);
+            this.panelRollers.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxMisc)).EndInit();
+            this.panelRollerHeader.ResumeLayout(false);
+            this.panelOuterCasing.ResumeLayout(false);
+            this.panelOuterCasing.PerformLayout();
+            this.panelOuterCasingHeader.ResumeLayout(false);
+            this.panelPhotos.ResumeLayout(false);
+            this.panelPhotosHeader.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxPhotoPreview)).EndInit();
+            this.ResumeLayout(false);
+
         }
 
         #endregion
-        private TextBox txtPartNumber;
         private Panel panelInformation;
+        private TableLayoutPanel infoGrid;
         private Label lblWorkDone;
         private TextBox txtWorkDone;
         private ComboBox cmbHand;
@@ -1867,7 +2275,6 @@
         private CheckBox chkMediaDoorOpen;
         private CheckBox chkMediaSensor;
         private CheckBox chkRibbonSensor;
-        private Label lblSensors;
         protected internal PictureBox pictureBoxSensors;
         private Panel panelMediaDriveSystem;
         private CheckBox chkRollerCouplers;
@@ -1875,23 +2282,11 @@
         private CheckBox chkMediaBelts;
         private CheckBox chkMediaDrive;
         private CheckBox chkPulleys;
-        private Label lblMediaDriveSystem;
         protected internal PictureBox pictureBoxMediaDriveSystem;
         private CheckBox chkMediaHardware;
         private CheckBox chkIdler;
         private Panel panelRibbon;
-        private CheckBox checkBox4;
-        private CheckBox checkBox5;
-        private CheckBox checkBox6;
-        private CheckBox checkBox7;
-        private CheckBox checkBox8;
-        private CheckBox checkBox9;
-        private CheckBox checkBox10;
-        private CheckBox checkBox11;
-        private CheckBox checkBox12;
-        private CheckBox checkBox13;
         private CheckBox chkRibbonShield;
-        private Label lblRibbonDriveSystem;
         protected internal PictureBox pictureBoxRibbonDriveSystem;
         private CheckBox chkRibbonDriveSystem;
         private CheckBox chkRibbonRollers;
@@ -1910,12 +2305,10 @@
         private CheckBox chkUpperPinchRoller;
         private CheckBox chkMediaGuidePosts;
         private CheckBox chkPlatenSupport;
-        private Label lblMediaPath;
         protected internal PictureBox pictureBoxMediaPathComponents;
         private Panel panelRollers;
         private CheckBox chkAssortedHardware;
         private CheckBox chkRollers;
-        private CheckBox checkBox15;
         private Label lblRollers;
         protected internal PictureBox pictureBoxMisc;
         private Panel panelResults;
@@ -1925,11 +2318,40 @@
         private Label lblPartNumber;
         private Button btnClearCheckboxes;
         private Button btnCreate;
-        private Button btnBack;
-        private Label lblOuterCasing;
-        private TextBox txtRMA;
         private Label lblRMA;
-        private Label label1;
+        private TextBox txtRMA;
+        private Label lblTech;
         private TextBox txtTech;
+        private Panel panelOuterCasingHeader;
+        private Label lblOuterCasing;
+        private Panel panelRollerHeader;
+        private Panel panelElectronicsHeader;
+        private Panel panelPrintMechanismHeader;
+        private Label label2;
+        private Label label1;
+        private Panel panelSensorsHeader;
+        private Label lblSensors;
+        private Label label4;
+        private Label label5;
+        private Panel panelRibbonDriveSystemHeader;
+        private Label label3;
+        private Label label8;
+        private Label label9;
+        private Panel panelMediaPathComponentsHeader;
+        private Label lblMediaPathComponents;
+        private Label label11;
+        private Label label12;
+        private Panel panelMediaDriveSystemHeader;
+        private Label lblMediaDriveSystem;
+        private Label label6;
+        private Label label7;
+        private Panel panelPhotos;
+        private Panel panelPhotosHeader;
+        private Label lblAttachedPhotos;
+        private Button btnAttachPhotos;
+        private Button btnRemovePhoto;
+        private Button btnClearPhotos;
+        private ListBox lstAttachedPhotos;
+        private PictureBox pictureBoxPhotoPreview;
     }
 }

@@ -3,8 +3,14 @@ using iText.Forms.Fields;
 using iText.Kernel.Pdf;
 using System;
 using System.Collections.Generic;
+using System.Drawing;
+using System.Drawing.Drawing2D;
+using System.Drawing.Imaging;
 using System.IO;
 using System.Linq;
+using System.Runtime.InteropServices;
+using System.Threading;
+using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Xml.Linq;
 
@@ -12,12 +18,28 @@ namespace ZE_Printer_Evaluation
 {
     public partial class ZE511_ZE521 : UserControl
     {
-        private void GenerateEvaluationPDF(string templatePath, string outputPath)
+        private sealed class EvaluationReportData
+        {
+            public string JobNumber { get; set; } = string.Empty;
+            public string DateText { get; set; } = string.Empty;
+            public DateTime DateValue { get; set; }
+            public string SerialNumber { get; set; } = string.Empty;
+            public string Distributor { get; set; } = string.Empty;
+            public string Rma { get; set; } = string.Empty;
+            public string Tech { get; set; } = string.Empty;
+            public string StatedIssue { get; set; } = string.Empty;
+            public string WorkDone { get; set; } = string.Empty;
+            public string ModelSku { get; set; } = string.Empty;
+            public List<string> PartNumbers { get; set; } = new List<string>();
+            public List<string> Descriptions { get; set; } = new List<string>();
+            public List<string> PhotoPaths { get; set; } = new List<string>();
+        }
+
+        private static (bool Success, string? ErrorMessage) GenerateEvaluationPDF(string templatePath, string outputPath, EvaluationReportData data)
         {
             if (!File.Exists(templatePath))
             {
-                MessageBox.Show("Template file not found.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                return;
+                return (false, "Template file not found.");
             }
 
             try
@@ -30,63 +52,61 @@ namespace ZE_Printer_Evaluation
                     var fields = form.GetAllFormFields();
 
                     // Extract and format list box data for the PDF
-                    if (fields.ContainsKey("txtJobNumber")) fields["txtJobNumber"].SetValue(txtJobNumber.Text);
+                    if (fields.ContainsKey("txtJobNumber")) fields["txtJobNumber"].SetValue(data.JobNumber);
 
-                    if (fields.ContainsKey("txtDate")) fields["txtDate"].SetValue(dateTimePicker1.Text);
+                    if (fields.ContainsKey("txtDate")) fields["txtDate"].SetValue(data.DateText);
 
-                    if (fields.ContainsKey("txtSerialNumber")) fields["txtSerialNumber"].SetValue(txtSerialNumber.Text);
+                    if (fields.ContainsKey("txtSerialNumber")) fields["txtSerialNumber"].SetValue(data.SerialNumber);
 
-                    if (fields.ContainsKey("txtDistributor")) fields["txtDistributor"].SetValue(cmbDistributor.Text);
+                    if (fields.ContainsKey("txtDistributor")) fields["txtDistributor"].SetValue(data.Distributor);
 
-                    if (fields.ContainsKey("txtRMA")) fields["txtRMA"].SetValue(txtRMA.Text);
+                    if (fields.ContainsKey("txtRMA")) fields["txtRMA"].SetValue(data.Rma);
 
-                    if (fields.ContainsKey("txtTech")) fields["txtTech"].SetValue(txtTech.Text);
+                    if (fields.ContainsKey("txtTech")) fields["txtTech"].SetValue(data.Tech);
 
-                    if (fields.ContainsKey("txtSuspectedIssue")) fields["txtSuspectedIssue"].SetValue(txtStatedIssue.Text);
+                    if (fields.ContainsKey("txtSuspectedIssue")) fields["txtSuspectedIssue"].SetValue(data.StatedIssue);
 
-                    if (fields.ContainsKey("txtWorkDone")) fields["txtWorkDone"].SetValue(txtWorkDone.Text);
+                    if (fields.ContainsKey("txtWorkDone")) fields["txtWorkDone"].SetValue(data.WorkDone);
 
-                    if (fields.ContainsKey("txtModel")) fields["txtModel"].SetValue(GenerateZebraSKU(cmbModel.Text, cmbHand.Text, cmbDPI.Text));
+                    if (fields.ContainsKey("txtModel")) fields["txtModel"].SetValue(data.ModelSku);
 
                     if (fields.ContainsKey("txtPartNumber"))
                     {
-                        string partListString = "";
-                        for (int i = 0; i < lstResults.Items.Count; i++)
-                        {
-                            partListString += $"{lstResults.Items[i]}\n\n";
-                        }
-                        
+                        string partListString = string.Join("\n\n", data.PartNumbers);
                         fields["txtPartNumber"].SetValue(partListString.TrimEnd());
                     }
 
                     if (fields.ContainsKey("txtDescription"))
                     {
-                        string descListString = "";
-                        for (int i = 0; i < lstDescription.Items.Count; i++)
-                        {
-                            descListString += $"{lstDescription.Items[i]}\n\n";
-                        }
-                        
+                        string descListString = string.Join("\n\n", data.Descriptions);
                         fields["txtDescription"].SetValue(descListString.TrimEnd());
                     }
 
-                    // Lock the PDF so it cannot be edited further
                     form.FlattenFields();
                 }
 
-                MessageBox.Show("PDF generated successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return (true, null);
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Failed to generate PDF: {ex.Message}", "System Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return (false, $"Failed to generate PDF: {ex.Message}");
             }
         }
 
+        private const string QueEvaluationsRoot = @"F:\Engineering\Photos-Custom";
+        private const string RmaEvaluationsRoot = @"F:\EMPLOYEE FOLDERS\Tech Support\RMA\1 RMA Pictures";
+        private const int MaxPhotoDimension = 1920;
+        private const long JpegCompressionQuality = 80L;
+
+        private readonly List<string> attachedPhotoPaths = new List<string>();
         private List<PrinterPart> partsDatabase;
+        private bool isSavingReport;
 
         public ZE511_ZE521()
         {
             InitializeComponent();
+            dateTimePicker1.Value = DateTime.Today;
+            MouseWheelRedirector.Attach(this, lstResults, lstDescription, txtStatedIssue, txtWorkDone, lstAttachedPhotos);
 
             //this.FormBorderStyle = FormBorderStyle.Sizable;
             //this.MaximizeBox = true;
@@ -960,6 +980,10 @@ namespace ZE_Printer_Evaluation
                 {
                     radioButton.Checked = false;
                 }
+                else if (ctrl is DateTimePicker dateTimePicker)
+                {
+                    dateTimePicker.Value = DateTime.Today;
+                }
             }
 
             lstResults.Items.Clear();
@@ -1009,6 +1033,7 @@ namespace ZE_Printer_Evaluation
             if (ConfirmAction("Are you sure you want to clear the entire form? All entered data will be lost.", "Confirm Clear Form"))
             {
                 ClearAllControls(this);
+                ClearAttachedPhotos();
             }
         }
 
@@ -1123,12 +1148,6 @@ namespace ZE_Printer_Evaluation
             LookupAndAddPart(chkRollerPlates, "Roller Plates", selectedModel, selectedHand, selectedDPI, missingParts);
             LookupAndAddPart(chkPeelScrew, "Screw for mounting the Peel Bracket Assembly, Qty of 5", selectedModel, selectedHand, selectedDPI, missingParts);
 
-            if (lstResults.Items.Count == 0)
-            {
-                MessageBox.Show("No parts selected.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
-                return;
-            }
-
             if (missingParts.Count > 0)
             {
                 string missingList = string.Join("\n- ", missingParts);
@@ -1144,6 +1163,12 @@ namespace ZE_Printer_Evaluation
                 return;
             }
 
+            if (lstResults.Items.Count == 0)
+            {
+                MessageBox.Show("No parts selected.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
+                return;
+            }
+
         }
 
         private void LookupAndAddPart(CheckBox chk, string partType, string model, string hand, string dpi, List<string> missingParts)
@@ -1156,15 +1181,20 @@ namespace ZE_Printer_Evaluation
                     p.DPI == dpi &&
                     p.PartType == partType);
 
+                if (part == null)
+                {
+                    lstResults.Items.Add(partType + ": Not found");
+                    return;
+                }
+
                 if (cmbDistributor.Text == "QUE")
                 {
                     lstResults.Items.Add(part.PartNumber);
                     lstDescription.Items.Add(part.PartType);
                 }
-
-                else if (cmbDistributor.Text != "QUE")
+                else
                 {
-                    if (part.CtmPartNumber == "NO CTM PART NUMBER")
+                    if (string.Equals(part.CtmPartNumber?.Trim(), "NO CTM PART NUMBER", StringComparison.OrdinalIgnoreCase))
                     {
                         missingParts.Add($"{part.PartType} (OEM: {part.PartNumber})");
                     }
@@ -1173,11 +1203,6 @@ namespace ZE_Printer_Evaluation
                         lstResults.Items.Add(part.CtmPartNumber);
                         lstDescription.Items.Add(part.PartType);
                     }
-
-                }
-                else
-                {
-                    lstResults.Items.Add(partType + ": Not found");
                 }
             }
         }
@@ -1223,11 +1248,16 @@ namespace ZE_Printer_Evaluation
             }
         }
 
-        private void btnCreate_Click(object sender, EventArgs e)
+        private async void btnCreate_Click(object sender, EventArgs e)
         {
+            if (isSavingReport)
+            {
+                return;
+            }
+
             if (lstResults.Items.Count == 0)
             {
-                MessageBox.Show("The parts list is empty. 'Get Parts' before generating a PDF.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
+                MessageBox.Show("The parts list is empty. 'Get Parts' before completing the report.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
                 return;
             }
 
@@ -1261,6 +1291,12 @@ namespace ZE_Printer_Evaluation
                 return;
             }
 
+            if (string.IsNullOrWhiteSpace(cmbDistributor.Text))
+            {
+                MessageBox.Show("Select a Distributor.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
+                return;
+            }
+
             if (cmbDistributor.Text != "QUE")
             {
                 if (string.IsNullOrWhiteSpace(txtRMA.Text))
@@ -1270,21 +1306,529 @@ namespace ZE_Printer_Evaluation
                 }
             }
 
+            if (attachedPhotoPaths.Count == 0)
+            {
+                MessageBox.Show("Attach at least 1 evaluation photo before generating a PDF.", "Required Field", MessageBoxButtons.OK, MessageBoxIcon.None);
+                return;
+            }
+
             //string templateFile = @"C:\myStuff\apps\ZE Printer Evaluation\photos\printerTemplate.pdf";
             string templateFile = @"F:\EMPLOYEE FOLDERS\Tech Support\1 - Employee Folders\Dalton M\printerTemplate.pdf";
 
-            using (SaveFileDialog saveFileDialog = new SaveFileDialog())
+            var reportData = new EvaluationReportData
             {
-                saveFileDialog.Filter = "PDF Documents (*.pdf)|*.pdf";
-                saveFileDialog.Title = "Save Evaluation PDF";
+                JobNumber = txtJobNumber.Text,
+                DateText = dateTimePicker1.Text,
+                DateValue = dateTimePicker1.Value,
+                SerialNumber = txtSerialNumber.Text,
+                Distributor = cmbDistributor.Text,
+                Rma = txtRMA.Text,
+                Tech = txtTech.Text,
+                StatedIssue = txtStatedIssue.Text,
+                WorkDone = txtWorkDone.Text,
+                ModelSku = GenerateZebraSKU(cmbModel.Text, cmbHand.Text, cmbDPI.Text),
+                PartNumbers = lstResults.Items.Cast<object?>().Select(item => item?.ToString() ?? string.Empty).ToList(),
+                Descriptions = lstDescription.Items.Cast<object?>().Select(item => item?.ToString() ?? string.Empty).ToList(),
+                PhotoPaths = new List<string>(attachedPhotoPaths)
+            };
 
-                saveFileDialog.FileName = $"Evaluation Report - {txtJobNumber.Text} - {DateTime.Now:MM-dd-yyyy}.pdf";
+            string baseFolder = GetEvaluationFolderPath();
+            string targetFolder = baseFolder;
 
-                if (saveFileDialog.ShowDialog() == DialogResult.OK)
+            isSavingReport = true;
+            btnCreate.Text = "Checking folder...";
+            UseWaitCursor = true;
+
+            try
+            {
+                var preCheck = await Task.Run(() =>
                 {
-                    string outputFile = saveFileDialog.FileName;
-                    GenerateEvaluationPDF(templateFile, outputFile);
+                    bool templateExists = File.Exists(templateFile);
+                    if (!templateExists)
+                    {
+                        return (TemplateExists: false, FolderExists: false, ProposedSubFolder: string.Empty, Summary: string.Empty);
+                    }
+
+                    bool folderExists = Directory.Exists(baseFolder);
+                    if (!folderExists)
+                    {
+                        return (TemplateExists: true, FolderExists: false, ProposedSubFolder: string.Empty, Summary: string.Empty);
+                    }
+
+                    string safeSerial = SanitizeFolderSegment(reportData.SerialNumber);
+                    string proposedSubFolder = GetUniqueDirectoryPath(
+                        baseFolder,
+                        $"Evaluation - {safeSerial} - {reportData.DateValue:MM-dd-yyyy}");
+                    string summary = GetExistingFolderSummary(baseFolder);
+
+                    return (TemplateExists: true, FolderExists: true, ProposedSubFolder: proposedSubFolder, Summary: summary);
+                });
+
+                if (!preCheck.TemplateExists)
+                {
+                    UseWaitCursor = false;
+                    MessageBox.Show("Template file not found.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    return;
                 }
+
+                if (preCheck.FolderExists)
+                {
+                    UseWaitCursor = false;
+
+                    bool isQue = string.Equals(reportData.Distributor.Trim(), "QUE", StringComparison.OrdinalIgnoreCase);
+                    string idLabel = isQue ? "Job Number" : "RMA Number";
+                    string idValue = isQue ? reportData.JobNumber.Trim() : reportData.Rma.Trim();
+
+                    string prompt =
+                        $"A folder for {idLabel} \"{idValue}\" already exists on the network drive:\n\n" +
+                        $"{baseFolder}\n\n" +
+                        $"Existing contents: {preCheck.Summary}\n\n" +
+                        $"If you mistyped the {idLabel}, click No to go back and correct it.\n\n" +
+                        $"Click Yes to save this as an additional evaluation in a new subfolder " +
+                        $"(existing files will NOT be overwritten):\n{Path.GetFileName(preCheck.ProposedSubFolder)}";
+
+                    DialogResult result = MessageBox.Show(
+                        prompt,
+                        "Existing Folder Found",
+                        MessageBoxButtons.YesNo,
+                        MessageBoxIcon.Warning,
+                        MessageBoxDefaultButton.Button2);
+
+                    if (result != DialogResult.Yes)
+                    {
+                        TextBox targetField = isQue ? txtJobNumber : txtRMA;
+                        targetField.Focus();
+                        targetField.SelectAll();
+                        return;
+                    }
+
+                    targetFolder = preCheck.ProposedSubFolder;
+                    UseWaitCursor = true;
+                }
+
+                IProgress<string> progress = new Progress<string>(status =>
+                {
+                    if (!IsDisposed)
+                    {
+                        btnCreate.Text = status;
+                    }
+                });
+
+                var saveResult = await Task.Run(() =>
+                {
+                    Directory.CreateDirectory(targetFolder);
+
+                    progress.Report("Generating PDF...");
+                    string safeJobNumber = SanitizeFolderSegment(reportData.JobNumber);
+                    string pdfFileName = $"Evaluation Report - {safeJobNumber} - {DateTime.Now:MM-dd-yyyy}.pdf";
+                    string outputFile = GetUniqueDestinationPath(targetFolder, pdfFileName);
+
+                    var pdfResult = GenerateEvaluationPDF(templateFile, outputFile, reportData);
+                    if (!pdfResult.Success)
+                    {
+                        return (Success: false, ErrorMessage: pdfResult.ErrorMessage, PdfPath: string.Empty);
+                    }
+
+                    SaveEvaluationPhotosToNetwork(targetFolder, reportData.PhotoPaths, progress);
+                    return (Success: true, ErrorMessage: (string?)null, PdfPath: outputFile);
+                });
+
+                UseWaitCursor = false;
+
+                if (!saveResult.Success)
+                {
+                    MessageBox.Show(
+                        saveResult.ErrorMessage ?? "Failed to generate PDF.",
+                        "System Error",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error);
+                    return;
+                }
+
+                EvaluationEmailHelper.PromptAndOpenEvaluationEmailDraft(
+                    reportData.JobNumber,
+                    targetFolder,
+                    saveResult.PdfPath,
+                    reportData.Tech);
+            }
+            catch (Exception ex)
+            {
+                UseWaitCursor = false;
+                MessageBox.Show($"Failed to save evaluation report or photos: {ex.Message}", "Save Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            finally
+            {
+                isSavingReport = false;
+                if (!IsDisposed)
+                {
+                    UseWaitCursor = false;
+                    btnCreate.Text = "Complete report";
+                }
+            }
+        }
+
+        private static readonly Guid DownloadsFolderGuid = new Guid("374DE290-123F-4565-9164-39C4925E467B");
+
+        [DllImport("shell32.dll")]
+        private static extern int SHGetKnownFolderPath(ref Guid rfid, uint dwFlags, IntPtr hToken, out IntPtr ppszPath);
+
+        private static string GetDownloadsFolderPath()
+        {
+            IntPtr pathPtr = IntPtr.Zero;
+            try
+            {
+                Guid folderId = DownloadsFolderGuid;
+                int hr = SHGetKnownFolderPath(ref folderId, 0, IntPtr.Zero, out pathPtr);
+                if (hr == 0 && pathPtr != IntPtr.Zero)
+                {
+                    string? knownPath = Marshal.PtrToStringUni(pathPtr);
+                    if (!string.IsNullOrWhiteSpace(knownPath) && Directory.Exists(knownPath))
+                    {
+                        return knownPath;
+                    }
+                }
+            }
+            catch
+            {
+            }
+            finally
+            {
+                if (pathPtr != IntPtr.Zero)
+                {
+                    Marshal.FreeCoTaskMem(pathPtr);
+                }
+            }
+
+            string profileDownloads = Path.Combine(
+                Environment.GetFolderPath(Environment.SpecialFolder.UserProfile),
+                "Downloads");
+            if (Directory.Exists(profileDownloads))
+            {
+                return profileDownloads;
+            }
+
+            return Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
+        }
+
+        private void btnAttachPhotos_Click(object? sender, EventArgs e)
+        {
+            using (OpenFileDialog openFileDialog = new OpenFileDialog())
+            {
+                openFileDialog.InitialDirectory = GetDownloadsFolderPath();
+                openFileDialog.Filter = "Image Files (*.png;*.jpg;*.jpeg;*.bmp)|*.png;*.jpg;*.jpeg;*.bmp";
+                openFileDialog.Multiselect = true;
+                openFileDialog.Title = "Select Evaluation Photos";
+
+                if (openFileDialog.ShowDialog() != DialogResult.OK)
+                {
+                    return;
+                }
+
+                foreach (string filePath in openFileDialog.FileNames)
+                {
+                    if (!attachedPhotoPaths.Contains(filePath, StringComparer.OrdinalIgnoreCase))
+                    {
+                        attachedPhotoPaths.Add(filePath);
+                        lstAttachedPhotos.Items.Add(Path.GetFileName(filePath));
+                    }
+                }
+
+                if (lstAttachedPhotos.Items.Count > 0 && lstAttachedPhotos.SelectedIndex < 0)
+                {
+                    lstAttachedPhotos.SelectedIndex = 0;
+                }
+            }
+        }
+
+        private void lstAttachedPhotos_SelectedIndexChanged(object? sender, EventArgs e)
+        {
+            UpdatePhotoPreview();
+        }
+
+        private void btnRemovePhoto_Click(object? sender, EventArgs e)
+        {
+            int index = lstAttachedPhotos.SelectedIndex;
+            if (index < 0 || index >= attachedPhotoPaths.Count)
+            {
+                return;
+            }
+
+            attachedPhotoPaths.RemoveAt(index);
+            lstAttachedPhotos.Items.RemoveAt(index);
+
+            if (lstAttachedPhotos.Items.Count > 0)
+            {
+                lstAttachedPhotos.SelectedIndex = Math.Min(index, lstAttachedPhotos.Items.Count - 1);
+            }
+            else
+            {
+                UpdatePhotoPreview();
+            }
+        }
+
+        private void btnClearPhotos_Click(object? sender, EventArgs e)
+        {
+            ClearAttachedPhotos();
+        }
+
+        private void ClearAttachedPhotos()
+        {
+            attachedPhotoPaths.Clear();
+            lstAttachedPhotos.Items.Clear();
+            UpdatePhotoPreview();
+        }
+
+        private void UpdatePhotoPreview()
+        {
+            pictureBoxPhotoPreview.Image?.Dispose();
+            pictureBoxPhotoPreview.Image = null;
+
+            int index = lstAttachedPhotos.SelectedIndex;
+            if (index < 0 || index >= attachedPhotoPaths.Count)
+            {
+                return;
+            }
+
+            string photoPath = attachedPhotoPaths[index];
+            if (!File.Exists(photoPath))
+            {
+                return;
+            }
+
+            byte[] bytes = File.ReadAllBytes(photoPath);
+            using (MemoryStream ms = new MemoryStream(bytes))
+            using (Image temp = Image.FromStream(ms))
+            {
+                pictureBoxPhotoPreview.Image = new Bitmap(temp);
+            }
+        }
+
+        private string GetEvaluationFolderPath()
+        {
+            string year = dateTimePicker1.Value.Year.ToString();
+            string distributor = cmbDistributor.Text.Trim();
+
+            if (string.Equals(distributor, "QUE", StringComparison.OrdinalIgnoreCase))
+            {
+                string safeJobNumber = SanitizeFolderSegment(txtJobNumber.Text);
+                return Path.Combine(QueEvaluationsRoot, year, "Quest", safeJobNumber);
+            }
+
+            string safeRma = SanitizeFolderSegment(txtRMA.Text);
+            return Path.Combine(RmaEvaluationsRoot, $"{year} RMA Photos", safeRma);
+        }
+
+        private static void SaveEvaluationPhotosToNetwork(string evaluationFolder, List<string> photoPaths, IProgress<string>? progress)
+        {
+            string photosFolder = Path.Combine(evaluationFolder, "Evaluation photos");
+            Directory.CreateDirectory(photosFolder);
+
+            var reservedPaths = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            var workItems = new List<(string SourcePath, string DestPath)>(photoPaths.Count);
+
+            foreach (string sourcePath in photoPaths)
+            {
+                if (!File.Exists(sourcePath))
+                {
+                    continue;
+                }
+
+                string targetFileName = Path.GetFileNameWithoutExtension(sourcePath) + ".jpg";
+                string destPath = GetUniqueDestinationPath(photosFolder, targetFileName, reservedPaths);
+                workItems.Add((sourcePath, destPath));
+            }
+
+            if (workItems.Count == 0)
+            {
+                return;
+            }
+
+            int total = workItems.Count;
+            int completed = 0;
+            progress?.Report($"Photos 0/{total}...");
+
+            ImageCodecInfo? jpegCodec = GetJpegCodec();
+            var parallelOptions = new ParallelOptions
+            {
+                MaxDegreeOfParallelism = Math.Min(4, Environment.ProcessorCount)
+            };
+
+            Parallel.ForEach(workItems, parallelOptions, item =>
+            {
+                SaveCompressedPhoto(item.SourcePath, item.DestPath, jpegCodec);
+                int done = Interlocked.Increment(ref completed);
+                progress?.Report($"Photos {done}/{total}...");
+            });
+        }
+
+        private static void SaveCompressedPhoto(string sourcePath, string destinationPath, ImageCodecInfo? jpegCodec)
+        {
+            byte[] sourceBytes = File.ReadAllBytes(sourcePath);
+            using (MemoryStream ms = new MemoryStream(sourceBytes))
+            using (Image original = Image.FromStream(ms, useEmbeddedColorManagement: false, validateImageData: false))
+            {
+                int targetWidth = original.Width;
+                int targetHeight = original.Height;
+                int longestSide = Math.Max(original.Width, original.Height);
+
+                if (longestSide > MaxPhotoDimension)
+                {
+                    double scale = (double)MaxPhotoDimension / longestSide;
+                    targetWidth = Math.Max(1, (int)Math.Round(original.Width * scale));
+                    targetHeight = Math.Max(1, (int)Math.Round(original.Height * scale));
+                }
+
+                using (Bitmap resized = new Bitmap(targetWidth, targetHeight))
+                {
+                    using (Graphics graphics = Graphics.FromImage(resized))
+                    {
+                        graphics.CompositingQuality = CompositingQuality.HighQuality;
+                        graphics.InterpolationMode = InterpolationMode.HighQualityBicubic;
+                        graphics.SmoothingMode = SmoothingMode.HighQuality;
+                        graphics.DrawImage(original, 0, 0, targetWidth, targetHeight);
+                    }
+
+                    using (MemoryStream outputMs = new MemoryStream())
+                    {
+                        if (jpegCodec != null)
+                        {
+                            using (EncoderParameters encoderParams = new EncoderParameters(1))
+                            {
+                                encoderParams.Param[0] = new EncoderParameter(Encoder.Quality, JpegCompressionQuality);
+                                resized.Save(outputMs, jpegCodec, encoderParams);
+                            }
+                        }
+                        else
+                        {
+                            resized.Save(outputMs, ImageFormat.Jpeg);
+                        }
+
+                        File.WriteAllBytes(destinationPath, outputMs.ToArray());
+                    }
+                }
+            }
+        }
+
+        private static ImageCodecInfo? GetJpegCodec()
+        {
+            return ImageCodecInfo.GetImageEncoders()
+                .FirstOrDefault(codec => codec.FormatID == ImageFormat.Jpeg.Guid);
+        }
+
+        private static string SanitizeFolderSegment(string value)
+        {
+            string trimmed = value.Trim();
+            char[] invalidChars = Path.GetInvalidFileNameChars();
+            foreach (char invalid in invalidChars)
+            {
+                trimmed = trimmed.Replace(invalid, '_');
+            }
+
+            return trimmed;
+        }
+
+        private static string GetUniqueDirectoryPath(string parentFolder, string folderName)
+        {
+            string candidate = Path.Combine(parentFolder, folderName);
+            if (!Directory.Exists(candidate) && !File.Exists(candidate))
+            {
+                return candidate;
+            }
+
+            int counter = 1;
+            while (true)
+            {
+                string numbered = Path.Combine(parentFolder, $"{folderName} ({counter})");
+                if (!Directory.Exists(numbered) && !File.Exists(numbered))
+                {
+                    return numbered;
+                }
+
+                counter++;
+            }
+        }
+
+        private static string GetExistingFolderSummary(string folderPath)
+        {
+            try
+            {
+                var baseDir = new DirectoryInfo(folderPath);
+                int pdfCount = 0;
+                int photoCount = 0;
+                DateTime latestWrite = baseDir.LastWriteTime;
+
+                void ScanDirectory(DirectoryInfo dir)
+                {
+                    foreach (FileInfo file in dir.EnumerateFiles("*", SearchOption.TopDirectoryOnly))
+                    {
+                        string ext = file.Extension;
+                        if (string.Equals(ext, ".pdf", StringComparison.OrdinalIgnoreCase))
+                        {
+                            pdfCount++;
+                        }
+                        else if (string.Equals(ext, ".jpg", StringComparison.OrdinalIgnoreCase) ||
+                                 string.Equals(ext, ".jpeg", StringComparison.OrdinalIgnoreCase) ||
+                                 string.Equals(ext, ".png", StringComparison.OrdinalIgnoreCase) ||
+                                 string.Equals(ext, ".bmp", StringComparison.OrdinalIgnoreCase))
+                        {
+                            photoCount++;
+                        }
+
+                        if (file.LastWriteTime > latestWrite)
+                        {
+                            latestWrite = file.LastWriteTime;
+                        }
+                    }
+                }
+
+                ScanDirectory(baseDir);
+
+                var basePhotosDir = new DirectoryInfo(Path.Combine(folderPath, "Evaluation photos"));
+                if (basePhotosDir.Exists)
+                {
+                    ScanDirectory(basePhotosDir);
+                }
+
+                foreach (DirectoryInfo evalDir in baseDir.EnumerateDirectories("Evaluation - *", SearchOption.TopDirectoryOnly))
+                {
+                    ScanDirectory(evalDir);
+
+                    var evalPhotosDir = new DirectoryInfo(Path.Combine(evalDir.FullName, "Evaluation photos"));
+                    if (evalPhotosDir.Exists)
+                    {
+                        ScanDirectory(evalPhotosDir);
+                    }
+                }
+
+                return $"{pdfCount} PDF report(s), {photoCount} photo(s) (last modified: {latestWrite:MM/dd/yyyy h:mm tt})";
+            }
+            catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException)
+            {
+                return "Unable to inspect existing files";
+            }
+        }
+
+        private static string GetUniqueDestinationPath(string folder, string fileName, HashSet<string>? reservedPaths = null)
+        {
+            string candidate = Path.Combine(folder, fileName);
+            if (!File.Exists(candidate) && (reservedPaths == null || reservedPaths.Add(candidate)))
+            {
+                return candidate;
+            }
+
+            string baseName = Path.GetFileNameWithoutExtension(fileName);
+            string extension = Path.GetExtension(fileName);
+            int counter = 1;
+
+            while (true)
+            {
+                string numbered = Path.Combine(folder, $"{baseName} ({counter}){extension}");
+                if (!File.Exists(numbered) && (reservedPaths == null || reservedPaths.Add(numbered)))
+                {
+                    return numbered;
+                }
+
+                counter++;
             }
         }
 

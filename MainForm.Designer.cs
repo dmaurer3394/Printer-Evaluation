@@ -35,7 +35,6 @@ namespace ZE_Printer_Evaluation
             this.btnHome = new System.Windows.Forms.Button();
             this.lblTitle = new System.Windows.Forms.Label();
             this.panelBody = new System.Windows.Forms.Panel();
-            this.panelContainer = new System.Windows.Forms.Panel();
             this.tileLayout = new System.Windows.Forms.TableLayoutPanel();
             this.panelZE511 = new System.Windows.Forms.Panel();
             this.lblZE511 = new System.Windows.Forms.Label();
@@ -49,6 +48,7 @@ namespace ZE_Printer_Evaluation
             this.panelSnx = new System.Windows.Forms.Panel();
             this.lblSnx = new System.Windows.Forms.Label();
             this.pictureBoxSnx = new System.Windows.Forms.PictureBox();
+            this.panelContainer = new System.Windows.Forms.Panel();
             this.panelHeader.SuspendLayout();
             this.headerLayout.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -143,15 +143,6 @@ namespace ZE_Printer_Evaluation
             this.panelBody.Size = new System.Drawing.Size(1649, 864);
             this.panelBody.TabIndex = 6;
             // 
-            // panelContainer
-            // 
-            this.panelContainer.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panelContainer.Location = new System.Drawing.Point(0, 0);
-            this.panelContainer.Name = "panelContainer";
-            this.panelContainer.Size = new System.Drawing.Size(1649, 864);
-            this.panelContainer.TabIndex = 1;
-            this.panelContainer.Visible = false;
-            // 
             // tileLayout
             // 
             this.tileLayout.ColumnCount = 4;
@@ -178,28 +169,30 @@ namespace ZE_Printer_Evaluation
             this.panelZE511.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panelZE511.Controls.Add(this.lblZE511);
             this.panelZE511.Controls.Add(this.pictureBoxZE511);
-            this.panelZE511.Location = new System.Drawing.Point(63, 288);
+            this.panelZE511.Location = new System.Drawing.Point(18, 217);
             this.panelZE511.Name = "panelZE511";
-            this.panelZE511.Size = new System.Drawing.Size(285, 288);
+            this.panelZE511.Size = new System.Drawing.Size(375, 430);
             this.panelZE511.TabIndex = 2;
             // 
             // lblZE511
             // 
-            this.lblZE511.AutoSize = true;
-            this.lblZE511.Font = new System.Drawing.Font("Microsoft JhengHei", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblZE511.Location = new System.Drawing.Point(55, 257);
+            this.lblZE511.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblZE511.Font = new System.Drawing.Font("Microsoft JhengHei", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblZE511.Location = new System.Drawing.Point(0, 392);
             this.lblZE511.Name = "lblZE511";
-            this.lblZE511.Size = new System.Drawing.Size(199, 24);
+            this.lblZE511.Size = new System.Drawing.Size(373, 36);
             this.lblZE511.TabIndex = 4;
             this.lblZE511.Text = "Zebra ZE511 / ZE521";
+            this.lblZE511.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // pictureBoxZE511
             // 
             this.pictureBoxZE511.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pictureBoxZE511.Dock = System.Windows.Forms.DockStyle.Top;
             this.pictureBoxZE511.Image = ((System.Drawing.Image)(resources.GetObject("pictureBoxZE511.Image")));
-            this.pictureBoxZE511.Location = new System.Drawing.Point(14, 0);
+            this.pictureBoxZE511.Location = new System.Drawing.Point(0, 0);
             this.pictureBoxZE511.Name = "pictureBoxZE511";
-            this.pictureBoxZE511.Size = new System.Drawing.Size(254, 243);
+            this.pictureBoxZE511.Size = new System.Drawing.Size(373, 392);
             this.pictureBoxZE511.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBoxZE511.TabIndex = 0;
             this.pictureBoxZE511.TabStop = false;
@@ -212,28 +205,30 @@ namespace ZE_Printer_Evaluation
             this.panelZE500.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panelZE500.Controls.Add(this.lblZE500);
             this.panelZE500.Controls.Add(this.pictureBoxZE500);
-            this.panelZE500.Location = new System.Drawing.Point(475, 288);
+            this.panelZE500.Location = new System.Drawing.Point(430, 217);
             this.panelZE500.Name = "panelZE500";
-            this.panelZE500.Size = new System.Drawing.Size(285, 288);
+            this.panelZE500.Size = new System.Drawing.Size(375, 430);
             this.panelZE500.TabIndex = 5;
             // 
             // lblZE500
             // 
-            this.lblZE500.AutoSize = true;
-            this.lblZE500.Font = new System.Drawing.Font("Microsoft JhengHei", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblZE500.Location = new System.Drawing.Point(89, 257);
+            this.lblZE500.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblZE500.Font = new System.Drawing.Font("Microsoft JhengHei", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblZE500.Location = new System.Drawing.Point(0, 392);
             this.lblZE500.Name = "lblZE500";
-            this.lblZE500.Size = new System.Drawing.Size(125, 24);
+            this.lblZE500.Size = new System.Drawing.Size(373, 36);
             this.lblZE500.TabIndex = 4;
             this.lblZE500.Text = "Zebra ZE500";
+            this.lblZE500.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // pictureBoxZE500
             // 
             this.pictureBoxZE500.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pictureBoxZE500.Dock = System.Windows.Forms.DockStyle.Top;
             this.pictureBoxZE500.Image = ((System.Drawing.Image)(resources.GetObject("pictureBoxZE500.Image")));
-            this.pictureBoxZE500.Location = new System.Drawing.Point(14, 0);
+            this.pictureBoxZE500.Location = new System.Drawing.Point(0, 0);
             this.pictureBoxZE500.Name = "pictureBoxZE500";
-            this.pictureBoxZE500.Size = new System.Drawing.Size(254, 243);
+            this.pictureBoxZE500.Size = new System.Drawing.Size(373, 392);
             this.pictureBoxZE500.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBoxZE500.TabIndex = 0;
             this.pictureBoxZE500.TabStop = false;
@@ -246,28 +241,30 @@ namespace ZE_Printer_Evaluation
             this.panelS84ex.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panelS84ex.Controls.Add(this.lblS84ex);
             this.panelS84ex.Controls.Add(this.pictureBoxS84ex);
-            this.panelS84ex.Location = new System.Drawing.Point(887, 288);
+            this.panelS84ex.Location = new System.Drawing.Point(842, 217);
             this.panelS84ex.Name = "panelS84ex";
-            this.panelS84ex.Size = new System.Drawing.Size(285, 288);
+            this.panelS84ex.Size = new System.Drawing.Size(375, 430);
             this.panelS84ex.TabIndex = 5;
             // 
             // lblS84ex
             // 
-            this.lblS84ex.AutoSize = true;
-            this.lblS84ex.Font = new System.Drawing.Font("Microsoft JhengHei", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblS84ex.Location = new System.Drawing.Point(82, 257);
+            this.lblS84ex.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblS84ex.Font = new System.Drawing.Font("Microsoft JhengHei", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblS84ex.Location = new System.Drawing.Point(0, 392);
             this.lblS84ex.Name = "lblS84ex";
-            this.lblS84ex.Size = new System.Drawing.Size(148, 24);
+            this.lblS84ex.Size = new System.Drawing.Size(373, 36);
             this.lblS84ex.TabIndex = 4;
             this.lblS84ex.Text = "Sato S84/86-ex";
+            this.lblS84ex.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // pictureBoxS84ex
             // 
             this.pictureBoxS84ex.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pictureBoxS84ex.Dock = System.Windows.Forms.DockStyle.Top;
             this.pictureBoxS84ex.Image = ((System.Drawing.Image)(resources.GetObject("pictureBoxS84ex.Image")));
-            this.pictureBoxS84ex.Location = new System.Drawing.Point(14, 0);
+            this.pictureBoxS84ex.Location = new System.Drawing.Point(0, 0);
             this.pictureBoxS84ex.Name = "pictureBoxS84ex";
-            this.pictureBoxS84ex.Size = new System.Drawing.Size(254, 243);
+            this.pictureBoxS84ex.Size = new System.Drawing.Size(373, 392);
             this.pictureBoxS84ex.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBoxS84ex.TabIndex = 0;
             this.pictureBoxS84ex.TabStop = false;
@@ -280,32 +277,43 @@ namespace ZE_Printer_Evaluation
             this.panelSnx.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panelSnx.Controls.Add(this.lblSnx);
             this.panelSnx.Controls.Add(this.pictureBoxSnx);
-            this.panelSnx.Location = new System.Drawing.Point(1300, 288);
+            this.panelSnx.Location = new System.Drawing.Point(1255, 217);
             this.panelSnx.Name = "panelSnx";
-            this.panelSnx.Size = new System.Drawing.Size(285, 288);
+            this.panelSnx.Size = new System.Drawing.Size(375, 430);
             this.panelSnx.TabIndex = 5;
             // 
             // lblSnx
             // 
-            this.lblSnx.AutoSize = true;
-            this.lblSnx.Font = new System.Drawing.Font("Microsoft JhengHei", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblSnx.Location = new System.Drawing.Point(82, 257);
+            this.lblSnx.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblSnx.Font = new System.Drawing.Font("Microsoft JhengHei", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblSnx.Location = new System.Drawing.Point(0, 392);
             this.lblSnx.Name = "lblSnx";
-            this.lblSnx.Size = new System.Drawing.Size(148, 24);
+            this.lblSnx.Size = new System.Drawing.Size(373, 36);
             this.lblSnx.TabIndex = 4;
             this.lblSnx.Text = "Sato S84/86NX";
+            this.lblSnx.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // pictureBoxSnx
             // 
             this.pictureBoxSnx.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.pictureBoxSnx.Dock = System.Windows.Forms.DockStyle.Top;
             this.pictureBoxSnx.Image = ((System.Drawing.Image)(resources.GetObject("pictureBoxSnx.Image")));
-            this.pictureBoxSnx.Location = new System.Drawing.Point(14, 0);
+            this.pictureBoxSnx.Location = new System.Drawing.Point(0, 0);
             this.pictureBoxSnx.Name = "pictureBoxSnx";
-            this.pictureBoxSnx.Size = new System.Drawing.Size(254, 243);
+            this.pictureBoxSnx.Size = new System.Drawing.Size(373, 392);
             this.pictureBoxSnx.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBoxSnx.TabIndex = 0;
             this.pictureBoxSnx.TabStop = false;
             this.pictureBoxSnx.Click += new System.EventHandler(this.pictureBoxSnx_Click);
+            // 
+            // panelContainer
+            // 
+            this.panelContainer.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panelContainer.Location = new System.Drawing.Point(0, 0);
+            this.panelContainer.Name = "panelContainer";
+            this.panelContainer.Size = new System.Drawing.Size(1649, 864);
+            this.panelContainer.TabIndex = 1;
+            this.panelContainer.Visible = false;
             // 
             // MainForm
             // 
@@ -323,16 +331,12 @@ namespace ZE_Printer_Evaluation
             this.panelBody.ResumeLayout(false);
             this.tileLayout.ResumeLayout(false);
             this.panelZE511.ResumeLayout(false);
-            this.panelZE511.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxZE511)).EndInit();
             this.panelZE500.ResumeLayout(false);
-            this.panelZE500.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxZE500)).EndInit();
             this.panelS84ex.ResumeLayout(false);
-            this.panelS84ex.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxS84ex)).EndInit();
             this.panelSnx.ResumeLayout(false);
-            this.panelSnx.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxSnx)).EndInit();
             this.ResumeLayout(false);
 

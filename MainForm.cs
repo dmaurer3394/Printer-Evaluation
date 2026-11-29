@@ -65,18 +65,20 @@ namespace ZE_Printer_Evaluation
 
         private void pictureBoxZE500_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Coming soon.", "Zebra ZE500");
+            MessageBox.Show("Zebra ZE500 evaluation module is in development.", "Zebra ZE500");
             //LoadScreen(new ZE500(), "ZE500 Evaluation");
         }
 
         private void pictureBoxS84ex_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Coming soon.", "Sato S84/84-ex");
+            MessageBox.Show("Sato S84ex evaluation module is in development.", "Sato S84/84-ex");
+            //LoadScreen(new S84_S86ex(), "Sato S84/86-ex Evaluation");
         }
 
         private void pictureBoxSnx_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Coming soon.", "Sato S84/86NX");
+            MessageBox.Show("Sato S84nx evaluation module is in development.", "Sato S84/86NX");
+            //LoadScreen(new S84_S86NX(), "Sato S84/86NX Evaluation");
         }
 
         public static MainForm? FindMainForm(Control control)

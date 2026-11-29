@@ -167,6 +167,14 @@
             this.panelOuterCasing = new System.Windows.Forms.Panel();
             this.panelOuterCasingHeader = new System.Windows.Forms.Panel();
             this.lblOuterCasing = new System.Windows.Forms.Label();
+            this.panelPhotos = new System.Windows.Forms.Panel();
+            this.panelPhotosHeader = new System.Windows.Forms.Panel();
+            this.lblAttachedPhotos = new System.Windows.Forms.Label();
+            this.btnAttachPhotos = new System.Windows.Forms.Button();
+            this.btnRemovePhoto = new System.Windows.Forms.Button();
+            this.btnClearPhotos = new System.Windows.Forms.Button();
+            this.lstAttachedPhotos = new System.Windows.Forms.ListBox();
+            this.pictureBoxPhotoPreview = new System.Windows.Forms.PictureBox();
             this.panelInformation.SuspendLayout();
             this.infoGrid.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBoxOuterCasing)).BeginInit();
@@ -195,6 +203,9 @@
             this.panelRollerHeader.SuspendLayout();
             this.panelOuterCasing.SuspendLayout();
             this.panelOuterCasingHeader.SuspendLayout();
+            this.panelPhotos.SuspendLayout();
+            this.panelPhotosHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxPhotoPreview)).BeginInit();
             this.SuspendLayout();
             // 
             // panelInformation
@@ -280,8 +291,6 @@
             this.dateTimePicker1.Format = System.Windows.Forms.DateTimePickerFormat.Short;
             this.dateTimePicker1.Location = new System.Drawing.Point(346, 4);
             this.dateTimePicker1.Margin = new System.Windows.Forms.Padding(3, 3, 3, 2);
-            this.dateTimePicker1.MaxDate = new System.DateTime(2030, 1, 1, 0, 0, 0, 0);
-            this.dateTimePicker1.MinDate = new System.DateTime(2026, 1, 1, 0, 0, 0, 0);
             this.dateTimePicker1.Name = "dateTimePicker1";
             this.dateTimePicker1.Size = new System.Drawing.Size(93, 20);
             this.dateTimePicker1.TabIndex = 1;
@@ -329,6 +338,7 @@
             // cmbDistributor
             // 
             this.cmbDistributor.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.cmbDistributor.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbDistributor.FormattingEnabled = true;
             this.cmbDistributor.Location = new System.Drawing.Point(346, 32);
             this.cmbDistributor.Margin = new System.Windows.Forms.Padding(3, 3, 3, 2);
@@ -687,7 +697,6 @@
             // 
             this.panelBackground.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(240)))), ((int)(((byte)(240)))));
             this.panelBackground.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.panelBackground.Controls.Add(this.panelRibbonDriveSystemHeader);
             this.panelBackground.Controls.Add(this.panelMediaPathComponents);
             this.panelBackground.Controls.Add(this.panelRibbon);
             this.panelBackground.Controls.Add(this.panelMediaDriveSystem);
@@ -698,10 +707,11 @@
             this.panelBackground.Controls.Add(this.panelElectronics);
             this.panelBackground.Controls.Add(this.panelRollers);
             this.panelBackground.Controls.Add(this.panelOuterCasing);
+            this.panelBackground.Controls.Add(this.panelPhotos);
             this.panelBackground.Location = new System.Drawing.Point(0, 0);
             this.panelBackground.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panelBackground.Name = "panelBackground";
-            this.panelBackground.Size = new System.Drawing.Size(1646, 1776);
+            this.panelBackground.Size = new System.Drawing.Size(1646, 2090);
             this.panelBackground.TabIndex = 11;
             // 
             // panelRibbonDriveSystemHeader
@@ -710,7 +720,7 @@
             this.panelRibbonDriveSystemHeader.Controls.Add(this.label3);
             this.panelRibbonDriveSystemHeader.Controls.Add(this.label8);
             this.panelRibbonDriveSystemHeader.Controls.Add(this.label9);
-            this.panelRibbonDriveSystemHeader.Location = new System.Drawing.Point(25, 1377);
+            this.panelRibbonDriveSystemHeader.Location = new System.Drawing.Point(0, 0);
             this.panelRibbonDriveSystemHeader.Name = "panelRibbonDriveSystemHeader";
             this.panelRibbonDriveSystemHeader.Size = new System.Drawing.Size(775, 49);
             this.panelRibbonDriveSystemHeader.TabIndex = 39;
@@ -770,7 +780,7 @@
             this.panelMediaPathComponents.Controls.Add(this.chkMediaGuidePosts);
             this.panelMediaPathComponents.Controls.Add(this.chkPlatenSupport);
             this.panelMediaPathComponents.Controls.Add(this.pictureBoxMediaPathComponents);
-            this.panelMediaPathComponents.Location = new System.Drawing.Point(832, 1376);
+            this.panelMediaPathComponents.Location = new System.Drawing.Point(832, 1710);
             this.panelMediaPathComponents.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panelMediaPathComponents.Name = "panelMediaPathComponents";
             this.panelMediaPathComponents.Size = new System.Drawing.Size(775, 354);
@@ -972,6 +982,7 @@
             // 
             this.panelRibbon.BackColor = System.Drawing.Color.White;
             this.panelRibbon.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panelRibbon.Controls.Add(this.panelRibbonDriveSystemHeader);
             this.panelRibbon.Controls.Add(this.chkRibbonCovers);
             this.panelRibbon.Controls.Add(this.chkRibbonHardware);
             this.panelRibbon.Controls.Add(this.chkRibbonRollers);
@@ -980,7 +991,7 @@
             this.panelRibbon.Controls.Add(this.chkRibbonDriveSystem);
             this.panelRibbon.Controls.Add(this.chkRibbonShield);
             this.panelRibbon.Controls.Add(this.pictureBoxRibbonDriveSystem);
-            this.panelRibbon.Location = new System.Drawing.Point(27, 1376);
+            this.panelRibbon.Location = new System.Drawing.Point(27, 1710);
             this.panelRibbon.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panelRibbon.Name = "panelRibbon";
             this.panelRibbon.Size = new System.Drawing.Size(775, 354);
@@ -1102,7 +1113,7 @@
             this.panelMediaDriveSystem.Controls.Add(this.chkMediaDrive);
             this.panelMediaDriveSystem.Controls.Add(this.chkPulleys);
             this.panelMediaDriveSystem.Controls.Add(this.pictureBoxMediaDriveSystem);
-            this.panelMediaDriveSystem.Location = new System.Drawing.Point(832, 1008);
+            this.panelMediaDriveSystem.Location = new System.Drawing.Point(832, 1342);
             this.panelMediaDriveSystem.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panelMediaDriveSystem.Name = "panelMediaDriveSystem";
             this.panelMediaDriveSystem.Size = new System.Drawing.Size(775, 354);
@@ -1272,7 +1283,7 @@
             this.panelSensors.Controls.Add(this.chkMediaSensor);
             this.panelSensors.Controls.Add(this.chkRibbonSensor);
             this.panelSensors.Controls.Add(this.pictureBoxSensors);
-            this.panelSensors.Location = new System.Drawing.Point(27, 1008);
+            this.panelSensors.Location = new System.Drawing.Point(27, 1342);
             this.panelSensors.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panelSensors.Name = "panelSensors";
             this.panelSensors.Size = new System.Drawing.Size(775, 354);
@@ -1421,7 +1432,7 @@
             this.panelPrintMechanism.Controls.Add(this.chkPrinthead);
             this.panelPrintMechanism.Controls.Add(this.chkRibbonPlate);
             this.panelPrintMechanism.Controls.Add(this.pictureBoxPrintMechanism);
-            this.panelPrintMechanism.Location = new System.Drawing.Point(27, 638);
+            this.panelPrintMechanism.Location = new System.Drawing.Point(27, 972);
             this.panelPrintMechanism.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panelPrintMechanism.Name = "panelPrintMechanism";
             this.panelPrintMechanism.Size = new System.Drawing.Size(775, 354);
@@ -1635,7 +1646,7 @@
             this.btnCreate.Name = "btnCreate";
             this.btnCreate.Size = new System.Drawing.Size(164, 42);
             this.btnCreate.TabIndex = 104;
-            this.btnCreate.Text = "Create PDF and Send";
+            this.btnCreate.Text = "Complete report";
             this.btnCreate.UseVisualStyleBackColor = false;
             this.btnCreate.Click += new System.EventHandler(this.btnCreate_Click);
             // 
@@ -1704,7 +1715,7 @@
             this.panelElectronics.Controls.Add(this.chkPowerSupply);
             this.panelElectronics.Controls.Add(this.chkRibbonPCB);
             this.panelElectronics.Controls.Add(this.pictureBoxElectronics);
-            this.panelElectronics.Location = new System.Drawing.Point(830, 638);
+            this.panelElectronics.Location = new System.Drawing.Point(830, 972);
             this.panelElectronics.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panelElectronics.Name = "panelElectronics";
             this.panelElectronics.Size = new System.Drawing.Size(775, 354);
@@ -1934,7 +1945,7 @@
             this.panelRollers.Controls.Add(this.chkRollers);
             this.panelRollers.Controls.Add(this.pictureBoxMisc);
             this.panelRollers.Controls.Add(this.panelRollerHeader);
-            this.panelRollers.Location = new System.Drawing.Point(830, 319);
+            this.panelRollers.Location = new System.Drawing.Point(830, 653);
             this.panelRollers.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panelRollers.Name = "panelRollers";
             this.panelRollers.Size = new System.Drawing.Size(775, 305);
@@ -2013,7 +2024,7 @@
             this.panelOuterCasing.Controls.Add(this.chkCoverHinges);
             this.panelOuterCasing.Controls.Add(this.chkElectronicsCover);
             this.panelOuterCasing.Controls.Add(this.chkControlPanel);
-            this.panelOuterCasing.Location = new System.Drawing.Point(27, 319);
+            this.panelOuterCasing.Location = new System.Drawing.Point(27, 653);
             this.panelOuterCasing.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panelOuterCasing.Name = "panelOuterCasing";
             this.panelOuterCasing.Size = new System.Drawing.Size(775, 305);
@@ -2040,6 +2051,110 @@
             this.lblOuterCasing.TabIndex = 31;
             this.lblOuterCasing.Text = "Outer Casing";
             this.lblOuterCasing.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // panelPhotos
+            // 
+            this.panelPhotos.BackColor = System.Drawing.Color.White;
+            this.panelPhotos.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panelPhotos.Controls.Add(this.pictureBoxPhotoPreview);
+            this.panelPhotos.Controls.Add(this.lstAttachedPhotos);
+            this.panelPhotos.Controls.Add(this.btnClearPhotos);
+            this.panelPhotos.Controls.Add(this.btnRemovePhoto);
+            this.panelPhotos.Controls.Add(this.btnAttachPhotos);
+            this.panelPhotos.Controls.Add(this.panelPhotosHeader);
+            this.panelPhotos.Location = new System.Drawing.Point(27, 319);
+            this.panelPhotos.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panelPhotos.Name = "panelPhotos";
+            this.panelPhotos.Size = new System.Drawing.Size(1580, 320);
+            this.panelPhotos.TabIndex = 41;
+            // 
+            // panelPhotosHeader
+            // 
+            this.panelPhotosHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(56)))), ((int)(((byte)(149)))));
+            this.panelPhotosHeader.Controls.Add(this.lblAttachedPhotos);
+            this.panelPhotosHeader.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panelPhotosHeader.Location = new System.Drawing.Point(0, 0);
+            this.panelPhotosHeader.Name = "panelPhotosHeader";
+            this.panelPhotosHeader.Size = new System.Drawing.Size(1578, 49);
+            this.panelPhotosHeader.TabIndex = 0;
+            // 
+            // lblAttachedPhotos
+            // 
+            this.lblAttachedPhotos.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblAttachedPhotos.Font = new System.Drawing.Font("Microsoft JhengHei", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblAttachedPhotos.ForeColor = System.Drawing.Color.White;
+            this.lblAttachedPhotos.Location = new System.Drawing.Point(0, 0);
+            this.lblAttachedPhotos.Name = "lblAttachedPhotos";
+            this.lblAttachedPhotos.Size = new System.Drawing.Size(1578, 49);
+            this.lblAttachedPhotos.TabIndex = 0;
+            this.lblAttachedPhotos.Text = "Evaluation Photos";
+            this.lblAttachedPhotos.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // btnAttachPhotos
+            // 
+            this.btnAttachPhotos.BackColor = System.Drawing.Color.White;
+            this.btnAttachPhotos.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnAttachPhotos.Font = new System.Drawing.Font("Microsoft JhengHei", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAttachPhotos.ForeColor = System.Drawing.Color.Black;
+            this.btnAttachPhotos.Location = new System.Drawing.Point(20, 68);
+            this.btnAttachPhotos.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnAttachPhotos.Name = "btnAttachPhotos";
+            this.btnAttachPhotos.Size = new System.Drawing.Size(175, 38);
+            this.btnAttachPhotos.TabIndex = 1;
+            this.btnAttachPhotos.Text = "Attach Photos...";
+            this.btnAttachPhotos.UseVisualStyleBackColor = false;
+            this.btnAttachPhotos.Click += new System.EventHandler(this.btnAttachPhotos_Click);
+            // 
+            // btnRemovePhoto
+            // 
+            this.btnRemovePhoto.BackColor = System.Drawing.Color.White;
+            this.btnRemovePhoto.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnRemovePhoto.Font = new System.Drawing.Font("Microsoft JhengHei", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRemovePhoto.ForeColor = System.Drawing.Color.Black;
+            this.btnRemovePhoto.Location = new System.Drawing.Point(205, 68);
+            this.btnRemovePhoto.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnRemovePhoto.Name = "btnRemovePhoto";
+            this.btnRemovePhoto.Size = new System.Drawing.Size(165, 38);
+            this.btnRemovePhoto.TabIndex = 2;
+            this.btnRemovePhoto.Text = "Remove Selected";
+            this.btnRemovePhoto.UseVisualStyleBackColor = false;
+            this.btnRemovePhoto.Click += new System.EventHandler(this.btnRemovePhoto_Click);
+            // 
+            // btnClearPhotos
+            // 
+            this.btnClearPhotos.BackColor = System.Drawing.Color.White;
+            this.btnClearPhotos.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnClearPhotos.Font = new System.Drawing.Font("Microsoft JhengHei", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnClearPhotos.ForeColor = System.Drawing.Color.Black;
+            this.btnClearPhotos.Location = new System.Drawing.Point(380, 68);
+            this.btnClearPhotos.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnClearPhotos.Name = "btnClearPhotos";
+            this.btnClearPhotos.Size = new System.Drawing.Size(130, 38);
+            this.btnClearPhotos.TabIndex = 3;
+            this.btnClearPhotos.Text = "Clear All";
+            this.btnClearPhotos.UseVisualStyleBackColor = false;
+            this.btnClearPhotos.Click += new System.EventHandler(this.btnClearPhotos_Click);
+            // 
+            // lstAttachedPhotos
+            // 
+            this.lstAttachedPhotos.Font = new System.Drawing.Font("Microsoft JhengHei", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lstAttachedPhotos.FormattingEnabled = true;
+            this.lstAttachedPhotos.ItemHeight = 17;
+            this.lstAttachedPhotos.Location = new System.Drawing.Point(20, 118);
+            this.lstAttachedPhotos.Name = "lstAttachedPhotos";
+            this.lstAttachedPhotos.Size = new System.Drawing.Size(730, 174);
+            this.lstAttachedPhotos.TabIndex = 4;
+            this.lstAttachedPhotos.SelectedIndexChanged += new System.EventHandler(this.lstAttachedPhotos_SelectedIndexChanged);
+            // 
+            // pictureBoxPhotoPreview
+            // 
+            this.pictureBoxPhotoPreview.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pictureBoxPhotoPreview.Location = new System.Drawing.Point(775, 68);
+            this.pictureBoxPhotoPreview.Name = "pictureBoxPhotoPreview";
+            this.pictureBoxPhotoPreview.Size = new System.Drawing.Size(780, 224);
+            this.pictureBoxPhotoPreview.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBoxPhotoPreview.TabIndex = 5;
+            this.pictureBoxPhotoPreview.TabStop = false;
             // 
             // ZE511_ZE521
             // 
@@ -2091,6 +2206,9 @@
             this.panelOuterCasing.ResumeLayout(false);
             this.panelOuterCasing.PerformLayout();
             this.panelOuterCasingHeader.ResumeLayout(false);
+            this.panelPhotos.ResumeLayout(false);
+            this.panelPhotosHeader.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxPhotoPreview)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -2247,5 +2365,13 @@
         private Label lblMediaDriveSystem;
         private Label label6;
         private Label label7;
+        private Panel panelPhotos;
+        private Panel panelPhotosHeader;
+        private Label lblAttachedPhotos;
+        private Button btnAttachPhotos;
+        private Button btnRemovePhoto;
+        private Button btnClearPhotos;
+        private ListBox lstAttachedPhotos;
+        private PictureBox pictureBoxPhotoPreview;
     }
 }

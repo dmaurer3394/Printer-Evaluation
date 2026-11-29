@@ -19,7 +19,7 @@
 
   <ItemGroup>
     <Reference Include="ModuleContracts">
-      <HintPath>F:\E2 CUSTOM PROGRAMS\CurrentDLLs\RefDLLs\ModuleContracts.dll</HintPath>
+      <HintPath>lib\ModuleContracts.dll</HintPath>
     </Reference>
   </ItemGroup>
 
