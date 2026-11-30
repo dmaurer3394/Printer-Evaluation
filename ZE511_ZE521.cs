@@ -1342,27 +1342,11 @@ namespace ZE_Printer_Evaluation
             try
             {
                 var preCheck = await Task.Run(() =>
-                {
-                    bool templateExists = File.Exists(templateFile);
-                    if (!templateExists)
-                    {
-                        return (TemplateExists: false, FolderExists: false, ProposedSubFolder: string.Empty, Summary: string.Empty);
-                    }
-
-                    bool folderExists = Directory.Exists(baseFolder);
-                    if (!folderExists)
-                    {
-                        return (TemplateExists: true, FolderExists: false, ProposedSubFolder: string.Empty, Summary: string.Empty);
-                    }
-
-                    string safeSerial = SanitizeFolderSegment(reportData.SerialNumber);
-                    string proposedSubFolder = GetUniqueDirectoryPath(
+                    EvaluationFolderHelper.CheckEvaluationFolder(
+                        templateFile,
                         baseFolder,
-                        $"Evaluation - {safeSerial} - {reportData.DateValue:MM-dd-yyyy}");
-                    string summary = GetExistingFolderSummary(baseFolder);
-
-                    return (TemplateExists: true, FolderExists: true, ProposedSubFolder: proposedSubFolder, Summary: summary);
-                });
+                        reportData.SerialNumber,
+                        reportData.DateValue));
 
                 if (!preCheck.TemplateExists)
                 {
@@ -1371,7 +1355,7 @@ namespace ZE_Printer_Evaluation
                     return;
                 }
 
-                if (preCheck.FolderExists)
+                if (preCheck.HasExistingEvaluation)
                 {
                     UseWaitCursor = false;
 
@@ -1379,22 +1363,12 @@ namespace ZE_Printer_Evaluation
                     string idLabel = isQue ? "Job Number" : "RMA Number";
                     string idValue = isQue ? reportData.JobNumber.Trim() : reportData.Rma.Trim();
 
-                    string prompt =
-                        $"A folder for {idLabel} \"{idValue}\" already exists on the network drive:\n\n" +
-                        $"{baseFolder}\n\n" +
-                        $"Existing contents: {preCheck.Summary}\n\n" +
-                        $"If you mistyped the {idLabel}, click No to go back and correct it.\n\n" +
-                        $"Click Yes to save this as an additional evaluation in a new subfolder " +
-                        $"(existing files will NOT be overwritten):\n{Path.GetFileName(preCheck.ProposedSubFolder)}";
-
-                    DialogResult result = MessageBox.Show(
-                        prompt,
-                        "Existing Folder Found",
-                        MessageBoxButtons.YesNo,
-                        MessageBoxIcon.Warning,
-                        MessageBoxDefaultButton.Button2);
-
-                    if (result != DialogResult.Yes)
+                    if (!EvaluationFolderHelper.ConfirmAdditionalEvaluation(
+                        idLabel,
+                        idValue,
+                        baseFolder,
+                        preCheck.Summary,
+                        preCheck.ProposedSubFolder))
                     {
                         TextBox targetField = isQue ? txtJobNumber : txtRMA;
                         targetField.Focus();
@@ -1419,7 +1393,7 @@ namespace ZE_Printer_Evaluation
                     Directory.CreateDirectory(targetFolder);
 
                     progress.Report("Generating PDF...");
-                    string safeJobNumber = SanitizeFolderSegment(reportData.JobNumber);
+                    string safeJobNumber = EvaluationFolderHelper.SanitizeFolderSegment(reportData.JobNumber);
                     string pdfFileName = $"Evaluation Report - {safeJobNumber} - {DateTime.Now:MM-dd-yyyy}.pdf";
                     string outputFile = GetUniqueDestinationPath(targetFolder, pdfFileName);
 
@@ -1610,17 +1584,17 @@ namespace ZE_Printer_Evaluation
 
             if (string.Equals(distributor, "QUE", StringComparison.OrdinalIgnoreCase))
             {
-                string safeJobNumber = SanitizeFolderSegment(txtJobNumber.Text);
+                string safeJobNumber = EvaluationFolderHelper.SanitizeFolderSegment(txtJobNumber.Text);
                 return Path.Combine(QueEvaluationsRoot, year, "Quest", safeJobNumber);
             }
 
-            string safeRma = SanitizeFolderSegment(txtRMA.Text);
+            string safeRma = EvaluationFolderHelper.SanitizeFolderSegment(txtRMA.Text);
             return Path.Combine(RmaEvaluationsRoot, $"{year} RMA Photos", safeRma);
         }
 
         private static void SaveEvaluationPhotosToNetwork(string evaluationFolder, List<string> photoPaths, IProgress<string>? progress)
         {
-            string photosFolder = Path.Combine(evaluationFolder, "Evaluation photos");
+            string photosFolder = Path.Combine(evaluationFolder, EvaluationFolderHelper.EvaluationPhotosFolderName);
             Directory.CreateDirectory(photosFolder);
 
             var reservedPaths = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
@@ -1713,99 +1687,6 @@ namespace ZE_Printer_Evaluation
         {
             return ImageCodecInfo.GetImageEncoders()
                 .FirstOrDefault(codec => codec.FormatID == ImageFormat.Jpeg.Guid);
-        }
-
-        private static string SanitizeFolderSegment(string value)
-        {
-            string trimmed = value.Trim();
-            char[] invalidChars = Path.GetInvalidFileNameChars();
-            foreach (char invalid in invalidChars)
-            {
-                trimmed = trimmed.Replace(invalid, '_');
-            }
-
-            return trimmed;
-        }
-
-        private static string GetUniqueDirectoryPath(string parentFolder, string folderName)
-        {
-            string candidate = Path.Combine(parentFolder, folderName);
-            if (!Directory.Exists(candidate) && !File.Exists(candidate))
-            {
-                return candidate;
-            }
-
-            int counter = 1;
-            while (true)
-            {
-                string numbered = Path.Combine(parentFolder, $"{folderName} ({counter})");
-                if (!Directory.Exists(numbered) && !File.Exists(numbered))
-                {
-                    return numbered;
-                }
-
-                counter++;
-            }
-        }
-
-        private static string GetExistingFolderSummary(string folderPath)
-        {
-            try
-            {
-                var baseDir = new DirectoryInfo(folderPath);
-                int pdfCount = 0;
-                int photoCount = 0;
-                DateTime latestWrite = baseDir.LastWriteTime;
-
-                void ScanDirectory(DirectoryInfo dir)
-                {
-                    foreach (FileInfo file in dir.EnumerateFiles("*", SearchOption.TopDirectoryOnly))
-                    {
-                        string ext = file.Extension;
-                        if (string.Equals(ext, ".pdf", StringComparison.OrdinalIgnoreCase))
-                        {
-                            pdfCount++;
-                        }
-                        else if (string.Equals(ext, ".jpg", StringComparison.OrdinalIgnoreCase) ||
-                                 string.Equals(ext, ".jpeg", StringComparison.OrdinalIgnoreCase) ||
-                                 string.Equals(ext, ".png", StringComparison.OrdinalIgnoreCase) ||
-                                 string.Equals(ext, ".bmp", StringComparison.OrdinalIgnoreCase))
-                        {
-                            photoCount++;
-                        }
-
-                        if (file.LastWriteTime > latestWrite)
-                        {
-                            latestWrite = file.LastWriteTime;
-                        }
-                    }
-                }
-
-                ScanDirectory(baseDir);
-
-                var basePhotosDir = new DirectoryInfo(Path.Combine(folderPath, "Evaluation photos"));
-                if (basePhotosDir.Exists)
-                {
-                    ScanDirectory(basePhotosDir);
-                }
-
-                foreach (DirectoryInfo evalDir in baseDir.EnumerateDirectories("Evaluation - *", SearchOption.TopDirectoryOnly))
-                {
-                    ScanDirectory(evalDir);
-
-                    var evalPhotosDir = new DirectoryInfo(Path.Combine(evalDir.FullName, "Evaluation photos"));
-                    if (evalPhotosDir.Exists)
-                    {
-                        ScanDirectory(evalPhotosDir);
-                    }
-                }
-
-                return $"{pdfCount} PDF report(s), {photoCount} photo(s) (last modified: {latestWrite:MM/dd/yyyy h:mm tt})";
-            }
-            catch (Exception ex) when (ex is IOException || ex is UnauthorizedAccessException)
-            {
-                return "Unable to inspect existing files";
-            }
         }
 
         private static string GetUniqueDestinationPath(string folder, string fileName, HashSet<string>? reservedPaths = null)
