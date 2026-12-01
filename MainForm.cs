@@ -65,8 +65,8 @@ namespace ZE_Printer_Evaluation
 
         private void pictureBoxZE500_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Zebra ZE500 evaluation module is in development.", "Zebra ZE500");
-            //LoadScreen(new ZE500(), "ZE500 Evaluation");
+            //MessageBox.Show("Zebra ZE500 evaluation module is in development.", "Zebra ZE500");
+            LoadScreen(new ZE500(), "ZE500 Evaluation");
         }
 
         private void pictureBoxS84ex_Click(object sender, EventArgs e)
